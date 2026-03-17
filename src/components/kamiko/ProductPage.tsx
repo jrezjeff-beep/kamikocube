@@ -1,0 +1,177 @@
+import { useState } from "react";
+import { useReveal } from "@/hooks/useReveal";
+import { FAQSection } from "./FAQSection";
+import heroImg from "@/assets/kamiko-hero.jpg";
+import deskImg from "@/assets/kamiko-cube-desk.jpg";
+import sideImg from "@/assets/kamiko-side.jpg";
+import ledImg from "@/assets/kamiko-led.jpg";
+import blackImg from "@/assets/kamiko-product-black.jpg";
+
+const gallery = [
+  { src: deskImg, alt: "Kamiko Cube on desk" },
+  { src: sideImg, alt: "Side view" },
+  { src: ledImg, alt: "LED detail" },
+  { src: heroImg, alt: "Lifestyle shot" },
+];
+
+const productFAQ = [
+  { q: "What's in the box?", a: "Kamiko Cube, USB-C charging cable, quick-start card." },
+  { q: "How long does the battery last?", a: "Approximately 3 weeks with daily use." },
+  { q: "Does it work without Wi-Fi or Bluetooth?", a: "Yes. It requires no connection of any kind." },
+  { q: "What if I don't like it?", a: "30-day returns, no questions asked. Email hello@kamikocube.com." },
+];
+
+const reviews = [
+  { name: "Alex M.", text: "The physical act of flipping it over has become my strongest focus trigger. I don't even think about it anymore." },
+  { name: "Jordan T.", text: "Finally, a gadget that doesn't want my data or my attention. It just does one thing perfectly." },
+  { name: "Priya S.", text: "I bought it for the aesthetic, but I kept it for the productivity. It's built like a piece of high-end audio gear." },
+];
+
+export function ProductPage() {
+  const [mainImg, setMainImg] = useState(0);
+  const [color, setColor] = useState<"black" | "white">("black");
+  const revealReviews = useReveal();
+  const revealBundle = useReveal();
+
+  const currentGallery = color === "black"
+    ? [{ src: blackImg, alt: "Matte Black Kamiko Cube" }, ...gallery.slice(1)]
+    : gallery;
+
+  return (
+    <div className="animate-fade-in">
+      {/* Product detail */}
+      <section className="section-padding kamiko-container">
+        <div className="grid md:grid-cols-[1.2fr_1fr] gap-10 md:gap-16">
+          {/* Gallery */}
+          <div>
+            <div className="mb-4">
+              <img
+                src={currentGallery[mainImg]?.src}
+                alt={currentGallery[mainImg]?.alt}
+                className="w-full aspect-square object-cover rounded-lg transition-opacity duration-300"
+              />
+            </div>
+            <div className="grid grid-cols-4 gap-4">
+              {currentGallery.map((img, i) => (
+                <button
+                  key={i}
+                  onClick={() => setMainImg(i)}
+                  className={`aspect-square rounded overflow-hidden transition-all ${
+                    mainImg === i ? "opacity-100 ring-2 ring-foreground ring-offset-2" : "opacity-60 hover:opacity-80"
+                  }`}
+                >
+                  <img src={img.src} alt={img.alt} className="w-full h-full object-cover" />
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* Info */}
+          <div>
+            <h1 className="font-serif text-[32px] mb-2">Kamiko Cube</h1>
+            <div className="text-2xl mb-6 tabular-nums">$49</div>
+            <p className="text-muted-foreground mb-6">
+              A physical 25-minute timer that sits on your desk and helps you start working. No app, no Bluetooth, no distractions.
+            </p>
+
+            {/* Color selector */}
+            <div className="text-sm font-medium mb-3">Color</div>
+            <div className="flex gap-3 mb-8">
+              <button
+                onClick={() => { setColor("black"); setMainImg(0); }}
+                className={`w-8 h-8 rounded-md border border-border bg-foreground relative ${
+                  color === "black" ? "ring-1 ring-foreground ring-offset-2" : ""
+                }`}
+                title="Matte Black"
+                aria-label="Matte Black"
+              />
+              <button
+                onClick={() => { setColor("white"); setMainImg(0); }}
+                className={`w-8 h-8 rounded-md border border-border bg-secondary relative ${
+                  color === "white" ? "ring-1 ring-foreground ring-offset-2" : ""
+                }`}
+                title="Stone White"
+                aria-label="Stone White"
+              />
+            </div>
+
+            <button className="w-full h-12 bg-primary text-primary-foreground rounded-md font-medium text-[15px] hover:opacity-90 transition-opacity mb-3">
+              Add to Cart
+            </button>
+            <button className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors mb-8">
+              Buy It Now
+            </button>
+
+            {/* Benefits list */}
+            <ul className="space-y-2 text-sm mb-8">
+              {["25-minute countdown, hardcoded", "Motion-activated start", "USB-C rechargeable, 3-week battery", "No app or subscription required", "30-day return guarantee"].map((b) => (
+                <li key={b} className="flex items-center gap-2">
+                  <span className="font-bold">✓</span> {b}
+                </li>
+              ))}
+            </ul>
+
+            {/* Shipping box */}
+            <div className="border border-border rounded-lg p-4 text-[13px] text-muted-foreground mb-6">
+              Free standard shipping (3–5 days). Express available at checkout. 30-day returns — no questions asked.
+            </div>
+
+            {/* Trust badges */}
+            <div className="flex justify-between gap-3 pt-8 border-t border-border">
+              {["Secure Checkout", "Free Shipping", "30-Day Returns", "1-Year Warranty"].map((badge) => (
+                <div key={badge} className="text-center flex-1">
+                  <div className="w-5 h-5 bg-border rounded mx-auto mb-2" />
+                  <div className="text-[10px] text-muted-foreground">{badge}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Reviews */}
+      <section ref={revealReviews} className="section-padding kamiko-container reveal">
+        <h2 className="font-serif text-[32px] mb-8">What people are saying.</h2>
+        <div className="grid md:grid-cols-3 gap-6">
+          {reviews.map((r) => (
+            <div key={r.name} className="bg-surface p-8 rounded-lg shadow-kamiko">
+              <div className="mb-3" style={{ color: "hsl(45, 93%, 47%)" }}>★★★★★</div>
+              <p className="italic mb-3">"{r.text}"</p>
+              <div className="text-[13px] font-semibold">{r.name}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Bundle */}
+      <section ref={revealBundle} className="section-padding kamiko-container reveal">
+        <h2 className="font-serif text-[32px] mb-8">Complete the desk.</h2>
+        <div className="grid md:grid-cols-3 gap-6">
+          {[{ name: "Kamiko Notebook", price: "$24" }, { name: "Kamiko Desk Mat", price: "$39" }].map((p) => (
+            <div key={p.name} className="bg-surface p-8 rounded-lg shadow-kamiko text-center">
+              <div className="aspect-square bg-placeholder rounded-lg mb-4 flex items-center justify-center text-sm text-muted-foreground">
+                {p.name}
+              </div>
+              <h3 className="font-sans font-medium text-lg">{p.name}</h3>
+              <div className="mb-4">{p.price}</div>
+              <button className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors">
+                Add to Cart
+              </button>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Product FAQ */}
+      <FAQSection items={productFAQ} title="Questions about the product." />
+
+      {/* Mobile sticky CTA */}
+      <div className="md:hidden fixed bottom-0 left-0 right-0 bg-surface border-t border-border p-4 flex justify-between items-center z-[1000]">
+        <div className="font-semibold">$49</div>
+        <button className="bg-primary text-primary-foreground px-6 py-3 rounded-md font-medium text-sm">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+  );
+}

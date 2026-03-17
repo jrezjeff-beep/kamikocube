@@ -1,16 +1,61 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { useState, useEffect } from "react";
+import { AnnouncementBar } from "@/components/kamiko/AnnouncementBar";
+import { Header } from "@/components/kamiko/Header";
+import { Hero } from "@/components/kamiko/Hero";
+import { ProblemSection } from "@/components/kamiko/ProblemSection";
+import { BenefitsSection } from "@/components/kamiko/BenefitsSection";
+import { HowItWorks } from "@/components/kamiko/HowItWorks";
+import { LifestyleSection } from "@/components/kamiko/LifestyleSection";
+import { ComparisonSection } from "@/components/kamiko/ComparisonSection";
+import { FAQSection } from "@/components/kamiko/FAQSection";
+import { FinalCTA } from "@/components/kamiko/FinalCTA";
+import { Footer } from "@/components/kamiko/Footer";
+import { ProductPage } from "@/components/kamiko/ProductPage";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
+const Index = () => {
+  const [page, setPage] = useState<"home" | "product">(
+    window.location.hash === "#product" ? "product" : "home"
+  );
+
+  const navigate = (p: "home" | "product") => {
+    setPage(p);
+    window.scrollTo(0, 0);
+    window.history.pushState(null, "", p === "product" ? "#product" : "#");
+  };
+
+  useEffect(() => {
+    const handler = () => {
+      setPage(window.location.hash === "#product" ? "product" : "home");
+    };
+    window.addEventListener("popstate", handler);
+    return () => window.removeEventListener("popstate", handler);
+  }, []);
+
   return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
+    <div className="min-h-screen">
+      <AnnouncementBar />
+      <Header onNavigate={navigate} />
+
+      {page === "home" ? (
+        <main className="animate-fade-in">
+          <Hero onBuy={() => navigate("product")} />
+          <ProblemSection />
+          <BenefitsSection />
+          <HowItWorks />
+          <LifestyleSection />
+          <ComparisonSection />
+          <FAQSection />
+          <FinalCTA onBuy={() => navigate("product")} />
+        </main>
+      ) : (
+        <main>
+          <ProductPage />
+        </main>
+      )}
+
+      <Footer onNavigate={navigate} />
     </div>
   );
 };
-
-const Index = PlaceholderIndex;
 
 export default Index;

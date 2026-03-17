@@ -1,0 +1,42 @@
+import { useReveal } from "@/hooks/useReveal";
+
+const benefits = [
+  { icon: "rect", title: "One motion to start", desc: "Lift and place the cube. The timer starts. No login, no settings, no decision fatigue." },
+  { icon: "circle", title: "No notifications. Ever.", desc: "Kamiko Cube has no app, no Bluetooth, no subscription. It just counts down." },
+  { icon: "diamond", title: "25 minutes by default", desc: "The Pomodoro interval, hardcoded. Enough time to go deep without burning out." },
+  { icon: "rounded", title: "Stays on your desk", desc: "Physical presence matters. You see it. It nudges you before you pick up your phone." },
+  { icon: "outline", title: "Honest LED display", desc: "Clean numbers. No animations, no color modes. You always know exactly how much time is left." },
+  { icon: "dot", title: "Resets your intention", desc: "When the timer ends, you decide whether to start another. That pause is the point." },
+];
+
+const icons: Record<string, JSX.Element> = {
+  rect: <svg width="16" height="16" viewBox="0 0 16 16"><rect width="12" height="12" x="2" y="2" fill="currentColor" /></svg>,
+  circle: <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="currentColor" /></svg>,
+  diamond: <svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8L8 2L14 8L8 14Z" fill="currentColor" /></svg>,
+  rounded: <svg width="16" height="16" viewBox="0 0 16 16"><rect width="10" height="10" x="3" y="3" rx="2" fill="currentColor" /></svg>,
+  outline: <svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 4H12V12H4V4Z" stroke="currentColor" fill="none" /></svg>,
+  dot: <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4" fill="currentColor" /></svg>,
+};
+
+export function BenefitsSection() {
+  const ref = useReveal();
+
+  return (
+    <section ref={ref} className="section-padding kamiko-container reveal">
+      <div className="text-center max-w-[640px] mx-auto mb-12">
+        <h2 className="font-serif text-[32px]">Built around how focus actually works.</h2>
+      </div>
+      <div className="grid md:grid-cols-3 gap-6">
+        {benefits.map((b) => (
+          <div key={b.title} className="bg-surface p-8 rounded-lg shadow-kamiko hover:shadow-kamiko-md transition-shadow">
+            <div className="w-8 h-8 bg-background rounded-md flex items-center justify-center mb-6">
+              {icons[b.icon]}
+            </div>
+            <h3 className="font-sans font-medium text-lg mb-2">{b.title}</h3>
+            <p className="text-sm text-muted-foreground">{b.desc}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
