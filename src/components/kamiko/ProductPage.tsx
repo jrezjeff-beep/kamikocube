@@ -135,7 +135,7 @@ export function ProductPage() {
         <div className="grid md:grid-cols-3 gap-6">
           {reviews.map((r) => (
             <div key={r.name} className="bg-surface p-8 rounded-lg shadow-kamiko">
-              <div className="mb-3 text-amber-400">★★★★★</div>
+              <div className="mb-3" style={{ color: "hsl(45, 93%, 47%)" }}>★★★★★</div>
               <p className="italic mb-3">"{r.text}"</p>
               <div className="text-[13px] font-semibold">{r.name}</div>
             </div>
