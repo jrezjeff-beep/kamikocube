@@ -41,6 +41,7 @@ const Index = () => {
         <main className="animate-fade-in">
           <Hero onBuy={() => navigate("product")} />
           <ProblemSection />
+          <WhySection />
           <BenefitsSection />
           <HowItWorks />
           <LifestyleSection />
