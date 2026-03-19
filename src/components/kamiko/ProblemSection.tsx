@@ -41,7 +41,7 @@ export function ProblemSection() {
   const ref = useReveal();
 
   return (
-    <section ref={ref} className="section-padding reveal bg-secondary/50">
+    <section id="how-it-works" ref={ref} className="section-padding reveal bg-secondary/50">
       <div className="kamiko-container">
         <p className="text-center text-muted-foreground text-[13px] tracking-[0.15em] uppercase mb-4">Simple by design</p>
         <h2 className="font-serif text-[32px] md:text-[38px] text-center mb-16">How It Works</h2>
