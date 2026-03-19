@@ -12,7 +12,7 @@ export function AnnouncementBar() {
     <div className="bg-foreground text-primary-foreground text-[13px] py-2 relative z-[1001] overflow-hidden">
       <div className="animate-ticker flex whitespace-nowrap">
         {repeated.map((text, i) => (
-          <span key={i} className="mx-16">{text}</span>
+          <span key={i} className="mx-8">{text}</span>
         ))}
       </div>
       <button
