@@ -5,13 +5,15 @@ export function AnnouncementBar() {
   const [visible, setVisible] = useState(true);
   if (!visible) return null;
 
-  const message = "Free shipping on all orders · 30-day money-back guarantee\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0Free shipping on all orders · 30-day money-back guarantee\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0";
+  const items = ["Free shipping on all orders", "30-day money-back guarantee"];
+  const repeated = [...items, ...items, ...items, ...items];
 
   return (
     <div className="bg-foreground text-primary-foreground text-[13px] py-2 relative z-[1001] overflow-hidden">
       <div className="animate-ticker flex whitespace-nowrap">
-        <span className="px-4">{message}</span>
-        <span className="px-4">{message}</span>
+        {repeated.map((text, i) => (
+          <span key={i} className="mx-16">{text}</span>
+        ))}
       </div>
       <button
         onClick={() => setVisible(false)}
