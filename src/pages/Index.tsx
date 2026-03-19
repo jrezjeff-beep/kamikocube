@@ -3,6 +3,7 @@ import { AnnouncementBar } from "@/components/kamiko/AnnouncementBar";
 import { Header } from "@/components/kamiko/Header";
 import { Hero } from "@/components/kamiko/Hero";
 import { ProblemSection } from "@/components/kamiko/ProblemSection";
+import { WhySection } from "@/components/kamiko/WhySection";
 import { BenefitsSection } from "@/components/kamiko/BenefitsSection";
 import { HowItWorks } from "@/components/kamiko/HowItWorks";
 import { LifestyleSection } from "@/components/kamiko/LifestyleSection";
