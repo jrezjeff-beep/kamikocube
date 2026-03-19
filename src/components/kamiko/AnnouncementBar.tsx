@@ -5,7 +5,7 @@ export function AnnouncementBar() {
   const [visible, setVisible] = useState(true);
   if (!visible) return null;
 
-  const message = "Free shipping on all orders · 30-day money-back guarantee · Free shipping on all orders · 30-day money-back guarantee · ";
+  const message = "Free shipping on all orders · 30-day money-back guarantee\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0Free shipping on all orders · 30-day money-back guarantee\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0";
 
   return (
     <div className="bg-foreground text-primary-foreground text-[13px] py-2 relative z-[1001] overflow-hidden">
