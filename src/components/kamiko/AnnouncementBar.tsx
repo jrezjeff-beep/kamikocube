@@ -5,12 +5,17 @@ export function AnnouncementBar() {
   const [visible, setVisible] = useState(true);
   if (!visible) return null;
 
+  const message = "Free shipping on all orders · 30-day money-back guarantee · Free shipping on all orders · 30-day money-back guarantee · ";
+
   return (
-    <div className="bg-foreground text-primary-foreground text-[13px] py-2 text-center relative z-[1001]">
-      Free shipping on all orders · 30-day returns
+    <div className="bg-foreground text-primary-foreground text-[13px] py-2 relative z-[1001] overflow-hidden">
+      <div className="animate-ticker flex whitespace-nowrap">
+        <span className="px-4">{message}</span>
+        <span className="px-4">{message}</span>
+      </div>
       <button
         onClick={() => setVisible(false)}
-        className="absolute right-4 top-1/2 -translate-y-1/2 opacity-60 hover:opacity-100 transition-opacity"
+        className="absolute right-4 top-1/2 -translate-y-1/2 opacity-60 hover:opacity-100 transition-opacity bg-foreground pl-4"
         aria-label="Dismiss announcement"
       >
         <X size={16} />
