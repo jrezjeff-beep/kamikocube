@@ -47,7 +47,7 @@ export function ProblemSection() {
           <div className="h-px w-12 bg-muted-foreground/40" />
           <p className="text-muted-foreground text-[13px] tracking-[0.15em] uppercase">How It Works</p>
         </div>
-        <h2 className="font-serif text-[32px] md:text-[42px] text-left mb-6">Three steps. That's all it takes.</h2>
+        <h2 className="text-[32px] md:text-[42px] text-left mb-6" style={{ fontFamily: "'Cormorant Garamond', serif" }}>Three steps. That's all it takes.</h2>
         <p className="text-muted-foreground text-[15px] leading-relaxed max-w-[520px] mb-14">
           No accounts. No setup. No learning curve. Just a single, intentional gesture to start your focus session.
         </p>
