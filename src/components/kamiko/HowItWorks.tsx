@@ -42,8 +42,8 @@ export function HowItWorks({ onBuy }: Props) {
         {/* CTA Box */}
         <div className="bg-[#E8E0D4] rounded-2xl px-6 py-8 md:px-12 md:py-10 flex flex-col md:flex-row items-center md:items-center justify-between gap-6">
           <div className="text-center md:text-left">
-            <h3 className="font-serif text-[28px] md:text-[34px] leading-tight text-primary-foreground mb-2">
-              Ready to stop planning and start working.
+            <h3 className="font-serif text-[28px] md:text-[34px] leading-tight text-foreground mb-2">
+               Ready to stop planning and start working.
             </h3>
             <p className="text-primary-foreground/70 text-[15px]">
               Kamiko Cube. $30. Free shipping. 30-day returns.
