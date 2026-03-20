@@ -30,7 +30,7 @@ export function BenefitsSection() {
       </div>
       <div className="grid md:grid-cols-3 gap-6">
         {benefits.map((b) => (
-          <div key={b.title} className="bg-surface p-8 rounded-lg shadow-kamiko hover:shadow-kamiko-md transition-shadow">
+          <div key={b.title} className="bg-card p-8 rounded-xl border border-border hover:shadow-[var(--shadow-md)] transition-all duration-300 hover:-translate-y-1">
             <div className="w-8 h-8 bg-background rounded-md flex items-center justify-center mb-6">
               {icons[b.icon]}
             </div>
