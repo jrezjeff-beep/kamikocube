@@ -14,7 +14,7 @@ export function FounderSection() {
           />
         </div>
 
-        <blockquote className="font-sans italic font-light text-[22px] md:text-[26px] leading-[1.4] text-foreground mb-4">
+        <blockquote className="italic font-light text-[22px] md:text-[26px] leading-[1.4] text-foreground mb-4" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
           "I built Kamiko because I kept starting my timer on my phone and ending up on Instagram."
         </blockquote>
 
