@@ -19,25 +19,6 @@ export function HowItWorks({ onBuy }: Props) {
   return (
     <section ref={ref} className="section-padding reveal">
       <div className="kamiko-container">
-        {/* Lifestyle grid */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 mb-10 md:mb-14">
-          {scenes.map((s) =>
-          <div
-            key={s.label}
-            className={`relative overflow-hidden rounded-lg group ${s.span}`}>
-            
-              <img
-              src={s.img}
-              alt={s.label}
-              className="w-full h-full object-cover aspect-[4/3] transition-transform duration-500 group-hover:scale-105" />
-            
-              
-              <span className="absolute bottom-3 left-4 text-primary-foreground text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                {s.label}
-              </span>
-            </div>
-          )}
-        </div>
 
         {/* CTA Box */}
         <div className="bg-[#E8E0D4] rounded-2xl px-6 py-8 md:px-12 md:py-10 flex flex-col md:flex-row items-center md:items-center justify-between gap-6">
