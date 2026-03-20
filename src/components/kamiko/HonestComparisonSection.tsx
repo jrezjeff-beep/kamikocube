@@ -49,8 +49,8 @@ export function HonestComparisonSection() {
       <div className="max-w-[800px] mx-auto flex flex-col md:flex-row md:items-stretch gap-6 md:gap-0">
         {/* Phone card */}
         <div
-          className="flex-1 rounded-2xl p-6 md:p-8 border"
-          style={{ background: "#f7f7f5", borderColor: "#e0ddd8" }}
+          className="flex-1 rounded-2xl p-6 md:p-8"
+          style={{ background: "#1a1a2e" }}
         >
           <div className="flex items-center gap-2 mb-6">
             <Smartphone size={16} className="text-muted-foreground" />
