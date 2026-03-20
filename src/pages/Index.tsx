@@ -48,7 +48,7 @@ const Index = () => {
           <HowItWorks onBuy={() => navigate("product")} />
           <HonestComparisonSection />
           <LifestyleSection />
-          <ComparisonSection />
+          {/* ComparisonSection removed - replaced by HonestComparisonSection */}
           <FounderSection />
           <FAQSection />
           <FinalCTA onBuy={() => navigate("product")} />

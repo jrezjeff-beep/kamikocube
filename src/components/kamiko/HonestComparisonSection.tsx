@@ -49,12 +49,12 @@ export function HonestComparisonSection() {
       <div className="max-w-[800px] mx-auto flex flex-col md:flex-row md:items-stretch gap-6 md:gap-0">
         {/* Phone card */}
         <div
-          className="flex-1 rounded-2xl p-6 md:p-8 border"
-          style={{ background: "#f7f7f5", borderColor: "#e0ddd8" }}
+          className="flex-1 rounded-2xl p-6 md:p-8"
+          style={{ background: "#1a1a2e" }}
         >
           <div className="flex items-center gap-2 mb-6">
-            <Smartphone size={16} className="text-muted-foreground" />
-            <span className="text-[11px] tracking-[0.15em] uppercase text-muted-foreground font-medium">
+            <Smartphone size={16} style={{ color: "rgba(255,255,255,0.5)" }} />
+            <span className="text-[11px] tracking-[0.15em] uppercase font-medium" style={{ color: "rgba(255,255,255,0.5)" }}>
               Phone timer
             </span>
           </div>
@@ -66,7 +66,7 @@ export function HonestComparisonSection() {
                   className="shrink-0 mt-0.5"
                   style={{ color: "#c45c5c" }}
                 />
-                <p className="text-sm leading-relaxed text-foreground">
+                <p className="text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.9)" }}>
                   {point}
                 </p>
               </div>
@@ -85,15 +85,12 @@ export function HonestComparisonSection() {
 
         {/* Kamiko card */}
         <div
-          className="flex-1 rounded-2xl p-6 md:p-8"
-          style={{ background: "#1a1a2e" }}
+          className="flex-1 rounded-2xl p-6 md:p-8 border"
+          style={{ background: "#f7f7f5", borderColor: "#e0ddd8" }}
         >
           <div className="flex items-center gap-2 mb-6">
-            <Box size={16} style={{ color: "rgba(255,255,255,0.5)" }} />
-            <span
-              className="text-[11px] tracking-[0.15em] uppercase font-medium"
-              style={{ color: "rgba(255,255,255,0.5)" }}
-            >
+            <Box size={16} className="text-muted-foreground" />
+            <span className="text-[11px] tracking-[0.15em] uppercase text-muted-foreground font-medium">
               Kamiko Cube
             </span>
           </div>
@@ -105,10 +102,7 @@ export function HonestComparisonSection() {
                   className="shrink-0 mt-0.5"
                   style={{ color: "#6fbf73" }}
                 />
-                <p
-                  className="text-sm leading-relaxed"
-                  style={{ color: "rgba(255,255,255,0.9)" }}
-                >
+                <p className="text-sm leading-relaxed text-foreground">
                   {point}
                 </p>
               </div>
