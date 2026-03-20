@@ -13,8 +13,8 @@ export function WhySection() {
             <img
               src={studioImg}
               alt="The story behind Kamiko Cube"
-              className="absolute inset-0 w-full h-full object-cover"
-            />
+              className="absolute inset-0 w-full h-full object-cover" />
+            
             <div className="absolute inset-0 bg-gradient-to-t from-foreground/30 to-transparent" />
           </div>
 
@@ -24,7 +24,7 @@ export function WhySection() {
               <div className="h-px w-12 bg-muted-foreground/40" />
               <span className="text-[13px] uppercase tracking-[0.15em] text-muted-foreground">Why It Exists</span>
             </div>
-            <h2 className="font-serif text-[28px] md:text-[38px] leading-[1.15] mb-8">
+            <h2 className="font-serif text-[28px] leading-[1.15] mb-8 md:text-2xl">
               Your phone was never designed to help you start.
             </h2>
 
@@ -48,6 +48,6 @@ export function WhySection() {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 }
