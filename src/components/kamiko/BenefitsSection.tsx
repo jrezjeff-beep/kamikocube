@@ -5,8 +5,6 @@ const benefits = [
   { icon: "circle", title: "No notifications. Ever.", desc: "Kamiko Cube has no app, no Bluetooth, no subscription. It just counts down." },
   { icon: "diamond", title: "25 minutes by default", desc: "The Pomodoro interval, hardcoded. Enough time to go deep without burning out." },
   { icon: "rounded", title: "Stays on your desk", desc: "Physical presence matters. You see it. It nudges you before you pick up your phone." },
-  { icon: "outline", title: "Honest LED display", desc: "Clean numbers. No animations, no color modes. You always know exactly how much time is left." },
-  { icon: "dot", title: "Resets your intention", desc: "When the timer ends, you decide whether to start another. That pause is the point." },
 ];
 
 const icons: Record<string, JSX.Element> = {
@@ -28,7 +26,7 @@ export function BenefitsSection() {
         <div className="h-px w-12 bg-foreground/20 mb-4" />
         <h2 className="font-serif text-[32px]">Built around how focus actually works.</h2>
       </div>
-      <div className="grid md:grid-cols-3 gap-6">
+      <div className="grid md:grid-cols-2 gap-6">
         {benefits.map((b) => (
           <div key={b.title} className="bg-card p-8 rounded-xl border border-border hover:shadow-[var(--shadow-md)] transition-all duration-300 hover:-translate-y-1">
             <div className="w-8 h-8 bg-background rounded-md flex items-center justify-center mb-6">
