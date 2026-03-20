@@ -14,7 +14,7 @@ export function FounderSection() {
           />
         </div>
 
-        <blockquote className="font-serif italic font-normal text-[22px] md:text-[26px] leading-[1.4] text-foreground mb-4">
+        <blockquote className="font-sans italic font-light text-[22px] md:text-[26px] leading-[1.4] text-foreground mb-4">
           "I built Kamiko because I kept starting my timer on my phone and ending up on Instagram."
         </blockquote>
 
