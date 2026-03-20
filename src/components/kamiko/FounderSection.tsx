@@ -14,14 +14,16 @@ export function FounderSection() {
           />
         </div>
 
-        <blockquote className="font-serif text-[22px] md:text-[26px] leading-[1.4] text-foreground mb-6">
-          "I built Kamiko because I was tired of needing willpower just to start a timer."
+        <blockquote className="font-serif italic font-normal text-[22px] md:text-[26px] leading-[1.4] text-foreground mb-4">
+          "I built Kamiko because I kept starting my timer on my phone and ending up on Instagram."
         </blockquote>
+
+        <p className="text-sm text-muted-foreground mb-6">That's why Kamiko has no app, no phone dependency — just a physical timer that keeps you honest.</p>
 
         <div className="h-px w-12 bg-muted-foreground/40 mx-auto mb-4" />
 
-        <p className="text-sm font-medium text-foreground tracking-wide">Alex Kamiko</p>
-        <p className="text-xs text-muted-foreground uppercase tracking-[0.15em] mt-1">Founder & Designer</p>
+        <p className="text-sm font-medium text-foreground tracking-wide">Bill</p>
+        <p className="text-xs text-muted-foreground uppercase tracking-[0.15em] mt-1">Founder, Kamiko</p>
       </div>
     </section>
   );
