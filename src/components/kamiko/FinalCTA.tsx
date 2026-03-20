@@ -4,7 +4,7 @@ interface Props {
 
 export function FinalCTA({ onBuy }: Props) {
   return (
-    <section className="section-padding bg-[hsl(var(--cta-bg))] text-foreground text-center">
+    <section className="section-padding bg-[hsl(var(--cta-bg))] text-foreground text-center w-full">
       <div className="kamiko-container">
         <h2 className="font-serif text-[40px] mb-2">Stop planning to focus. Start.</h2>
         <p className="opacity-80 mx-auto mb-8 max-w-[65ch]">Kamiko Cube. $30. Free shipping. 30-day money-back guarantee.</p>
