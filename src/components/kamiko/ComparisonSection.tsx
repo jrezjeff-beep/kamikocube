@@ -1,11 +1,11 @@
 import { useReveal } from "@/hooks/useReveal";
 
 const rows = [
-  { feature: "No distractions", kamiko: "✓", app: "✗", other: "varies" },
-  { feature: "Physical presence", kamiko: "✓", app: "✗", other: "✓" },
-  { feature: "Works without a phone", kamiko: "✓", app: "✗", other: "✓" },
-  { feature: "No subscription", kamiko: "✓", app: "often ✗", other: "✓" },
-  { feature: "Actually helps you start", kamiko: "✓", app: "rarely", other: "rarely" },
+  { feature: "No distractions", kamiko: "✓", app: "✗" },
+  { feature: "Physical presence", kamiko: "✓", app: "✗" },
+  { feature: "Works without a phone", kamiko: "✓", app: "✗" },
+  { feature: "No subscription", kamiko: "✓", app: "often ✗" },
+  { feature: "Actually helps you start", kamiko: "✓", app: "rarely" },
 ];
 
 export function ComparisonSection() {
