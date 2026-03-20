@@ -45,7 +45,7 @@ export function HowItWorks({ onBuy }: Props) {
             <h3 className="font-serif text-[28px] md:text-[34px] leading-tight text-foreground mb-2">
                Ready to stop planning and start working.
             </h3>
-            <p className="text-primary-foreground/70 text-[15px]">
+            <p className="text-foreground/70 text-[15px]">
               Kamiko Cube. $30. Free shipping. 30-day returns.
             </p>
           </div>
