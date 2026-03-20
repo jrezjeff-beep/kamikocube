@@ -47,24 +47,27 @@ export function ProblemSection() {
           <div className="h-px w-12 bg-muted-foreground/40" />
           <p className="text-muted-foreground text-[13px] tracking-[0.15em] uppercase">How It Works</p>
         </div>
-        <h2 className="font-serif text-[32px] md:text-[42px] text-left mb-16">Three steps. That's all it takes.</h2>
+        <h2 className="font-serif text-[32px] md:text-[42px] text-left mb-6">Three steps. That's all it takes.</h2>
+        <p className="text-muted-foreground text-[15px] leading-relaxed max-w-[520px] mb-14">
+          No accounts. No setup. No learning curve. Just a single, intentional gesture to start your focus session.
+        </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-[960px] mx-auto relative">
-          {/* Connecting line on desktop */}
-          <div className="hidden md:block absolute top-[52px] left-[16.67%] right-[16.67%] h-px bg-border" />
-
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[960px] mx-auto">
           {steps.map((step, i) => (
             <div
               key={step.number}
-              className="relative bg-card rounded-xl border border-border p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-md)]"
+              className="relative bg-card rounded-xl border border-border p-7 md:p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-md)] group"
               style={{ animationDelay: `${i * 120}ms` }}
             >
-              <div className="w-[72px] h-[72px] rounded-full bg-secondary flex items-center justify-center mx-auto mb-5 text-foreground">
+              <span className="absolute top-6 right-6 text-[48px] font-serif text-muted-foreground/10 leading-none select-none">
+                {step.number}
+              </span>
+
+              <div className="w-14 h-14 rounded-lg bg-secondary flex items-center justify-center mb-6 text-foreground group-hover:bg-accent group-hover:text-accent-foreground transition-colors duration-300">
                 {step.icon}
               </div>
-              <span className="text-[11px] tracking-[0.2em] uppercase text-muted-foreground font-medium">Step {step.number}</span>
-              <h3 className="font-serif text-[22px] mt-2 mb-3">{step.title}</h3>
-              <p className="text-muted-foreground text-[15px] leading-relaxed">{step.description}</p>
+              <h3 className="font-serif text-[22px] mb-3">{step.title}</h3>
+              <p className="text-muted-foreground text-[15px] leading-[1.7]">{step.description}</p>
             </div>
           ))}
         </div>
