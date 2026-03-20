@@ -25,7 +25,9 @@ export function FAQSection({ items = defaultFAQ, title = "Questions." }: Props) 
 
   return (
     <section id="faq" ref={ref} className="section-padding kamiko-container reveal">
-      <h2 className="font-serif text-[32px] mb-12">{title}</h2>
+      <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">Common Questions</p>
+      <div className="h-px w-12 bg-muted-foreground/40 mb-4" />
+      <h2 className="font-serif text-[32px] mb-12">Everything you need to know.</h2>
       <div>
         {items.map((item, i) => (
           <div key={i} className="border-b border-border">
