@@ -32,7 +32,7 @@ export function ComparisonSection() {
                 <td className="p-4 border-b border-border">{r.feature}</td>
                 <td className={`p-4 border-b border-border font-bold ${r.kamiko === "✓" ? "text-foreground" : "text-muted-foreground opacity-50"}`}>{r.kamiko}</td>
                 <td className={`p-4 border-b border-border ${r.app === "✗" || r.app.includes("✗") ? "text-muted-foreground opacity-50" : "text-muted-foreground"}`}>{r.app}</td>
-                <td className={`p-4 border-b border-border ${r.other === "rarely" ? "text-muted-foreground opacity-50" : "text-muted-foreground"}`}>{r.other}</td>
+                
               </tr>
             ))}
           </tbody>
