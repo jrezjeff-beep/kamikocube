@@ -8,22 +8,22 @@ export function Hero({ onBuy }: HeroProps) {
   return (
     <section
       className="relative min-h-[85vh] flex items-center bg-cover bg-center bg-no-repeat"
-      style={{ backgroundImage: `url(${heroImg})` }}
-    >
+      style={{ backgroundImage: `url(${heroImg})` }}>
+      
       <div className="absolute inset-0 bg-foreground/50" />
       <div className="relative z-10 section-padding kamiko-container w-full">
         <div className="max-w-xl text-center md:text-left">
           <h1 className="font-serif text-[40px] md:text-[56px] leading-[1.1] mb-6 text-primary-foreground">
             Flip once.<br />Start working.
           </h1>
-          <p className="text-lg text-primary-foreground/80 mb-8 max-w-[65ch]">
+          <p className="text-lg text-primary-foreground/80 mb-8 max-w-[65ch] text-center">
             A physical timer cube that removes the friction of starting. No app. No distractions. Just focused work.
+          
+          
           </p>
           <div className="flex flex-col md:flex-row items-center gap-6">
-            <button
-              onClick={onBuy}
-              className="bg-primary-foreground text-primary px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all w-full md:w-auto"
-            >
+            <button onClick={onBuy} className="bg-primary-foreground text-primary px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all w-full md:w-auto">
+              
               Get Your Kamiko Cube — $49
             </button>
             <a href="#how-it-works" className="text-sm font-medium text-primary-foreground/80 hover:text-primary-foreground transition-colors">
@@ -34,11 +34,11 @@ export function Hero({ onBuy }: HeroProps) {
           {/* Review snippet */}
           <div className="mt-10 flex items-center gap-3">
             <div className="flex -space-x-1">
-              {[...Array(5)].map((_, i) => (
-                <svg key={i} className="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+              {[...Array(5)].map((_, i) =>
+              <svg key={i} className="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                 </svg>
-              ))}
+              )}
             </div>
             <p className="text-sm text-primary-foreground/70">
               <span className="text-primary-foreground font-medium">4.9/5</span> — loved by 2,000+ focused workers
@@ -46,6 +46,6 @@ export function Hero({ onBuy }: HeroProps) {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>);
+
 }
