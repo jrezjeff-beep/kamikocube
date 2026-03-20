@@ -46,6 +46,7 @@ const Index = () => {
           <WhySection />
           <BenefitsSection />
           <HowItWorks onBuy={() => navigate("product")} />
+          <HonestComparisonSection />
           <LifestyleSection />
           <ComparisonSection />
           <FounderSection />
