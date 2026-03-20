@@ -66,7 +66,7 @@ export function HonestComparisonSection() {
                   className="shrink-0 mt-0.5"
                   style={{ color: "#c45c5c" }}
                 />
-                <p className="text-sm leading-relaxed text-foreground">
+                <p className="text-sm leading-relaxed" style={{ color: "rgba(255,255,255,0.9)" }}>
                   {point}
                 </p>
               </div>
