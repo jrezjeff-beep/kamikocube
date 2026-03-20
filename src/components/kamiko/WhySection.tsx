@@ -37,6 +37,13 @@ export function WhySection() {
               </p>
             </div>
 
+            <div className="flex items-start gap-4 mt-8">
+              <div className="w-px min-h-full bg-muted-foreground/40 shrink-0" />
+              <p className="text-[15px] text-muted-foreground leading-[1.75]">
+                One physical object. One decision. One session.
+              </p>
+            </div>
+
             <div className="mt-8 pt-8 border-t border-border">
               <p className="font-serif text-[18px] md:text-[20px] leading-[1.5] text-foreground">
                 "The best productivity tool is the one that gets out of your way."
