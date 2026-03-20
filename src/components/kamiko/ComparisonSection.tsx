@@ -23,7 +23,7 @@ export function ComparisonSection() {
               <th className="text-left p-4 font-medium text-muted-foreground border-b border-border">Feature</th>
               <th className="text-left p-4 font-medium text-muted-foreground border-b border-border">Kamiko Cube</th>
               <th className="text-left p-4 font-medium text-muted-foreground border-b border-border">Timer App</th>
-              <th className="text-left p-4 font-medium text-muted-foreground border-b border-border">Other Gadgets</th>
+              
             </tr>
           </thead>
           <tbody>
