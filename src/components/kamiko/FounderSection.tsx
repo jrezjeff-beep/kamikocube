@@ -24,7 +24,7 @@ export function FounderSection() {
 
         <div className="h-px w-12 bg-muted-foreground/40 mb-4" />
 
-        <p className="text-sm font-medium text-foreground tracking-wide">Bill</p>
+        <p className="text-sm font-medium text-[#C4A882] tracking-wide">Bill</p>
         <p className="text-xs text-muted-foreground uppercase tracking-[0.15em] mt-1">Founder, Kamiko</p>
       </div>
     </section>
