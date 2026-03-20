@@ -89,11 +89,8 @@ export function HonestComparisonSection() {
           style={{ background: "#f7f7f5", borderColor: "#e0ddd8" }}
         >
           <div className="flex items-center gap-2 mb-6">
-            <Box size={16} style={{ color: "rgba(255,255,255,0.5)" }} />
-            <span
-              className="text-[11px] tracking-[0.15em] uppercase font-medium"
-              style={{ color: "rgba(255,255,255,0.5)" }}
-            >
+            <Box size={16} className="text-muted-foreground" />
+            <span className="text-[11px] tracking-[0.15em] uppercase text-muted-foreground font-medium">
               Kamiko Cube
             </span>
           </div>
