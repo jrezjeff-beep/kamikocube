@@ -20,11 +20,12 @@ export function WhySection() {
 
           {/* Text side */}
           <div className="flex flex-col justify-center p-8 md:p-12 lg:p-16">
-            <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-4 block">
-              Our Story
-            </span>
+            <div className="flex items-center gap-4 mb-4">
+              <div className="h-px w-12 bg-muted-foreground/40" />
+              <span className="text-[13px] uppercase tracking-[0.15em] text-muted-foreground">Why It Exists</span>
+            </div>
             <h2 className="font-serif text-[28px] md:text-[38px] leading-[1.15] mb-8">
-              Why We Made This
+              Your phone was never designed to help you start.
             </h2>
 
             <div className="space-y-5 text-muted-foreground text-[15px] leading-[1.75]">
