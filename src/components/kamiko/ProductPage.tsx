@@ -51,13 +51,13 @@ export function ProductPage() {
                 className="w-full aspect-square object-cover rounded-lg transition-opacity duration-300"
               />
             </div>
-            <div className="grid grid-cols-4 gap-4">
+            <div className="grid grid-cols-4 gap-2 sm:gap-4">
               {currentGallery.map((img, i) => (
                 <button
                   key={i}
                   onClick={() => setMainImg(i)}
-                  className={`aspect-square rounded overflow-hidden transition-all ${
-                    mainImg === i ? "opacity-100 ring-2 ring-foreground ring-offset-2" : "opacity-60 hover:opacity-80"
+                  className={`aspect-square rounded-md overflow-hidden transition-all ${
+                    mainImg === i ? "opacity-100 ring-2 ring-foreground ring-offset-1 sm:ring-offset-2" : "opacity-60 hover:opacity-80"
                   }`}
                 >
                   <img src={img.src} alt={img.alt} className="w-full h-full object-cover" />
