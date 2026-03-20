@@ -43,7 +43,7 @@ const Index = () => {
           <ProblemSection />
           <WhySection />
           <BenefitsSection />
-          <HowItWorks />
+          <HowItWorks onBuy={() => navigate("product")} />
           <LifestyleSection />
           <ComparisonSection />
           <FAQSection />
