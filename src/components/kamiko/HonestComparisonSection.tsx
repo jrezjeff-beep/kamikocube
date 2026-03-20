@@ -85,8 +85,8 @@ export function HonestComparisonSection() {
 
         {/* Kamiko card */}
         <div
-          className="flex-1 rounded-2xl p-6 md:p-8"
-          style={{ background: "#1a1a2e" }}
+          className="flex-1 rounded-2xl p-6 md:p-8 border"
+          style={{ background: "#f7f7f5", borderColor: "#e0ddd8" }}
         >
           <div className="flex items-center gap-2 mb-6">
             <Box size={16} style={{ color: "rgba(255,255,255,0.5)" }} />
