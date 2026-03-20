@@ -24,6 +24,8 @@ export function BenefitsSection() {
   return (
     <section ref={ref} className="section-padding kamiko-container reveal">
       <div className="text-center max-w-[640px] mx-auto mb-12">
+        <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground mb-3">Built Different</p>
+        <div className="h-px w-12 bg-foreground/20 mx-auto mb-4" />
         <h2 className="font-serif text-[32px]">Built around how focus actually works.</h2>
       </div>
       <div className="grid md:grid-cols-3 gap-6">
