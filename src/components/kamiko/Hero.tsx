@@ -44,6 +44,18 @@ export function Hero({ onBuy }: HeroProps) {
               <span className="text-primary-foreground font-medium">4.9/5</span> — loved by 2,000+ focused workers
             </p>
           </div>
+
+          {/* Social proof badges */}
+          <div className="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-2">
+            {["30-Day Returns", "Free Shipping", "No App Required"].map((label) => (
+              <span key={label} className="flex items-center gap-1.5 text-xs uppercase tracking-[0.12em] text-primary-foreground/70 font-medium">
+                <svg className="w-3.5 h-3.5 text-primary-foreground/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                {label}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>);
