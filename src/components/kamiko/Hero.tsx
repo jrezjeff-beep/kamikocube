@@ -41,7 +41,7 @@ export function Hero({ onBuy }: HeroProps) {
               )}
             </div>
             <p className="text-sm text-primary-foreground/70">
-              <span className="text-primary-foreground font-medium">4.9/5</span> — loved by 2,000+ focused workers
+              <span className="text-primary-foreground font-medium">4.9/5</span> — "Finally stopped losing hours to my phone. I placed it on my desk and just… started." &nbsp;&nbsp;&nbsp;&nbsp;-Dwayne J.
             </p>
           </div>
 
