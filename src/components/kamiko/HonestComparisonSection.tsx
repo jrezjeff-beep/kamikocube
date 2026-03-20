@@ -53,8 +53,8 @@ export function HonestComparisonSection() {
           style={{ background: "#1a1a2e" }}
         >
           <div className="flex items-center gap-2 mb-6">
-            <Smartphone size={16} className="text-muted-foreground" />
-            <span className="text-[11px] tracking-[0.15em] uppercase text-muted-foreground font-medium">
+            <Smartphone size={16} style={{ color: "rgba(255,255,255,0.5)" }} />
+            <span className="text-[11px] tracking-[0.15em] uppercase font-medium" style={{ color: "rgba(255,255,255,0.5)" }}>
               Phone timer
             </span>
           </div>
