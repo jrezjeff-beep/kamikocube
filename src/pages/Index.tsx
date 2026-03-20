@@ -8,6 +8,7 @@ import { BenefitsSection } from "@/components/kamiko/BenefitsSection";
 import { HowItWorks } from "@/components/kamiko/HowItWorks";
 import { LifestyleSection } from "@/components/kamiko/LifestyleSection";
 import { ComparisonSection } from "@/components/kamiko/ComparisonSection";
+import { FounderSection } from "@/components/kamiko/FounderSection";
 import { FAQSection } from "@/components/kamiko/FAQSection";
 import { FinalCTA } from "@/components/kamiko/FinalCTA";
 import { Footer } from "@/components/kamiko/Footer";
@@ -46,6 +47,7 @@ const Index = () => {
           <HowItWorks onBuy={() => navigate("product")} />
           <LifestyleSection />
           <ComparisonSection />
+          <FounderSection />
           <FAQSection />
           <FinalCTA onBuy={() => navigate("product")} />
         </main>
