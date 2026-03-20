@@ -18,7 +18,9 @@ export function FounderSection() {
           "I built Kamiko because I kept starting my timer on my phone and ending up on Instagram."
         </blockquote>
 
-        <p className="text-sm text-muted-foreground mb-6">That's why Kamiko has no app, no phone dependency — just a physical timer that keeps you honest.</p>
+        <p className="text-sm text-muted-foreground mb-3">I needed something with no screen, no app, no way to get distracted. Just a physical object that meant one thing: work starts now.</p>
+
+        <p className="text-sm text-muted-foreground mb-6">That's how the Kamiko Cube was born — a single-purpose timer you can hold in your hand. No syncing, no notifications, no updates. Just 25 minutes of uninterrupted focus, every time you flip it.</p>
 
         <div className="h-px w-12 bg-muted-foreground/40 mb-4" />
 
