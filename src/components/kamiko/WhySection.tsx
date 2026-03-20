@@ -30,10 +30,10 @@ export function WhySection() {
 
             <div className="space-y-5 text-muted-foreground text-[15px] leading-[1.75]">
               <p>
-                We kept reaching for our phones to set a timer — and then losing 20 minutes to notifications. The tools meant to help us focus were the very things pulling us away.
+                ​Every time you pick it up to "quickly check something," you lose 20 minutes. Not because you're lazy — because starting is genuinely hard, and your phone makes it easier to not start.
               </p>
               <p>
-                So we built something deliberately simple. No screen. No app. No sync. Just a physical object that turns starting into a single gesture — pick it up, set it down, and work.
+                ​Kamiko Cube is a physical interrupt. It gives your brain a clear, tactile signal: this is when work begins.
               </p>
             </div>
 
