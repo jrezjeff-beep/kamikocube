@@ -43,8 +43,12 @@ export function ProblemSection() {
   return (
     <section id="how-it-works" ref={ref} className="section-padding reveal bg-secondary/50">
       <div className="kamiko-container">
-        <p className="text-center text-muted-foreground text-[13px] tracking-[0.15em] uppercase mb-4">Simple by design</p>
-        <h2 className="font-serif text-[32px] md:text-[38px] text-center mb-16">How It Works</h2>
+        <div className="flex items-center justify-center gap-4 mb-4">
+          <div className="h-px w-12 bg-muted-foreground/40" />
+          <p className="text-muted-foreground text-[13px] tracking-[0.15em] uppercase">How It Works</p>
+          <div className="h-px w-12 bg-muted-foreground/40" />
+        </div>
+        <h2 className="font-serif text-[32px] md:text-[42px] text-center mb-16">Three steps. That's all it takes.</h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-[960px] mx-auto relative">
           {/* Connecting line on desktop */}
