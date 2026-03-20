@@ -5,8 +5,8 @@ export function FounderSection() {
 
   return (
     <section ref={ref} className="section-padding kamiko-container reveal">
-      <div className="max-w-[640px] mx-auto text-center">
-        <div className="w-20 h-20 mx-auto mb-6 rounded-full ring-2 ring-border overflow-hidden bg-secondary">
+      <div className="max-w-[640px] text-left">
+        <div className="w-20 h-20 mb-6 rounded-full ring-2 ring-border overflow-hidden bg-secondary">
           <img
             src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face"
             alt="Founder portrait"
@@ -20,7 +20,7 @@ export function FounderSection() {
 
         <p className="text-sm text-muted-foreground mb-6">That's why Kamiko has no app, no phone dependency — just a physical timer that keeps you honest.</p>
 
-        <div className="h-px w-12 bg-muted-foreground/40 mx-auto mb-4" />
+        <div className="h-px w-12 bg-muted-foreground/40 mb-4" />
 
         <p className="text-sm font-medium text-foreground tracking-wide">Bill</p>
         <p className="text-xs text-muted-foreground uppercase tracking-[0.15em] mt-1">Founder, Kamiko</p>
