@@ -51,7 +51,7 @@ export function HowItWorks({ onBuy }: Props) {
           </div>
           <button
             onClick={onBuy}
-            className="shrink-0 bg-primary-foreground text-foreground px-8 py-3.5 rounded-lg text-[15px] font-semibold tracking-wide hover:opacity-90 hover:-translate-y-px transition-all whitespace-nowrap">
+            className="shrink-0 bg-foreground text-primary-foreground px-8 py-3.5 rounded-lg text-[15px] font-semibold tracking-wide hover:opacity-90 hover:-translate-y-px transition-all whitespace-nowrap">
             
             GET YOUR KAMIKO CUBE
           </button>
