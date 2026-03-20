@@ -8,7 +8,7 @@ const benefits = [
 ];
 
 const icons: Record<string, JSX.Element> = {
-  rect: <svg width="16" height="16" viewBox="0 0 16 16"><rect width="12" height="12" x="2" y="2" fill="currentColor" /></svg>,
+  rect: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>,
   circle: <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" fill="currentColor" /></svg>,
   diamond: <svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8L8 2L14 8L8 14Z" fill="currentColor" /></svg>,
   rounded: <svg width="16" height="16" viewBox="0 0 16 16"><rect width="10" height="10" x="3" y="3" rx="2" fill="currentColor" /></svg>,
