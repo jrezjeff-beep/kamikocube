@@ -14,7 +14,11 @@ export function LifestyleSection() {
 
   return (
     <section ref={ref} className="section-padding kamiko-container reveal">
-      <div className="text-center max-w-[640px] mx-auto mb-12">
+      <div className="max-w-[640px] mx-auto mb-12">
+        <div className="flex items-center gap-3 mb-4">
+          <div className="h-px w-8 bg-foreground" />
+          <span className="text-xs tracking-[0.2em] uppercase text-muted-foreground">In the Wild</span>
+        </div>
         <h2 className="font-serif text-[32px] text-left">For the desk that takes work seriously.</h2>
       </div>
       <div className="grid grid-cols-3 gap-6">
