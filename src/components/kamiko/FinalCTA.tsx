@@ -20,7 +20,7 @@ export function FinalCTA({ onBuy }: Props) {
         </div>
         <button
           onClick={onBuy}
-          className="bg-primary-foreground text-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 transition-opacity">
+          className="bg-foreground text-primary-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 transition-opacity">
           
           Get Your Kamiko Cube
         </button>
