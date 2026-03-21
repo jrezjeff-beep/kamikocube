@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Minus, Plus } from "lucide-react";
+import { Minus, Plus, ShieldCheck, Truck, Zap } from "lucide-react";
 import { useReveal } from "@/hooks/useReveal";
 import { FAQSection } from "./FAQSection";
 import heroImg from "@/assets/kamiko-hero.jpg";
@@ -78,7 +78,7 @@ export function ProductPage() {
             <div className="grid grid-cols-2 gap-2 mb-6 text-sm">
               {["Instant Focus", "No Distractions", "Simply Flip", "Boost Productivity"].map((item) =>
               <div key={item} className="flex items-center gap-2">
-                  <span className="text-[#c9a96e] font-bold">✓</span>
+                  <span className="text-green-700 font-bold">✓</span>
                   <span>{item}</span>
                 </div>
               )}
@@ -173,13 +173,19 @@ export function ProductPage() {
 
 
             {/* Trust badges */}
-            <div className="flex justify-between gap-3 pt-8 border-t border-border">
-              {["Secure Checkout", "Free Shipping", "30-Day Returns", "1-Year Warranty"].map((badge) =>
-              <div key={badge} className="text-center flex-1">
-                  <div className="w-5 h-5 bg-border rounded mx-auto mb-2" />
-                  <div className="text-[10px] text-muted-foreground">{badge}</div>
-                </div>
-              )}
+            <div className="grid grid-cols-3 gap-4 pt-8 border-t border-border">
+              <div className="text-center flex flex-col items-center gap-2">
+                <ShieldCheck size={20} className="text-muted-foreground" />
+                <div className="text-[11px] text-muted-foreground">Safe Payment</div>
+              </div>
+              <div className="text-center flex flex-col items-center gap-2">
+                <Truck size={20} className="text-muted-foreground" />
+                <div className="text-[11px] text-muted-foreground">Free Shipping</div>
+              </div>
+              <div className="text-center flex flex-col items-center gap-2">
+                <Zap size={20} className="text-muted-foreground" />
+                <div className="text-[11px] text-muted-foreground">Fast Delivery</div>
+              </div>
             </div>
           </div>
         </div>
