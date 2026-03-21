@@ -53,11 +53,11 @@ export function ProblemSection() {
           No accounts. No setup. No learning curve. Just a single, intentional gesture to start your focus session.
         </p>
 
-        <div className="mb-14 max-w-[960px] mx-auto overflow-hidden rounded-xl">
+        <div className="mb-14 max-w-[960px] mx-auto overflow-hidden rounded-xl group cursor-pointer">
           <img
             src={cubePickupImg}
             alt="Hand picking up the Kamiko Cube from a desk"
-            className="w-full h-[280px] md:h-[400px] object-cover"
+            className="w-full h-[200px] md:h-[360px] object-cover transition-transform duration-500 group-hover:scale-105"
           />
         </div>
 
