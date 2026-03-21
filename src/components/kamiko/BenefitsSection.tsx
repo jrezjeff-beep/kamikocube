@@ -1,7 +1,7 @@
 import { useReveal } from "@/hooks/useReveal";
 
 const benefits = [
-  { icon: "rect", title: "One motion to start", desc: "Lift and place the cube. The timer starts. No login, no settings, no decision fatigue." },
+  { icon: "cube", title: "One motion to start", desc: "Lift and place the cube. The timer starts. No login, no settings, no decision fatigue." },
   { icon: "circle", title: "No notifications. Ever.", desc: "Kamiko Cube has no app, no Bluetooth, no subscription. It just counts down." },
   { icon: "diamond", title: "25 minutes by default", desc: "The Pomodoro interval, hardcoded. Enough time to go deep without burning out." },
   { icon: "rounded", title: "Stays on your desk", desc: "Physical presence matters. You see it. It nudges you before you pick up your phone." },
