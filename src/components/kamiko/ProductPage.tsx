@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Minus, Plus } from "lucide-react";
 import { useReveal } from "@/hooks/useReveal";
 import { FAQSection } from "./FAQSection";
 import heroImg from "@/assets/kamiko-hero.jpg";
@@ -30,6 +31,7 @@ const reviews = [
 export function ProductPage() {
   const [mainImg, setMainImg] = useState(0);
   const [color, setColor] = useState<"black" | "white">("black");
+  const [qty, setQty] = useState(1);
   const revealReviews = useReveal();
   const revealBundle = useReveal();
 
@@ -101,6 +103,23 @@ export function ProductPage() {
                 title="Stone White"
                 aria-label="Stone White" />
               
+            </div>
+
+            {/* Quantity + In Stock */}
+            <div className="flex items-center justify-between mb-4">
+              <div className="flex items-center border border-border rounded-md">
+                <button onClick={() => setQty(Math.max(1, qty - 1))} className="w-10 h-10 flex items-center justify-center hover:bg-secondary transition-colors">
+                  <Minus size={14} />
+                </button>
+                <span className="w-10 h-10 flex items-center justify-center text-sm font-medium tabular-nums">{qty}</span>
+                <button onClick={() => setQty(qty + 1)} className="w-10 h-10 flex items-center justify-center hover:bg-secondary transition-colors">
+                  <Plus size={14} />
+                </button>
+              </div>
+              <div className="flex items-center gap-1.5 text-sm">
+                <span className="w-2 h-2 rounded-full bg-green-500" />
+                <span className="text-muted-foreground">In Stock</span>
+              </div>
             </div>
 
             <button className="w-full h-12 bg-primary text-primary-foreground rounded-md font-medium text-[15px] hover:opacity-90 transition-opacity mb-3">
