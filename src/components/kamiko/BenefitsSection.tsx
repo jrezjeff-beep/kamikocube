@@ -1,5 +1,5 @@
 import { useReveal } from "@/hooks/useReveal";
-import { Pencil } from "lucide-react";
+import { Pencil, Clock } from "lucide-react";
 
 const benefits = [
 { icon: "rect", title: "One motion to start", desc: "Lift and place the cube. The timer starts. No login, no settings, no decision fatigue." },
@@ -11,7 +11,7 @@ const benefits = [
 const icons: Record<string, JSX.Element> = {
   rect: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z" /><path d="M2 17l10 5 10-5" /><path d="M2 12l10 5 10-5" /></svg>,
   circle: <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" /><line x1="12" y1="18" x2="12" y2="18.01" /><line x1="2" y1="4" x2="22" y2="20" /></svg>,
-  diamond: <svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8L8 2L14 8L8 14Z" fill="currentColor" /></svg>,
+  diamond: <Clock size={16} />,
   rounded: <Pencil size={16} />,
   outline: <svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 4H12V12H4V4Z" stroke="currentColor" fill="none" /></svg>,
   dot: <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4" fill="currentColor" /></svg>
