@@ -15,7 +15,7 @@ export function FounderSection() {
           alt="Minimal workspace"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-l from-background via-background/95 to-background/40" />
+        <div className="absolute inset-0 bg-gradient-to-l from-background/90 via-background/70 to-background/20" />
       </div>
 
       {/* Text content aligned right */}
