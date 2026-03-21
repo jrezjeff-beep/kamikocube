@@ -28,19 +28,25 @@ export function BenefitsSection() {
         <div className="h-px w-12 bg-foreground/20 mb-4" />
         <h2 className="font-serif text-[32px]">Built around how focus actually works.</h2>
       </div>
-      <div className="grid md:grid-cols-2 gap-6">
-        {benefits.map((b) =>
-        <div key={b.title} className="bg-card p-8 rounded-xl border border-border hover:shadow-[var(--shadow-md)] transition-all duration-300 hover:-translate-y-1">
-            <div className="w-8 h-8 bg-background rounded-md flex items-center justify-center mb-6">
-              {icons[b.icon]}
+      <div className="grid md:grid-cols-2 gap-8 items-stretch">
+        <div className="rounded-xl overflow-hidden">
+          <img src={benefitsLifestyle} alt="Kamiko Cube on a minimal workspace desk" className="w-full h-full object-cover rounded-xl" />
+        </div>
+        <div className="grid grid-rows-4 gap-4">
+          {benefits.map((b) =>
+            <div key={b.title} className="bg-card p-6 rounded-xl border border-border hover:shadow-[var(--shadow-md)] transition-all duration-300 hover:-translate-y-1">
+              <div className="flex items-start gap-4">
+                <div className="w-8 h-8 bg-background rounded-md flex items-center justify-center shrink-0">
+                  {icons[b.icon]}
+                </div>
+                <div>
+                  <h3 className="font-sans text-base mb-1 font-normal text-left">{b.title}</h3>
+                  <p className="text-sm text-muted-foreground">{b.desc}</p>
+                </div>
+              </div>
             </div>
-            <h3 className="font-sans text-lg mb-2 font-normal text-left">{b.title}</h3>
-            <p className="text-sm text-muted-foreground">{b.desc}</p>
-          </div>
-        )}
-      </div>
-      <div className="mt-12 rounded-xl overflow-hidden">
-        <img src={benefitsLifestyle} alt="Kamiko Cube on a minimal workspace desk" className="w-full h-[400px] object-cover rounded-xl" />
+          )}
+        </div>
       </div>
     </section>);
 
