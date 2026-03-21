@@ -39,6 +39,9 @@ export function BenefitsSection() {
           </div>
         )}
       </div>
+      <div className="mt-12 rounded-xl overflow-hidden">
+        <img src={benefitsLifestyle} alt="Kamiko Cube on a minimal workspace desk" className="w-full h-[400px] object-cover rounded-xl" />
+      </div>
     </section>);
 
 }
