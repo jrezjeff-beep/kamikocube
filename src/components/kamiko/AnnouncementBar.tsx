@@ -5,7 +5,7 @@ export function AnnouncementBar() {
   const [visible, setVisible] = useState(true);
   if (!visible) return null;
 
-  const items = ["Free shipping on all orders", "30-day money-back guarantee"];
+  const items = ["FREE SHIPPING ON ALL ORDERS", "30-DAY MONEY-BACK GUARANTEE"];
   const repeated = [...items, ...items, ...items, ...items];
 
   return (
