@@ -132,24 +132,30 @@ export function ProductPage() {
             {/* Payment badges */}
             <div className="flex items-center justify-center gap-3 mb-8">
               {[
-                { name: "Visa", path: "M2 6h20v12H2zM7 12h1M10 9v6M14 9c-1 0-2 .5-2 1.5s1 1.5 2 1.5 2 .5 2 1.5-1 1.5-2 1.5" },
-                { name: "Mastercard", circles: true },
-                { name: "Amex", path: "M2 6h20v12H2zM6 12h4M14 9l2 3-2 3M16 9l2 3-2 3" },
-                { name: "PayPal", text: true },
-                { name: "Apple Pay", text: true },
+                { name: "Visa", type: "visa" },
+                { name: "Mastercard", type: "mastercard" },
+                { name: "Amex", type: "amex" },
+                { name: "PayPal", type: "text" },
+                { name: "Apple Pay", type: "text" },
               ].map((badge) => (
                 <div key={badge.name} className="w-10 h-7 rounded border border-border bg-background flex items-center justify-center" title={badge.name}>
-                  {badge.circles ? (
+                  {badge.type === "mastercard" ? (
                     <svg width="20" height="14" viewBox="0 0 20 14">
                       <circle cx="7" cy="7" r="5" fill="#EB001B" opacity="0.8" />
                       <circle cx="13" cy="7" r="5" fill="#F79E1B" opacity="0.8" />
                     </svg>
-                  ) : badge.text ? (
-                    <span className="text-[7px] font-bold text-muted-foreground">{badge.name}</span>
-                  ) : (
-                    <svg width="20" height="14" viewBox="0 0 24 18" fill="none" stroke="currentColor" strokeWidth="1.5" className="text-muted-foreground">
-                      <rect x="1" y="1" width="22" height="16" rx="2" />
+                  ) : badge.type === "visa" ? (
+                    <svg width="24" height="14" viewBox="0 0 48 32">
+                      <rect width="48" height="32" rx="4" fill="#1A1F71" />
+                      <text x="24" y="21" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="bold" fontStyle="italic" fontFamily="sans-serif">VISA</text>
                     </svg>
+                  ) : badge.type === "amex" ? (
+                    <svg width="24" height="14" viewBox="0 0 48 32">
+                      <rect width="48" height="32" rx="4" fill="#2E77BC" />
+                      <text x="24" y="21" textAnchor="middle" fill="#FFFFFF" fontSize="10" fontWeight="bold" fontFamily="sans-serif">AMEX</text>
+                    </svg>
+                  ) : (
+                    <span className="text-[7px] font-bold text-muted-foreground">{badge.name}</span>
                   )}
                 </div>
               ))}
