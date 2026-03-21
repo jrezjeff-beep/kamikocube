@@ -8,7 +8,7 @@ export function Footer({ onNavigate }: Props) {
       <div className="kamiko-container">
         <div className="grid grid-cols-2 md:grid-cols-[1.5fr_1fr_1fr_1fr] gap-10 mb-16">
           <div className="col-span-2 md:col-span-1">
-            <div className="font-serif text-2xl mb-4">Kamiko</div>
+            <div className="font-serif text-2xl mb-4">Kamiko Cub </div>
             <p className="text-sm text-muted-foreground">A tool for focused work.</p>
           </div>
           <div>
@@ -41,6 +41,6 @@ export function Footer({ onNavigate }: Props) {
           <div>Designed for focus.</div>
         </div>
       </div>
-    </footer>
-  );
+    </footer>);
+
 }
