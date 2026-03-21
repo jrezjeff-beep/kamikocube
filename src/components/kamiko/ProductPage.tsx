@@ -170,10 +170,6 @@ export function ProductPage() {
               )}
             </ul>
 
-            {/* Shipping box */}
-            <div className="border border-border rounded-lg p-4 text-[13px] text-muted-foreground mb-6">
-              Free standard shipping (3–5 days). Express available at checkout. 30-day returns — no questions asked.
-            </div>
 
             {/* Trust badges */}
             <div className="flex justify-between gap-3 pt-8 border-t border-border">
