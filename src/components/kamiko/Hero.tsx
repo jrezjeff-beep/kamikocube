@@ -24,7 +24,7 @@ export function Hero({ onBuy }: HeroProps) {
           <div className="flex flex-col md:flex-row items-center gap-6">
             <button onClick={onBuy} className="bg-primary-foreground text-primary px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all w-full md:w-auto">
               
-              Get Your Kamiko Cube — $49
+              Get Your Kamiko Cube — $30
             </button>
             <a href="#how-it-works" className="text-sm font-medium text-primary-foreground/80 hover:text-primary-foreground transition-colors">
               See how it works ↓
