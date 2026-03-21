@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Minus, Plus } from "lucide-react";
+import { Minus, Plus, ShieldCheck, Truck, Zap } from "lucide-react";
 import { useReveal } from "@/hooks/useReveal";
 import { FAQSection } from "./FAQSection";
 import heroImg from "@/assets/kamiko-hero.jpg";
@@ -76,12 +76,12 @@ export function ProductPage() {
               A physical 25-minute timer that sits on your desk and helps you start working. No app, no Bluetooth, no distractions.
             </p>
             <div className="grid grid-cols-2 gap-2 mb-6 text-sm">
-              {["Instant Focus", "No Distractions", "Simply Flip", "Boost Productivity"].map((item) =>
-              <div key={item} className="flex items-center gap-2">
-                  <span className="text-[#c9a96e] font-bold">✓</span>
+              {["Instant Focus", "No Distractions", "Simply Flip", "Boost Productivity"].map((item) => (
+                <div key={item} className="flex items-center gap-2">
+                  <span className="text-green-700 font-bold">✓</span>
                   <span>{item}</span>
                 </div>
-              )}
+              ))}
             </div>
 
             {/* Color selector */}
@@ -132,61 +132,67 @@ export function ProductPage() {
             {/* Payment badges */}
             <div className="flex items-center justify-center gap-3 mb-8">
               {[
-              { name: "Visa", type: "visa" },
-              { name: "Mastercard", type: "mastercard" },
-              { name: "Amex", type: "amex" },
-              { name: "Shop Pay", type: "shop" },
-              { name: "PayPal", type: "text" },
-              { name: "Apple Pay", type: "text" }].
-              map((badge) =>
-              <div key={badge.name} className="w-10 h-7 rounded border border-border bg-background flex items-center justify-center" title={badge.name}>
-                  {badge.type === "mastercard" ?
-                <svg width="20" height="14" viewBox="0 0 20 14">
+                { name: "Visa", type: "visa" },
+                { name: "Mastercard", type: "mastercard" },
+                { name: "Amex", type: "amex" },
+                { name: "Shop Pay", type: "shop" },
+                { name: "PayPal", type: "text" },
+                { name: "Apple Pay", type: "text" },
+              ].map((badge) => (
+                <div key={badge.name} className="w-10 h-7 rounded border border-border bg-background flex items-center justify-center" title={badge.name}>
+                  {badge.type === "mastercard" ? (
+                    <svg width="20" height="14" viewBox="0 0 20 14">
                       <circle cx="7" cy="7" r="5" fill="#EB001B" opacity="0.8" />
                       <circle cx="13" cy="7" r="5" fill="#F79E1B" opacity="0.8" />
-                    </svg> :
-                badge.type === "visa" ?
-                <svg width="30" height="14" viewBox="0 0 60 32">
+                    </svg>
+                  ) : badge.type === "visa" ? (
+                    <svg width="30" height="14" viewBox="0 0 60 32">
                       <rect width="60" height="32" rx="4" fill="#FFFFFF" />
                       <rect width="60" height="5" rx="0" fill="#1A1F71" y="0" />
                       <rect width="60" height="5" rx="0" fill="#F7B600" y="27" />
                       <text x="30" y="21" textAnchor="middle" fill="#1A1F71" fontSize="16" fontWeight="bold" fontStyle="italic" fontFamily="sans-serif">VISA</text>
-                    </svg> :
-                badge.type === "amex" ?
-                <svg width="24" height="14" viewBox="0 0 48 32">
+                    </svg>
+                  ) : badge.type === "amex" ? (
+                    <svg width="24" height="14" viewBox="0 0 48 32">
                       <rect width="48" height="32" rx="4" fill="#2E77BC" />
                       <text x="24" y="21" textAnchor="middle" fill="#FFFFFF" fontSize="10" fontWeight="bold" fontFamily="sans-serif">AMEX</text>
-                    </svg> :
-                badge.type === "shop" ?
-                <svg width="24" height="14" viewBox="0 0 48 32">
+                    </svg>
+                  ) : badge.type === "shop" ? (
+                    <svg width="24" height="14" viewBox="0 0 48 32">
                       <rect width="48" height="32" rx="4" fill="#5A31F4" />
                       <text x="24" y="20" textAnchor="middle" fill="#FFFFFF" fontSize="9" fontWeight="bold" fontFamily="sans-serif">Shop</text>
-                    </svg> :
-
-                <span className="text-[7px] font-bold text-muted-foreground">{badge.name}</span>
-                }
+                    </svg>
+                  ) : (
+                    <span className="text-[7px] font-bold text-muted-foreground">{badge.name}</span>
+                  )}
                 </div>
-              )}
+              ))}
             </div>
 
             {/* Benefits list */}
             <ul className="space-y-2 text-sm mb-8">
-              {["Motion-activated start"].map((b) => {}
-
-
-
+              {["Motion-activated start"].map((b) =>
+              <li key={b} className="flex items-center gap-2">
+                  <span className="font-bold">✓</span> {b}
+                </li>
               )}
             </ul>
 
 
-            {/* Trust badges */}
-            <div className="flex justify-between gap-3 pt-8 border-t border-border">
-              {["Secure Checkout", "Free Shipping", "30-Day Returns", "1-Year Warranty"].map((badge) =>
-              <div key={badge} className="text-center flex-1">
-                  <div className="w-5 h-5 bg-border rounded mx-auto mb-2" />
-                  <div className="text-[10px] text-muted-foreground">{badge}</div>
-                </div>
-              )}
+            {/* Trust rows */}
+            <div className="grid grid-cols-3 gap-3 pt-6 border-t border-border text-center">
+              <div className="flex flex-col items-center gap-1.5">
+                <ShieldCheck size={18} className="text-muted-foreground" />
+                <span className="text-[11px] text-muted-foreground">Safe Payment</span>
+              </div>
+              <div className="flex flex-col items-center gap-1.5">
+                <Truck size={18} className="text-muted-foreground" />
+                <span className="text-[11px] text-muted-foreground">Free Shipping</span>
+              </div>
+              <div className="flex flex-col items-center gap-1.5">
+                <Zap size={18} className="text-muted-foreground" />
+                <span className="text-[11px] text-muted-foreground">Fast Delivery</span>
+              </div>
             </div>
           </div>
         </div>
@@ -206,24 +212,6 @@ export function ProductPage() {
         </div>
       </section>
 
-      {/* Bundle */}
-      <section ref={revealBundle} className="section-padding kamiko-container reveal">
-        
-        <div className="grid md:grid-cols-3 gap-6">
-          {[{ name: "Kamiko Notebook", price: "$24" }, { name: "Kamiko Desk Mat", price: "$39" }].map((p) =>
-          <div key={p.name} className="bg-surface p-8 rounded-lg shadow-kamiko text-center">
-              <div className="aspect-square bg-placeholder rounded-lg mb-4 flex items-center justify-center text-sm text-muted-foreground">
-                {p.name}
-              </div>
-              <h3 className="font-sans font-medium text-lg">{p.name}</h3>
-              <div className="mb-4">{p.price}</div>
-              <button className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors">
-                Add to Cart
-              </button>
-            </div>
-          )}
-        </div>
-      </section>
 
       {/* Product FAQ */}
       <FAQSection items={productFAQ} title="Questions about the product." />
