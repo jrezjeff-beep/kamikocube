@@ -146,9 +146,11 @@ export function ProductPage() {
                       <circle cx="13" cy="7" r="5" fill="#F79E1B" opacity="0.8" />
                     </svg>
                   ) : badge.type === "visa" ? (
-                    <svg width="24" height="14" viewBox="0 0 48 32">
-                      <rect width="48" height="32" rx="4" fill="#1A1F71" />
-                      <text x="24" y="21" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="bold" fontStyle="italic" fontFamily="sans-serif">VISA</text>
+                    <svg width="30" height="14" viewBox="0 0 60 32">
+                      <rect width="60" height="32" rx="4" fill="#FFFFFF" />
+                      <rect width="60" height="5" rx="0" fill="#1A1F71" y="0" />
+                      <rect width="60" height="5" rx="0" fill="#F7B600" y="27" />
+                      <text x="30" y="21" textAnchor="middle" fill="#1A1F71" fontSize="16" fontWeight="bold" fontStyle="italic" fontFamily="sans-serif">VISA</text>
                     </svg>
                   ) : badge.type === "amex" ? (
                     <svg width="24" height="14" viewBox="0 0 48 32">
