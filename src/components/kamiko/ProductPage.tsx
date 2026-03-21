@@ -135,6 +135,7 @@ export function ProductPage() {
                 { name: "Visa", type: "visa" },
                 { name: "Mastercard", type: "mastercard" },
                 { name: "Amex", type: "amex" },
+                { name: "Shop Pay", type: "shop" },
                 { name: "PayPal", type: "text" },
                 { name: "Apple Pay", type: "text" },
               ].map((badge) => (
@@ -153,6 +154,11 @@ export function ProductPage() {
                     <svg width="24" height="14" viewBox="0 0 48 32">
                       <rect width="48" height="32" rx="4" fill="#2E77BC" />
                       <text x="24" y="21" textAnchor="middle" fill="#FFFFFF" fontSize="10" fontWeight="bold" fontFamily="sans-serif">AMEX</text>
+                    </svg>
+                  ) : badge.type === "shop" ? (
+                    <svg width="24" height="14" viewBox="0 0 48 32">
+                      <rect width="48" height="32" rx="4" fill="#5A31F4" />
+                      <text x="24" y="20" textAnchor="middle" fill="#FFFFFF" fontSize="9" fontWeight="bold" fontFamily="sans-serif">Shop</text>
                     </svg>
                   ) : (
                     <span className="text-[7px] font-bold text-muted-foreground">{badge.name}</span>
