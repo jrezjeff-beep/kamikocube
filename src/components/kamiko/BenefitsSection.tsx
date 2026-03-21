@@ -2,9 +2,9 @@ import { useReveal } from "@/hooks/useReveal";
 
 const benefits = [
 { icon: "rect", title: "One motion to start", desc: "Lift and place the cube. The timer starts. No login, no settings, no decision fatigue." },
-{ icon: "circle", title: "No notifications. Ever.", desc: "Kamiko Cube has no app, no Bluetooth, no subscription. It just counts down." },
-{ icon: "diamond", title: "25 minutes by default", desc: "The Pomodoro interval, hardcoded. Enough time to go deep without burning out." },
-{ icon: "rounded", title: "Stays on your desk", desc: "Physical presence matters. You see it. It nudges you before you pick up your phone." }];
+{ icon: "circle", title: "Your Time. Your Rules", desc: "Four preset intervals built into the side — pick one and go. Or dial in your own time and work the way your brain actually operates." },
+{ icon: "diamond", title: "One Cue. One Habit.", desc: "A physical object on your desk signals to your brain that this time is protected. One session builds the next, until returning to focus becomes automatic." },
+{ icon: "rounded", title: "No notifications. Ever.", desc: "No notifications. No temptation. No screen. The Cube sits on your desk so your phone doesn't have to." }];
 
 
 const icons: Record<string, JSX.Element> = {
