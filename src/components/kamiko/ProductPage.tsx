@@ -125,9 +125,35 @@ export function ProductPage() {
             <button className="w-full h-12 bg-primary text-primary-foreground rounded-md font-medium text-[15px] hover:opacity-90 transition-opacity mb-3">
               Add to Cart
             </button>
-            <button className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors mb-8">
+            <button className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors mb-4">
               Buy It Now
             </button>
+
+            {/* Payment badges */}
+            <div className="flex items-center justify-center gap-3 mb-8">
+              {[
+                { name: "Visa", path: "M2 6h20v12H2zM7 12h1M10 9v6M14 9c-1 0-2 .5-2 1.5s1 1.5 2 1.5 2 .5 2 1.5-1 1.5-2 1.5" },
+                { name: "Mastercard", circles: true },
+                { name: "Amex", path: "M2 6h20v12H2zM6 12h4M14 9l2 3-2 3M16 9l2 3-2 3" },
+                { name: "PayPal", text: true },
+                { name: "Apple Pay", text: true },
+              ].map((badge) => (
+                <div key={badge.name} className="w-10 h-7 rounded border border-border bg-background flex items-center justify-center" title={badge.name}>
+                  {badge.circles ? (
+                    <svg width="20" height="14" viewBox="0 0 20 14">
+                      <circle cx="7" cy="7" r="5" fill="#EB001B" opacity="0.8" />
+                      <circle cx="13" cy="7" r="5" fill="#F79E1B" opacity="0.8" />
+                    </svg>
+                  ) : badge.text ? (
+                    <span className="text-[7px] font-bold text-muted-foreground">{badge.name}</span>
+                  ) : (
+                    <svg width="20" height="14" viewBox="0 0 24 18" fill="none" stroke="currentColor" strokeWidth="1.5" className="text-muted-foreground">
+                      <rect x="1" y="1" width="22" height="16" rx="2" />
+                    </svg>
+                  )}
+                </div>
+              ))}
+            </div>
 
             {/* Benefits list */}
             <ul className="space-y-2 text-sm mb-8">
