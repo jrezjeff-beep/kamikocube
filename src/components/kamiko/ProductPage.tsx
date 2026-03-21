@@ -70,9 +70,17 @@ export function ProductPage() {
           <div>
             <h1 className="mb-2 text-3xl font-sans font-extrabold text-left">Kamiko Cube  Focus Timer    </h1>
             <div className="text-2xl mb-6 tabular-nums">$49</div>
-            <p className="text-muted-foreground mb-6">
+            <p className="text-muted-foreground mb-4">
               A physical 25-minute timer that sits on your desk and helps you start working. No app, no Bluetooth, no distractions.
             </p>
+            <div className="grid grid-cols-2 gap-2 mb-6 text-sm">
+              {["Instant Focus", "No Distractions", "Simply Flip", "Boost Productivity"].map((item) => (
+                <div key={item} className="flex items-center gap-2">
+                  <span className="text-[#c9a96e] font-bold">✓</span>
+                  <span>{item}</span>
+                </div>
+              ))}
+            </div>
 
             {/* Color selector */}
             <div className="text-sm font-medium mb-3">Color</div>
