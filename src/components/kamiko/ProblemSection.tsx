@@ -49,9 +49,17 @@ export function ProblemSection() {
           <p className="text-muted-foreground text-[13px] tracking-[0.15em] uppercase">How It Works</p>
         </div>
         <h2 className="text-[32px] md:text-[42px] text-left mb-6" style={{ fontFamily: "'Cormorant Garamond', serif" }}>Three steps. That's all it takes.</h2>
-        <p className="text-muted-foreground text-[15px] leading-relaxed max-w-[520px] mb-14">
+        <p className="text-muted-foreground text-[15px] leading-relaxed max-w-[520px] mb-10">
           No accounts. No setup. No learning curve. Just a single, intentional gesture to start your focus session.
         </p>
+
+        <div className="mb-14 max-w-[960px] mx-auto overflow-hidden rounded-xl">
+          <img
+            src={cubePickupImg}
+            alt="Hand picking up the Kamiko Cube from a desk"
+            className="w-full h-[280px] md:h-[400px] object-cover"
+          />
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[960px] mx-auto">
           {steps.map((step, i) => (
