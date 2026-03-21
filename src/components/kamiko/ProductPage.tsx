@@ -145,7 +145,7 @@ export function ProductPage() {
 
       {/* Bundle */}
       <section ref={revealBundle} className="section-padding kamiko-container reveal">
-        <h2 className="font-serif text-[32px] mb-8">Complete the desk.</h2>
+        
         <div className="grid md:grid-cols-3 gap-6">
           {[{ name: "Kamiko Notebook", price: "$24" }, { name: "Kamiko Desk Mat", price: "$39" }].map((p) =>
           <div key={p.name} className="bg-surface p-8 rounded-lg shadow-kamiko text-center">
