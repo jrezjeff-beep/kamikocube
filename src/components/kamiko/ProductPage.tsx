@@ -180,18 +180,18 @@ export function ProductPage() {
 
 
             {/* Trust rows */}
-            <div className="space-y-3 pt-6 border-t border-border">
-              <div className="flex items-center gap-3">
-                <ShieldCheck size={18} className="text-muted-foreground shrink-0" />
-                <span className="text-sm">Safe Payment</span>
+            <div className="grid grid-cols-3 gap-3 pt-6 border-t border-border text-center">
+              <div className="flex flex-col items-center gap-1.5">
+                <ShieldCheck size={18} className="text-muted-foreground" />
+                <span className="text-[11px] text-muted-foreground">Safe Payment</span>
               </div>
-              <div className="flex items-center gap-3">
-                <Truck size={18} className="text-muted-foreground shrink-0" />
-                <span className="text-sm">Free Shipping</span>
+              <div className="flex flex-col items-center gap-1.5">
+                <Truck size={18} className="text-muted-foreground" />
+                <span className="text-[11px] text-muted-foreground">Free Shipping</span>
               </div>
-              <div className="flex items-center gap-3">
-                <Zap size={18} className="text-muted-foreground shrink-0" />
-                <span className="text-sm">Fast Delivery</span>
+              <div className="flex flex-col items-center gap-1.5">
+                <Zap size={18} className="text-muted-foreground" />
+                <span className="text-[11px] text-muted-foreground">Fast Delivery</span>
               </div>
             </div>
           </div>
