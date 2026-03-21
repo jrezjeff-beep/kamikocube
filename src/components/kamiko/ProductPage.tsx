@@ -212,24 +212,6 @@ export function ProductPage() {
         </div>
       </section>
 
-      {/* Bundle */}
-      <section ref={revealBundle} className="section-padding kamiko-container reveal">
-        
-        <div className="grid md:grid-cols-3 gap-6">
-          {[{ name: "Kamiko Notebook", price: "$24" }].map((p) =>
-          <div key={p.name} className="bg-surface p-8 rounded-lg shadow-kamiko text-center">
-              <div className="aspect-square bg-placeholder rounded-lg mb-4 flex items-center justify-center text-sm text-muted-foreground">
-                {p.name}
-              </div>
-              <h3 className="font-sans font-medium text-lg">{p.name}</h3>
-              <div className="mb-4">{p.price}</div>
-              <button className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors">
-                Add to Cart
-              </button>
-            </div>
-          )}
-        </div>
-      </section>
 
       {/* Product FAQ */}
       <FAQSection items={productFAQ} title="Questions about the product." />
