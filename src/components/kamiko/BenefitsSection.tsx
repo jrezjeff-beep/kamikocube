@@ -1,5 +1,6 @@
 import { useReveal } from "@/hooks/useReveal";
 import { Pencil, Clock } from "lucide-react";
+import benefitsLifestyle from "@/assets/benefits-lifestyle.jpg";
 
 const benefits = [
 { icon: "rect", title: "One motion to start", desc: "Lift and place the cube. The timer starts. No login, no settings, no decision fatigue." },
@@ -37,6 +38,9 @@ export function BenefitsSection() {
             <p className="text-sm text-muted-foreground">{b.desc}</p>
           </div>
         )}
+      </div>
+      <div className="mt-12 rounded-xl overflow-hidden">
+        <img src={benefitsLifestyle} alt="Kamiko Cube on a minimal workspace desk" className="w-full h-[400px] object-cover rounded-xl" />
       </div>
     </section>);
 
