@@ -1,4 +1,5 @@
 import { useReveal } from "@/hooks/useReveal";
+import cubePickupImg from "@/assets/kamiko-cube-pickup.png";
 
 const steps = [
   {
