@@ -179,14 +179,20 @@ export function ProductPage() {
             </ul>
 
 
-            {/* Trust badges */}
-            <div className="flex justify-between gap-3 pt-8 border-t border-border">
-              {["Secure Checkout", "Free Shipping", "30-Day Returns", "1-Year Warranty"].map((badge) =>
-              <div key={badge} className="text-center flex-1">
-                  <div className="w-5 h-5 bg-border rounded mx-auto mb-2" />
-                  <div className="text-[10px] text-muted-foreground">{badge}</div>
-                </div>
-              )}
+            {/* Trust rows */}
+            <div className="space-y-3 pt-6 border-t border-border">
+              <div className="flex items-center gap-3">
+                <ShieldCheck size={18} className="text-muted-foreground shrink-0" />
+                <span className="text-sm">Safe Payment</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <Truck size={18} className="text-muted-foreground shrink-0" />
+                <span className="text-sm">Free Shipping</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <Zap size={18} className="text-muted-foreground shrink-0" />
+                <span className="text-sm">Fast Delivery</span>
+              </div>
             </div>
           </div>
         </div>
