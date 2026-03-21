@@ -1,5 +1,4 @@
 import { useReveal } from "@/hooks/useReveal";
-import cubePickup from "@/assets/cube-pickup.jpg";
 
 const steps = [
   {
@@ -68,9 +67,6 @@ export function ProblemSection() {
                 {step.icon}
               </div>
               <h3 className="font-serif text-[22px] mb-3">{step.title}</h3>
-              {i === 0 && (
-                <img src={cubePickup} alt="Hand picking up Kamiko Cube" className="w-full h-32 object-cover rounded-lg mb-3" />
-              )}
               <p className="text-muted-foreground text-[15px] leading-[1.7]">{step.description}</p>
             </div>
           ))}
