@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Minus, Plus } from "lucide-react";
+import { Minus, Plus, ShieldCheck, Truck, Zap } from "lucide-react";
 import { useReveal } from "@/hooks/useReveal";
 import { FAQSection } from "./FAQSection";
 import heroImg from "@/assets/kamiko-hero.jpg";
