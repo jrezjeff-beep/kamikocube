@@ -163,7 +163,7 @@ export function ProductPage() {
 
             {/* Benefits list */}
             <ul className="space-y-2 text-sm mb-8">
-              {["25-minute countdown, hardcoded", "Motion-activated start", "USB-C rechargeable, 3-week battery", "No app or subscription required", "30-day return guarantee"].map((b) =>
+              {["Motion-activated start", "USB-C rechargeable, 3-week battery", "No app or subscription required", "30-day return guarantee"].map((b) =>
               <li key={b} className="flex items-center gap-2">
                   <span className="font-bold">✓</span> {b}
                 </li>
