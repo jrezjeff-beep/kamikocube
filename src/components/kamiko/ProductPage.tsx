@@ -170,13 +170,6 @@ export function ProductPage() {
             </div>
 
             {/* Benefits list */}
-            <ul className="space-y-2 text-sm mb-8">
-              {["Motion-activated start"].map((b) => {}
-
-
-
-              )}
-            </ul>
 
 
             {/* Trust badges */}
