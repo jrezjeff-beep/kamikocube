@@ -78,7 +78,7 @@ export function ProductPage() {
             <div className="grid grid-cols-2 gap-2 mb-6 text-sm">
               {["Instant Focus", "No Distractions", "Simply Flip", "Boost Productivity"].map((item) =>
               <div key={item} className="flex items-center gap-2">
-                  <span className="text-[#c9a96e] font-bold">✓</span>
+                  <span className="text-green-700 font-bold">✓</span>
                   <span>{item}</span>
                 </div>
               )}
