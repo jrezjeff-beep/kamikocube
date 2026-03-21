@@ -1,5 +1,6 @@
 import { useReveal } from "@/hooks/useReveal";
 import { Pencil, Clock } from "lucide-react";
+import benefitsLifestyle from "@/assets/benefits-lifestyle.jpg";
 
 const benefits = [
 { icon: "rect", title: "One motion to start", desc: "Lift and place the cube. The timer starts. No login, no settings, no decision fatigue." },
