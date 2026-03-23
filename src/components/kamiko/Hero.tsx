@@ -66,7 +66,6 @@ export function Hero({ onBuy }: HeroProps) {
     </section>
   );
 }
-
 export function Hero({ onBuy }: HeroProps) {
   return (
     <section
