@@ -66,4 +66,3 @@ export function Hero({ onBuy }: HeroProps) {
     </section>
   );
 }
-}
