@@ -1,8 +1,12 @@
+import { useReveal } from "@/hooks/useReveal";
+
 interface Props {
   onBuy: () => void;
 }
 
 export function FinalCTA({ onBuy }: Props) {
+  const ref = useReveal();
+
   return (
     <section className="section-padding bg-[hsl(var(--cta-bg))] text-foreground text-center w-full">
       <div className="kamiko-container">
@@ -18,6 +22,9 @@ export function FinalCTA({ onBuy }: Props) {
             </span>
           ))}
         </div>
+        <p ref={ref} className="reveal font-serif italic text-[16px] md:text-[18px] text-[#c9a96e] text-center mb-6">
+          Every day you put it off is another day lost to the scroll.
+        </p>
         <button
           onClick={onBuy}
           className="bg-foreground text-primary-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 transition-opacity">
