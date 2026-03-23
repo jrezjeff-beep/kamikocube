@@ -1,4 +1,5 @@
 import { useReveal } from "@/hooks/useReveal";
+import { useEffect, useRef } from "react";
 import cubePickupImg from "@/assets/kamiko-cube-pickup.png";
 
 const steps = [
@@ -38,6 +39,35 @@ const steps = [
   },
 ];
 
+function TimelineStep({ step, isLast, delay }: { step: typeof steps[0]; isLast: boolean; delay: number }) {
+  const elRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = elRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => el.classList.add('opacity-100', 'translate-y-0'), delay);
+          observer.unobserve(el);
+        }
+      },
+      { threshold: 0.2 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [delay]);
+
+  return (
+    <div ref={elRef} className={`relative pl-7 opacity-0 translate-y-4 transition-all duration-500 ease-out ${!isLast ? 'pb-8' : ''}`}>
+      <div className="absolute left-0 top-1.5 w-2.5 h-2.5 rounded-full bg-[#1a1a2e] -translate-x-[calc(50%-0.5px)]" />
+      <span className="text-xs font-semibold text-[#c9a96e] tracking-wide mb-1 block">{step.number}</span>
+      <h3 className="font-serif text-[20px] text-[#1a1a2e] mb-1">{step.title}</h3>
+      <p className="text-muted-foreground text-[13px] leading-[1.65]">{step.description}</p>
+    </div>
+  );
+}
+
 export function ProblemSection() {
   const ref = useReveal();
 
@@ -68,13 +98,7 @@ export function ProblemSection() {
             <div className="absolute left-0 top-2 bottom-2 w-px bg-[#1a1a2e]/20" />
 
             {steps.map((step, i) => (
-              <div key={step.number} className={`relative pl-7 ${i < steps.length - 1 ? 'pb-8' : ''}`}>
-                {/* Timeline dot */}
-                <div className="absolute left-0 top-1.5 w-2.5 h-2.5 rounded-full bg-[#1a1a2e] -translate-x-[calc(50%-0.5px)]" />
-                <span className="text-xs font-semibold text-[#c9a96e] tracking-wide mb-1 block">{step.number}</span>
-                <h3 className="font-serif text-[20px] text-[#1a1a2e] mb-1">{step.title}</h3>
-                <p className="text-muted-foreground text-[13px] leading-[1.65]">{step.description}</p>
-              </div>
+              <TimelineStep key={step.number} step={step} isLast={i === steps.length - 1} delay={i * 150} />
             ))}
           </div>
         </div>
