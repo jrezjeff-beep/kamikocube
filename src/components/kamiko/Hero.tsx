@@ -7,23 +7,20 @@ interface HeroProps {
 export function Hero({ onBuy }: HeroProps) {
   return (
     <section
-      className="relative min-h-[85vh] flex items-center bg-cover bg-center bg-no-repeat"
+      className="relative min-h-[90vh] flex items-center bg-cover bg-center bg-no-repeat"
       style={{ backgroundImage: `url(${heroImg})` }}>
       
       <div className="absolute inset-0 bg-foreground/50" />
-      <div className="relative z-10 section-padding kamiko-container w-full">
+      <div className="relative z-10 w-full kamiko-container px-6 py-20 md:py-24">
         <div className="max-w-xl text-center md:text-left">
-          <h1 className="font-serif text-[40px] md:text-[56px] leading-[1.1] mb-6 text-primary-foreground">
+          <h1 className="font-serif text-[40px] md:text-[56px] leading-[1.1] mb-8 text-primary-foreground">
             Flip once.<br />Start working.
           </h1>
-          <p className="text-lg text-primary-foreground/80 mb-8 max-w-[65ch] text-center">
+          <p className="text-lg text-primary-foreground/80 mb-10 max-w-[65ch] text-center">
             A physical timer cube that removes the friction of starting. No app. No distractions. Just focused work.
-          
-          
           </p>
-          <div className="flex flex-col md:flex-row items-center gap-6">
+          <div className="flex flex-col md:flex-row items-center gap-8">
             <button onClick={onBuy} className="bg-primary-foreground text-primary px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all w-full md:w-auto">
-              
               Get Your Kamiko Cube — $30
             </button>
             <a href="#how-it-works" className="text-sm font-medium text-primary-foreground/80 hover:text-primary-foreground transition-colors">
@@ -32,7 +29,7 @@ export function Hero({ onBuy }: HeroProps) {
           </div>
 
           {/* Review snippet */}
-          <div className="mt-10 flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-3">
+          <div className="mt-14 flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-3">
             <div className="flex items-center gap-2 shrink-0">
               <div className="flex -space-x-1">
                 {[...Array(5)].map((_, i) =>
@@ -49,7 +46,7 @@ export function Hero({ onBuy }: HeroProps) {
           </div>
 
           {/* Social proof badges */}
-          <div className="mt-6 flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-2">
+          <div className="mt-8 flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-2">
             {["30-Day Returns", "Free Shipping", "No App Required"].map((label) => (
               <span key={label} className="flex items-center gap-1.5 text-xs uppercase tracking-[0.12em] text-primary-foreground/70 font-medium">
                 <svg className="w-3.5 h-3.5 text-primary-foreground/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
