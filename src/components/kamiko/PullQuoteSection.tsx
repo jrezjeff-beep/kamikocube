@@ -7,7 +7,7 @@ export function PullQuoteSection() {
     <section
       ref={ref}
       className="reveal py-20 md:py-28 px-6"
-      style={{ backgroundColor: "#1a1a2e" }}
+      style={{ backgroundColor: "#2a2a3e" }}
     >
       <div className="kamiko-container flex items-center justify-center min-h-[120px]">
         <p
