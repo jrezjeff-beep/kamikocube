@@ -44,12 +44,12 @@ export function WhySection() {
               
             </div>
 
-            <div className="mt-8 pt-8 border-t border-border">
+            <div className="mt-5 pt-5 border-t border-border">
               <p className="font-serif text-[18px] md:text-[20px] leading-[1.5] text-foreground">
                 "The best productivity tool is the one that gets out of your way."
               </p>
               <span className="text-xs text-muted-foreground mt-3 block tracking-wide uppercase">
-                — The Kamiko Team
+                — Dwayne, Founder
               </span>
             </div>
           </div>
