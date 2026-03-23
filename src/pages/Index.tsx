@@ -5,6 +5,7 @@ import { Hero } from "@/components/kamiko/Hero";
 import { ProblemSection } from "@/components/kamiko/ProblemSection";
 import { WhySection } from "@/components/kamiko/WhySection";
 import { PullQuoteSection } from "@/components/kamiko/PullQuoteSection";
+import { ProductImageBreak } from "@/components/kamiko/ProductImageBreak";
 import { BenefitsSection } from "@/components/kamiko/BenefitsSection";
 import { HowItWorks } from "@/components/kamiko/HowItWorks";
 import { LifestyleSection } from "@/components/kamiko/LifestyleSection";
@@ -46,6 +47,7 @@ const Index = () => {
           <ProblemSection />
           <WhySection />
           <PullQuoteSection />
+          <ProductImageBreak />
           <BenefitsSection />
           <HowItWorks onBuy={() => navigate("product")} />
           <HonestComparisonSection />
