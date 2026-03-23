@@ -6,7 +6,7 @@ export function ProductImageBreak() {
       <img
         src={heroImg}
         alt="Kamiko Cube"
-        className="w-full h-[280px] md:h-[420px] object-cover"
+        className="w-full h-[280px] md:h-[500px] lg:h-[600px] object-cover"
       />
     </section>
   );
