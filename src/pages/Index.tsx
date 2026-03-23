@@ -45,6 +45,7 @@ const Index = () => {
           <Hero onBuy={() => navigate("product")} />
           <ProblemSection />
           <WhySection />
+          <PullQuoteSection />
           <BenefitsSection />
           <HowItWorks onBuy={() => navigate("product")} />
           <HonestComparisonSection />
