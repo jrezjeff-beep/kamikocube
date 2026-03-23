@@ -32,16 +32,19 @@ export function BenefitsSection() {
         <div className="rounded-xl overflow-hidden">
           <img src={benefitsLifestyle} alt="Kamiko Cube on a minimal workspace desk" className="w-full h-full object-cover rounded-xl" />
         </div>
-        <div className="grid grid-rows-4 gap-4">
-          {benefits.map((b) =>
-            <div key={b.title} className="bg-card p-6 rounded-xl border border-border hover:shadow-[var(--shadow-md)] transition-all duration-300 hover:-translate-y-1">
-              <div className="flex items-start gap-4">
-                <div className="w-8 h-8 bg-background rounded-md flex items-center justify-center shrink-0">
+        <div className="flex flex-col md:grid md:grid-rows-4 md:gap-4">
+          {benefits.map((b, i) =>
+            <div key={b.title} className={`
+              md:bg-card md:p-6 md:rounded-xl md:border md:border-border md:hover:shadow-[var(--shadow-md)] md:transition-all md:duration-300 md:hover:-translate-y-1
+              py-4 ${i < benefits.length - 1 ? 'border-b border-border' : ''}
+            `}>
+              <div className="flex items-start gap-3 md:gap-4">
+                <div className="w-5 h-5 md:w-8 md:h-8 md:bg-background md:rounded-md flex items-center justify-center shrink-0 mt-0.5 md:mt-0">
                   {icons[b.icon]}
                 </div>
                 <div>
-                  <h3 className="font-sans text-base mb-1 font-normal text-left">{b.title}</h3>
-                  <p className="text-sm text-muted-foreground">{b.desc}</p>
+                  <h3 className="font-sans text-sm md:text-base mb-0.5 md:mb-1 font-medium md:font-normal text-foreground">{b.title}</h3>
+                  <p className="text-xs md:text-sm text-muted-foreground">{b.desc}</p>
                 </div>
               </div>
             </div>
