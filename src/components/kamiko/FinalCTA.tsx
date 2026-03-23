@@ -5,6 +5,8 @@ interface Props {
 }
 
 export function FinalCTA({ onBuy }: Props) {
+  const ref = useReveal();
+
   return (
     <section className="section-padding bg-[hsl(var(--cta-bg))] text-foreground text-center w-full">
       <div className="kamiko-container">
