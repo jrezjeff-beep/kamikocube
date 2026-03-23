@@ -1,3 +1,5 @@
+import { useReveal } from "@/hooks/useReveal";
+
 interface Props {
   onBuy: () => void;
 }
