@@ -61,7 +61,26 @@ export function ProblemSection() {
           />
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[960px] mx-auto">
+        {/* Mobile: timeline layout */}
+        <div className="md:hidden max-w-[960px] mx-auto pl-2">
+          <div className="relative ml-3">
+            {/* Vertical timeline line */}
+            <div className="absolute left-0 top-2 bottom-2 w-px bg-[#1a1a2e]/20" />
+
+            {steps.map((step, i) => (
+              <div key={step.number} className={`relative pl-7 ${i < steps.length - 1 ? 'pb-8' : ''}`}>
+                {/* Timeline dot */}
+                <div className="absolute left-0 top-1.5 w-2.5 h-2.5 rounded-full bg-[#1a1a2e] -translate-x-[calc(50%-0.5px)]" />
+                <span className="text-xs font-semibold text-[#c9a96e] tracking-wide mb-1 block">{step.number}</span>
+                <h3 className="font-serif text-[20px] text-[#1a1a2e] mb-1">{step.title}</h3>
+                <p className="text-muted-foreground text-[13px] leading-[1.65]">{step.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Desktop: card layout */}
+        <div className="hidden md:grid grid-cols-3 gap-5 max-w-[960px] mx-auto">
           {steps.map((step, i) => (
             <div
               key={step.number}
