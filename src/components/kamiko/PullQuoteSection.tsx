@@ -7,7 +7,7 @@ export function PullQuoteSection() {
   return (
     <section
       ref={ref}
-      className="reveal relative w-full min-h-[380px] md:min-h-[500px] lg:min-h-[600px] flex items-center justify-center bg-cover bg-center"
+      className="reveal relative w-full min-h-[380px] md:min-h-[500px] lg:min-h-[600px] flex items-center justify-center bg-cover bg-center bg-no-repeat"
       style={{ backgroundImage: `url(${heroImg})` }}
     >
       <div className="absolute inset-0 bg-black/55" />
