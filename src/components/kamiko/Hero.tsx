@@ -9,12 +9,12 @@ export function Hero({ onBuy }: HeroProps) {
     <section className="w-full">
       {/* Hero with background image */}
       <div
-        className="relative min-h-[85vh] flex flex-col justify-center bg-cover bg-center bg-no-repeat"
+        className="relative min-h-[85vh] flex flex-col justify-end bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${heroImg})` }}
       >
-        <div className="absolute inset-0 bg-black/50" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
 
-        <div className="relative z-10 kamiko-container px-6 py-20 md:py-24">
+        <div className="relative z-10 kamiko-container px-6 pb-12 pt-40 md:pb-16 md:pt-48">
           <div className="max-w-xl text-center md:text-left">
             <h1 className="font-serif text-[36px] md:text-[56px] leading-[1.1] mb-5 text-white">
               Flip once.<br />Start working.
