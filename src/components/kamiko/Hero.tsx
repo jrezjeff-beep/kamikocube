@@ -6,56 +6,43 @@ interface HeroProps {
 
 export function Hero({ onBuy }: HeroProps) {
   return (
-    <section className="w-full bg-background">
-      {/* Desktop: side-by-side with image as background on right | Mobile: stacked */}
-      <div className="kamiko-container px-6 pt-16 pb-10 md:pt-0 md:pb-0 md:px-0 md:grid md:grid-cols-2 md:items-stretch md:min-h-[85vh]">
-        {/* Text content */}
-        <div className="max-w-xl mx-auto text-center md:text-left md:mx-0 md:flex md:flex-col md:justify-center md:px-12 lg:px-20 md:py-20">
-          <h1
-            className="font-serif text-[36px] md:text-[56px] leading-[1.1] mb-5"
-            style={{ color: "#1a1a2e" }}
-          >
-            Flip once.<br />Start working.
-          </h1>
-          <p className="text-base md:text-lg mb-8 max-w-[50ch] mx-auto md:mx-0" style={{ color: "#6b7280" }}>
-            A physical timer cube that removes the friction of starting. No app. No distractions. Just focused work.
-          </p>
-          <div className="flex flex-col items-center md:items-start gap-4">
-            <button
-              onClick={onBuy}
-              className="px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all w-full md:w-auto"
-              style={{ backgroundColor: "#1a1a2e", color: "#ffffff" }}
-            >
-              Get Your Kamiko Cube — $30
-            </button>
-            <a
-              href="#how-it-works"
-              className="text-sm font-medium transition-colors"
-              style={{ color: "#6b7280" }}
-            >
-              See how it works ↓
-            </a>
+    <section className="w-full">
+      {/* Hero with background image */}
+      <div
+        className="relative min-h-[85vh] flex flex-col justify-center bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${heroImg})` }}
+      >
+        <div className="absolute inset-0 bg-black/50" />
+
+        <div className="relative z-10 kamiko-container px-6 py-20 md:py-24">
+          <div className="max-w-xl text-center md:text-left">
+            <h1 className="font-serif text-[36px] md:text-[56px] leading-[1.1] mb-5 text-white">
+              Flip once.<br />Start working.
+            </h1>
+            <p className="text-base md:text-lg mb-8 max-w-[50ch] mx-auto md:mx-0 text-white/80">
+              A physical timer cube that removes the friction of starting. No app. No distractions. Just focused work.
+            </p>
+            <div className="flex flex-col items-center md:items-start gap-4">
+              <button
+                onClick={onBuy}
+                className="bg-white px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all w-full md:w-auto"
+                style={{ color: "#1a1a2e" }}
+              >
+                Get Your Kamiko Cube — $30
+              </button>
+              <a
+                href="#how-it-works"
+                className="text-sm font-medium transition-colors text-white/80 hover:text-white"
+              >
+                See how it works ↓
+              </a>
+            </div>
           </div>
         </div>
-
-        {/* Desktop: image as background filling right column */}
-        <div
-          className="hidden md:block bg-cover bg-center"
-          style={{ backgroundImage: `url(${heroImg})` }}
-        />
-      </div>
-
-      {/* Mobile product image — full width */}
-      <div className="w-full md:hidden">
-        <img
-          src={heroImg}
-          alt="Kamiko Cube on desk"
-          className="w-full h-[320px] object-cover"
-        />
       </div>
 
       {/* Social proof */}
-      <div className="px-6 py-5 kamiko-container">
+      <div className="px-6 py-5 kamiko-container bg-background">
         <div className="max-w-xl mx-auto md:mx-0 text-center md:text-left">
           <div className="flex flex-col items-center md:items-start gap-2">
             <div className="flex items-center gap-2">
