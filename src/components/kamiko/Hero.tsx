@@ -28,7 +28,7 @@ export function Hero({ onBuy }: HeroProps) {
                 className="bg-white px-6 py-3.5 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all w-full md:w-auto"
                 style={{ color: "#1a1a2e" }}
               >
-                Get Your Kamiko Cube — $30
+                Get Your Kamiko Cube — $35
               </button>
               <a
                 href="#how-it-works"
