@@ -87,7 +87,7 @@ export function ProblemSection() {
           <img
             src={cubePickupImg}
             alt="Hand picking up the Kamiko Cube from a desk"
-            className="w-full h-[260px] md:h-[420px] object-cover transition-transform duration-500 group-hover:scale-105"
+            className="w-full h-auto md:h-[480px] object-contain md:object-cover transition-transform duration-500 group-hover:scale-105"
           />
         </div>
 
