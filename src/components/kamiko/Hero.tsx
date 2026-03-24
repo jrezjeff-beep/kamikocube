@@ -37,6 +37,17 @@ export function Hero({ onBuy }: HeroProps) {
                 See how it works ↓
               </a>
             </div>
+
+            <div className="mt-8 flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-2">
+              {["30-Day Returns", "Free Shipping", "No App Required"].map((label) => (
+                <span key={label} className="flex items-center gap-1.5 text-xs uppercase tracking-[0.12em] font-medium text-white/70">
+                  <svg className="w-3.5 h-3.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                  {label}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </div>
@@ -44,22 +55,9 @@ export function Hero({ onBuy }: HeroProps) {
       {/* Social proof */}
       <div className="px-6 py-5 kamiko-container bg-background">
         <div className="max-w-xl mx-auto md:mx-0 text-center md:text-left">
-          <div className="flex flex-col items-center md:items-start gap-2">
-            <p className="text-sm leading-relaxed" style={{ color: "#6b7280" }}>
-              "Finally stopped losing hours to my phone. I placed it on my desk and just… started." <span className="whitespace-nowrap">— Dwayne J.</span>
-            </p>
-          </div>
-
-          <div className="mt-4 flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-2">
-            {["30-Day Returns", "Free Shipping", "No App Required"].map((label) => (
-              <span key={label} className="flex items-center gap-1.5 text-xs uppercase tracking-[0.12em] font-medium" style={{ color: "#6b7280" }}>
-                <svg className="w-3.5 h-3.5" style={{ color: "#1a1a2e" }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                </svg>
-                {label}
-              </span>
-            ))}
-          </div>
+          <p className="text-sm leading-relaxed" style={{ color: "#6b7280" }}>
+            "Finally stopped losing hours to my phone. I placed it on my desk and just… started." <span className="whitespace-nowrap">— Dwayne J.</span>
+          </p>
         </div>
       </div>
     </section>
