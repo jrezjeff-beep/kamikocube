@@ -1,4 +1,5 @@
 import { useReveal } from "@/hooks/useReveal";
+import founderBg from "@/assets/kamiko-founder-bg.png";
 
 export function FounderSection() {
   const ref = useReveal();
@@ -11,7 +12,7 @@ export function FounderSection() {
       {/* Background image — cube on desk */}
       <div className="absolute inset-0">
         <img
-          src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=1400&h=800&fit=crop"
+          src={founderBg}
           alt="Minimal desk workspace with cube timer"
           className="w-full h-full object-cover"
         />
