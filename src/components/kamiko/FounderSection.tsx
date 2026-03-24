@@ -15,24 +15,24 @@ export function FounderSection() {
           alt="Minimal desk workspace with cube timer"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-background/30 via-background/60 to-background/95" />
+        <div className="absolute inset-0 bg-black/65" />
       </div>
 
       {/* Text pinned bottom-right */}
       <div className="relative z-10 kamiko-container w-full flex justify-end pb-12 md:pb-16 px-6 md:px-12">
         <div className="max-w-[480px] text-left">
-          <blockquote className="italic font-light text-[20px] md:text-[24px] leading-[1.45] text-foreground mb-4" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
-            "I built Kamiko because I kept starting my timer on my phone and ending up on Instagram."
-          </blockquote>
+           <blockquote className="italic font-light text-[22px] md:text-[24px] leading-[1.45] text-white mb-4" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
+             "I built Kamiko because I kept starting my timer on my phone and ending up on Instagram."
+           </blockquote>
 
-          <p className="text-sm text-muted-foreground mb-3">I needed something with no screen, no app, no way to get distracted. Just a physical object that meant one thing: work starts now.</p>
+           <p className="text-sm text-white/90 mb-3">I needed something with no screen, no app, no way to get distracted. Just a physical object that meant one thing: work starts now.</p>
 
-          <p className="text-sm text-muted-foreground mb-6">That's how the Kamiko Cube was born — a single-purpose timer you can hold in your hand. No syncing, no notifications, no updates. Just 25 minutes of uninterrupted focus, every time you flip it.</p>
+           <p className="text-sm text-white/90 mb-6">That's how the Kamiko Cube was born — a single-purpose timer you can hold in your hand. No syncing, no notifications, no updates. Just 25 minutes of uninterrupted focus, every time you flip it.</p>
 
-          <div className="h-px w-10 bg-[#C4A882]/50 mb-3" />
+           <div className="h-px w-10 bg-[#C4A882]/50 mb-3" />
 
-          <p className="text-sm font-medium text-[#C4A882] tracking-wide">Bill</p>
-          <p className="text-xs text-[#C4A882]/70 uppercase tracking-[0.15em] mt-0.5">Founder, Kamiko</p>
+           <p className="text-[18px] font-medium text-[#C4A882] tracking-wide">Bill</p>
+           <p className="text-sm text-white uppercase tracking-[0.15em] mt-0.5">Founder, Kamiko</p>
         </div>
       </div>
     </section>
