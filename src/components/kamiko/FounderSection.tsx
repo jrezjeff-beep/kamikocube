@@ -15,7 +15,7 @@ export function FounderSection() {
           alt="Minimal desk workspace with cube timer"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-background/30 via-background/60 to-background/95" />
+        <div className="absolute inset-0 bg-black/65" />
       </div>
 
       {/* Text pinned bottom-right */}
