@@ -22,7 +22,7 @@ export function Hero({ onBuy }: HeroProps) {
             <p className="text-base md:text-lg mb-10 max-w-[50ch] mx-auto md:mx-0 text-white/80">
               A physical timer cube that removes the friction of starting. No app. No distractions. Just focused work.
             </p>
-            <div className="flex flex-col items-center md:items-start gap-5">
+            <div className="flex flex-col items-center md:items-start gap-5 mt-8">
               <button
                 onClick={onBuy}
                 className="bg-white px-6 py-3.5 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all w-full md:w-auto"
