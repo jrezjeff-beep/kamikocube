@@ -9,12 +9,12 @@ export function Hero({ onBuy }: HeroProps) {
     <section className="w-full">
       {/* Hero with background image */}
       <div
-        className="relative min-h-[92vh] flex flex-col justify-center bg-cover bg-center bg-no-repeat"
+        className="relative min-h-[92vh] flex flex-col bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: `url(${heroImg})` }}
       >
         <div className="absolute inset-0 bg-black/50" />
 
-        <div className="relative z-10 kamiko-container px-6 pb-16 md:py-24">
+        <div className="relative z-10 kamiko-container px-6 pb-16 md:py-24 flex-1 flex flex-col justify-center">
           <div className="max-w-xl text-center md:text-left">
             <h1 className="font-serif text-[38px] md:text-[56px] leading-[1.1] mb-7 text-white">
               Flip once.<br />Start working.
@@ -37,17 +37,19 @@ export function Hero({ onBuy }: HeroProps) {
                 See how it works ↓
               </a>
             </div>
+          </div>
+        </div>
 
-            <div className="mt-12 flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-3">
-              {["30-Day Returns", "Free Shipping", "No App Required"].map((label) => (
-                <span key={label} className="flex items-center gap-1.5 text-xs uppercase tracking-[0.12em] font-medium text-white/70">
-                  <svg className="w-3.5 h-3.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                  </svg>
-                  {label}
-                </span>
-              ))}
-            </div>
+        <div className="relative z-10 kamiko-container px-6 pb-8">
+          <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-3">
+            {["30-Day Returns", "Free Shipping", "No App Required"].map((label) => (
+              <span key={label} className="flex items-center gap-1.5 text-xs uppercase tracking-[0.12em] font-medium text-white/70">
+                <svg className="w-3.5 h-3.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+                {label}
+              </span>
+            ))}
           </div>
         </div>
       </div>
