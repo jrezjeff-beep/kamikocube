@@ -40,7 +40,7 @@ export function Hero({ onBuy }: HeroProps) {
           </div>
         </div>
 
-        <div className="relative z-10 kamiko-container px-6 pb-14">
+        <div className="relative z-10 kamiko-container px-6 pb-20">
           <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-3">
             {["30-Day Returns", "Free Shipping", "No App Required"].map((label) => (
               <span key={label} className="flex items-center gap-1.5 text-xs uppercase tracking-[0.12em] font-medium text-white/70">
