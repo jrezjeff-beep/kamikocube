@@ -14,7 +14,7 @@ export function Hero({ onBuy }: HeroProps) {
       >
         <div className="absolute inset-0 bg-black/50" />
 
-        <div className="relative z-10 kamiko-container px-6 py-20 md:py-24">
+        <div className="relative z-10 kamiko-container px-6 pt-40 pb-20 md:py-24">
           <div className="max-w-xl text-center md:text-left">
             <h1 className="font-serif text-[36px] md:text-[56px] leading-[1.1] mb-5 text-white">
               Flip once.<br />Start working.
