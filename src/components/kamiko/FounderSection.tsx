@@ -1,4 +1,5 @@
 import { useReveal } from "@/hooks/useReveal";
+import founderBg from "@/assets/kamiko-founder-bg.png";
 
 export function FounderSection() {
   const ref = useReveal();
