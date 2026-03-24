@@ -9,7 +9,7 @@ export function Hero({ onBuy }: HeroProps) {
     <section className="w-full">
       {/* Hero with background image */}
       <div
-        className="relative min-h-[92vh] flex flex-col bg-cover bg-center bg-no-repeat"
+        className="relative min-h-[92vh] md:max-h-[88vh] flex flex-col bg-cover bg-center bg-no-repeat overflow-hidden"
         style={{ backgroundImage: `url(${heroImg})` }}
       >
         <div className="absolute inset-0 bg-black/50" />
