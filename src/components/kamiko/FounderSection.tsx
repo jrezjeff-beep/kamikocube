@@ -14,7 +14,7 @@ export function FounderSection() {
         <img
           src={founderBg}
           alt="Minimal desk workspace with cube timer"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover object-[center_40%]"
         />
         <div className="absolute inset-0 bg-black/65" />
       </div>
