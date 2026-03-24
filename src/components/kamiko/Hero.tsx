@@ -51,15 +51,6 @@ export function Hero({ onBuy }: HeroProps) {
           </div>
         </div>
       </div>
-
-      {/* Social proof */}
-      <div className="px-6 py-5 kamiko-container bg-background">
-        <div className="max-w-xl mx-auto md:mx-0 text-center md:text-left">
-          <p className="text-sm leading-relaxed" style={{ color: "#6b7280" }}>
-            "Finally stopped losing hours to my phone. I placed it on my desk and just… started." <span className="whitespace-nowrap">— Dwayne J.</span>
-          </p>
-        </div>
-      </div>
     </section>
   );
 }
