@@ -7,10 +7,10 @@ interface HeroProps {
 export function Hero({ onBuy }: HeroProps) {
   return (
     <section className="w-full bg-background">
-      {/* Desktop: side-by-side | Mobile: stacked */}
-      <div className="kamiko-container px-6 pt-16 pb-10 md:pt-20 md:pb-16 md:grid md:grid-cols-2 md:gap-12 md:items-center">
+      {/* Desktop: side-by-side with image as background on right | Mobile: stacked */}
+      <div className="kamiko-container px-6 pt-16 pb-10 md:pt-0 md:pb-0 md:px-0 md:grid md:grid-cols-2 md:items-stretch md:min-h-[85vh]">
         {/* Text content */}
-        <div className="max-w-xl mx-auto text-center md:text-left md:mx-0">
+        <div className="max-w-xl mx-auto text-center md:text-left md:mx-0 md:flex md:flex-col md:justify-center md:px-12 lg:px-20 md:py-20">
           <h1
             className="font-serif text-[36px] md:text-[56px] leading-[1.1] mb-5"
             style={{ color: "#1a1a2e" }}
@@ -38,14 +38,11 @@ export function Hero({ onBuy }: HeroProps) {
           </div>
         </div>
 
-        {/* Desktop product image — visible only on md+ */}
-        <div className="hidden md:block">
-          <img
-            src={heroImg}
-            alt="Kamiko Cube on desk"
-            className="w-full h-auto max-h-[560px] object-contain rounded-lg"
-          />
-        </div>
+        {/* Desktop: image as background filling right column */}
+        <div
+          className="hidden md:block bg-cover bg-center"
+          style={{ backgroundImage: `url(${heroImg})` }}
+        />
       </div>
 
       {/* Mobile product image — full width */}
@@ -57,7 +54,7 @@ export function Hero({ onBuy }: HeroProps) {
         />
       </div>
 
-      {/* Social proof — centered on mobile, left-aligned on desktop */}
+      {/* Social proof */}
       <div className="px-6 py-5 kamiko-container">
         <div className="max-w-xl mx-auto md:mx-0 text-center md:text-left">
           <div className="flex flex-col items-center md:items-start gap-2">
