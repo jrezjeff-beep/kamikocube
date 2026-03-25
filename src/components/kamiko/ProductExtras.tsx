@@ -52,11 +52,11 @@ export function ProductExtras() {
   return (
     <>
       {/* What's in the box */}
-      <section ref={revealBox} className="section-padding kamiko-container reveal">
-        <h2 className="font-serif text-[32px] mb-8">What's in the box.</h2>
-        <ul className="space-y-4">
+      <section ref={revealBox} className="py-14 md:py-24 kamiko-container reveal">
+        <h2 className="font-serif text-[32px] md:text-[40px] mb-8 md:mb-10">What's in the box.</h2>
+        <ul className="space-y-4 md:space-y-5">
           {boxItems.map((item) => (
-            <li key={item} className="flex items-center gap-3 text-[15px]">
+            <li key={item} className="flex items-center gap-3 text-[15px] md:text-[17px]">
               {checkIcon}
               <span>{item}</span>
             </li>
