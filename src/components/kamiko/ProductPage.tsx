@@ -111,8 +111,8 @@ export function ProductPage() {
 
             {/* Variant options */}
             {options.map((option, optIdx) => (
-              <div key={option.name} className="mb-6">
-                <div className="text-sm font-medium mb-3">{option.name}</div>
+              <div key={option.name} className="mb-6 md:mb-8">
+                <div className="text-sm md:text-base font-medium mb-3">{option.name}</div>
                 <div className="flex flex-wrap gap-2">
                   {option.values.map((value) => {
                     const matchingVariantIdx = variants.findIndex(v =>
