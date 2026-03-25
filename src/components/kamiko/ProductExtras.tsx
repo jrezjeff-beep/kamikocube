@@ -93,13 +93,13 @@ export function ProductExtras() {
       </section>
 
       {/* Repeat buy CTA */}
-      <section ref={revealCta} className="section-padding reveal" style={{ backgroundColor: "#1a1a2e" }}>
+      <section ref={revealCta} className="section-padding reveal" style={{ backgroundColor: "#c9a96e" }}>
         <div className="kamiko-container text-center">
-          <h2 className="font-serif italic text-[36px] md:text-[44px] text-white mb-2">Ready to start?</h2>
-          <div className="font-serif text-[32px] text-white mb-8">$35</div>
+          <h2 className="font-serif italic text-[36px] md:text-[44px] mb-2" style={{ color: "#1a1a2e" }}>Ready to start?</h2>
+          <div className="font-serif text-[32px] mb-8" style={{ color: "#1a1a2e" }}>$35</div>
           <button
             className="w-full max-w-md mx-auto block h-14 rounded-md font-medium text-[15px] transition-opacity hover:opacity-90"
-            style={{ backgroundColor: "#c9a96e", color: "#1a1a2e" }}
+            style={{ backgroundColor: "#1a1a2e", color: "#c9a96e" }}
           >
             Add to Cart — $35
           </button>
