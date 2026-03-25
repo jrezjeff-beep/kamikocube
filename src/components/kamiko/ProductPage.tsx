@@ -145,18 +145,18 @@ export function ProductPage() {
             ))}
 
             {/* Quantity + In Stock */}
-            <div className="flex items-center justify-between mb-4">
+            <div className="flex items-center justify-between mb-5 md:mb-6">
               <div className="flex items-center border border-border rounded-md">
-                <button onClick={() => setQty(Math.max(1, qty - 1))} className="w-10 h-10 flex items-center justify-center hover:bg-secondary transition-colors">
-                  <Minus size={14} />
+                <button onClick={() => setQty(Math.max(1, qty - 1))} className="w-11 h-11 md:w-12 md:h-12 flex items-center justify-center hover:bg-secondary transition-colors">
+                  <Minus size={16} />
                 </button>
-                <span className="w-10 h-10 flex items-center justify-center text-sm font-medium tabular-nums">{qty}</span>
-                <button onClick={() => setQty(qty + 1)} className="w-10 h-10 flex items-center justify-center hover:bg-secondary transition-colors">
-                  <Plus size={14} />
+                <span className="w-11 h-11 md:w-12 md:h-12 flex items-center justify-center text-sm md:text-base font-medium tabular-nums">{qty}</span>
+                <button onClick={() => setQty(qty + 1)} className="w-11 h-11 md:w-12 md:h-12 flex items-center justify-center hover:bg-secondary transition-colors">
+                  <Plus size={16} />
                 </button>
               </div>
-              <div className="flex items-center gap-1.5 text-sm">
-                <span className={`w-2 h-2 rounded-full ${selectedVariant?.availableForSale ? "bg-green-500" : "bg-red-500"}`} />
+              <div className="flex items-center gap-1.5 text-sm md:text-base">
+                <span className={`w-2.5 h-2.5 rounded-full ${selectedVariant?.availableForSale ? "bg-green-500" : "bg-red-500"}`} />
                 <span className="text-muted-foreground">{selectedVariant?.availableForSale ? "In Stock" : "Out of Stock"}</span>
               </div>
             </div>
