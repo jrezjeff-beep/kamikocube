@@ -103,7 +103,7 @@ export function ProductExtras() {
           >
             Add to Cart — $35
           </button>
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 text-xs text-white/50">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 text-xs" style={{ color: "rgba(26,26,46,0.5)" }}>
             <span>✓ Free Shipping</span>
             <span>·</span>
             <span>✓ 30-Day Returns</span>
