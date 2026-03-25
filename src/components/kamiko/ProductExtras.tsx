@@ -114,14 +114,14 @@ export function ProductExtras() {
       </section>
 
       {/* Product FAQ */}
-      <section ref={revealFaq} className="section-padding kamiko-container reveal">
-        <h2 className="font-serif text-[32px] mb-10">Frequently asked questions.</h2>
-        <div>
+      <section ref={revealFaq} className="py-14 md:py-24 kamiko-container reveal">
+        <h2 className="font-serif text-[32px] md:text-[40px] mb-10 md:mb-14">Frequently asked questions.</h2>
+        <div className="max-w-3xl">
           {faqItems.map((item, i) => (
             <div key={i} className="border-b border-border">
               <button
                 onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                className="w-full py-6 flex justify-between items-center text-left text-lg font-medium bg-transparent"
+                className="w-full py-6 md:py-7 flex justify-between items-center text-left text-lg md:text-xl font-medium bg-transparent"
                 aria-expanded={openFaq === i}
               >
                 {item.q}
