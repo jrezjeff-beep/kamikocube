@@ -164,14 +164,14 @@ export function ProductPage() {
             <button
               onClick={handleAddToCart}
               disabled={cartIsLoading || !selectedVariant?.availableForSale}
-              className="w-full h-12 bg-primary text-primary-foreground rounded-md font-medium text-[15px] hover:opacity-90 transition-opacity mb-3 disabled:opacity-50 flex items-center justify-center"
+              className="w-full h-13 md:h-14 bg-primary text-primary-foreground rounded-md font-medium text-[15px] md:text-base hover:opacity-90 transition-opacity mb-3 disabled:opacity-50 flex items-center justify-center"
             >
               {cartIsLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Add to Cart"}
             </button>
             <button
               onClick={handleBuyNow}
               disabled={cartIsLoading || !selectedVariant?.availableForSale}
-              className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors mb-4 disabled:opacity-50 flex items-center justify-center"
+              className="w-full h-13 md:h-14 border border-border rounded-md font-medium text-[15px] md:text-base hover:bg-secondary transition-colors mb-5 disabled:opacity-50 flex items-center justify-center"
             >
               {cartIsLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Buy It Now"}
             </button>
