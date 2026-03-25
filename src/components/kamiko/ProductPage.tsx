@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Minus, Plus, ShieldCheck, Truck, Zap } from "lucide-react";
 import { useReveal } from "@/hooks/useReveal";
 import { FAQSection } from "./FAQSection";
+import { ProductExtras } from "./ProductExtras";
 import heroImg from "@/assets/kamiko-hero.jpg";
 import deskImg from "@/assets/kamiko-cube-desk.jpg";
 import sideImg from "@/assets/kamiko-side.jpg";
@@ -174,6 +175,9 @@ export function ProductPage() {
           </div>
         </div>
       </section>
+
+      {/* Product extras: box contents, specs, CTA, FAQ, mini footer */}
+      <ProductExtras />
 
       {/* Reviews */}
       <section ref={revealReviews} className="section-padding kamiko-container reveal">
