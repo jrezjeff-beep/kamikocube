@@ -176,6 +176,9 @@ export function ProductPage() {
         </div>
       </section>
 
+      {/* Product extras: box contents, specs, CTA, FAQ, mini footer */}
+      <ProductExtras />
+
       {/* Reviews */}
       <section ref={revealReviews} className="section-padding kamiko-container reveal">
         <h2 className="font-serif text-[32px] mb-8">What people are saying.</h2>
