@@ -129,23 +129,28 @@ export function ProductPage() {
               Buy It Now
             </button>
 
-            {/* Payment badges – Shopify-style */}
+            {/* Payment badges */}
             <div className="flex items-center justify-center gap-[6px] mb-8">
-              {[
-                { name: "Visa", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/0169695890db3db16bfe.svg" },
-                { name: "Mastercard", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/ae9ceec48b1dc489596c.svg" },
-                { name: "Amex", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/f11b90c2972f3811f2d5.svg" },
-                { name: "PayPal", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/5e3b05b68f3d1b4e3f49.svg" },
-                { name: "Apple Pay", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/36f4f3031070e6b67c9b.svg" },
-              ].map((badge) => (
-                <img
-                  key={badge.name}
-                  src={badge.src}
-                  alt={badge.name}
-                  title={badge.name}
-                  className="h-[38px] rounded-[4px] border border-[hsl(var(--border))]"
-                />
-              ))}
+              {/* Visa */}
+              <div className="h-[38px] w-[60px] rounded-[4px] border border-border bg-white flex items-center justify-center">
+                <svg width="32" height="11" viewBox="0 0 32 11" fill="none"><path d="M13.2 0.5L11 10.5H13.5L15.7 0.5H13.2Z" fill="#1A1F71"/><path d="M23.5 0.7C23 0.5 22.2 0.3 21.2 0.3C18.7 0.3 16.9 1.6 16.9 3.4C16.9 4.8 18.2 5.5 19.2 5.9C20.2 6.3 20.5 6.6 20.5 7C20.5 7.6 19.8 7.9 19.1 7.9C18.1 7.9 17.6 7.8 16.8 7.4L16.5 7.3L16.1 9.5C16.7 9.8 17.8 10 19 10C21.7 10 23.4 8.7 23.4 6.8C23.4 5.7 22.7 4.9 21.2 4.2C20.3 3.8 19.7 3.5 19.7 3C19.7 2.6 20.2 2.2 21.1 2.2C21.9 2.2 22.5 2.3 23 2.6L23.3 2.7L23.5 0.7Z" fill="#1A1F71"/><path d="M26.5 0.5C25.9 0.5 25.5 0.7 25.2 1.3L21.5 10.5H24.2L24.7 9H28L28.3 10.5H30.7L28.6 0.5H26.5ZM25.5 7.1L26.7 3.6L27.4 7.1H25.5Z" fill="#1A1F71"/><path d="M10.5 0.5L8 7.2L7.7 5.8L6.8 1.4C6.6 0.8 6.1 0.5 5.5 0.5H1.5L1.5 0.7C2.5 1 3.5 1.4 4.3 1.9L6.6 10.5H9.3L13.2 0.5H10.5Z" fill="#1A1F71"/></svg>
+              </div>
+              {/* Mastercard */}
+              <div className="h-[38px] w-[60px] rounded-[4px] border border-border bg-white flex items-center justify-center">
+                <svg width="26" height="16" viewBox="0 0 26 16" fill="none"><circle cx="9" cy="8" r="7.5" fill="#EB001B"/><circle cx="17" cy="8" r="7.5" fill="#F79E1B"/><path d="M13 2.4C14.5 3.6 15.5 5.2 15.5 8C15.5 10.8 14.5 12.4 13 13.6C11.5 12.4 10.5 10.8 10.5 8C10.5 5.2 11.5 3.6 13 2.4Z" fill="#FF5F00"/></svg>
+              </div>
+              {/* Amex */}
+              <div className="h-[38px] w-[60px] rounded-[4px] border border-border bg-[#006FCF] flex items-center justify-center">
+                <span className="text-white text-[9px] font-bold leading-tight tracking-tight">AMEX</span>
+              </div>
+              {/* PayPal */}
+              <div className="h-[38px] w-[60px] rounded-[4px] border border-border bg-white flex items-center justify-center">
+                <svg width="20" height="22" viewBox="0 0 20 22" fill="none"><path d="M16.5 4.5C16.5 2 14.5 0.5 11.5 0.5H5L2 18.5H6L7 12.5H9.5C13 12.5 16 10.5 16.5 6.5V4.5Z" fill="#003087"/><path d="M18.5 6.5C18.5 4 16.5 2.5 13.5 2.5H7L4 20.5H8L9 14.5H11.5C15 14.5 18 12.5 18.5 8.5V6.5Z" fill="#009CDE"/></svg>
+              </div>
+              {/* Apple Pay */}
+              <div className="h-[38px] w-[60px] rounded-[4px] border border-border bg-black flex items-center justify-center">
+                <svg width="30" height="13" viewBox="0 0 30 13" fill="none"><path d="M5.2 1.5C4.9 1.9 4.4 2.2 3.9 2.2C3.8 1.7 4.1 1.2 4.3 0.9C4.6 0.5 5.1 0.2 5.6 0.2C5.6 0.7 5.4 1.2 5.2 1.5ZM5.6 2.4C4.9 2.4 4.3 2.8 3.9 2.8C3.5 2.8 3 2.4 2.4 2.4C1.5 2.5 0.7 3 0.3 3.8C-0.6 5.5 0.1 8 1 9.3C1.4 10 1.9 10.7 2.6 10.7C3.2 10.7 3.4 10.3 4.1 10.3C4.8 10.3 5 10.7 5.6 10.7C6.3 10.7 6.7 10 7.2 9.3C7.5 8.8 7.7 8.3 7.7 8.3C7.7 8.3 6.5 7.8 6.5 6.4C6.5 5.2 7.4 4.7 7.5 4.6C6.9 3.7 6 3.6 5.7 3.5L5.6 2.4Z" fill="white"/><path d="M10.5 1C12.1 1 13.2 2.1 13.2 3.7C13.2 5.4 12 6.5 10.4 6.5H8.8L8.1 9.2H6.8L8.2 1H10.5ZM8.9 5.5H10.2C11.3 5.5 11.9 4.9 11.9 3.8C11.9 3 11.4 2.4 10.4 2.4H9.3L8.9 5.5Z" fill="white"/><path d="M14.5 7.1C14.5 5.7 15.5 4.7 17 4.7C17.6 4.7 18.1 4.9 18.4 5.2L18.6 4.8H19.7L19.1 9C19 9.5 18.9 9.6 18.9 9.6C18.9 9.6 18.2 10.3 17 10.3C15.8 10.3 15 9.6 15 8.6C15 7.4 16.1 6.8 17.7 6.8H18.5C18.6 6.4 18.5 5.8 17.5 5.8C16.8 5.8 16.2 6.1 15.9 6.3L15.4 5.5C15.4 5.5 14.5 6 14.5 7.1ZM17.8 7.7C16.8 7.7 16.2 8 16.2 8.5C16.2 9 16.6 9.3 17.2 9.3C17.9 9.3 18.4 8.9 18.5 8.2L18.6 7.7H17.8Z" fill="white"/><path d="M20.5 10.2L22.5 4.8H23.8L23.4 5.6C23.8 5 24.4 4.7 25 4.7C25.6 4.7 26.2 5 26.4 5.6C26.9 5 27.5 4.7 28.2 4.7C29.2 4.7 29.8 5.4 29.5 6.5L28.7 9.2H27.4L28.1 6.6C28.3 6 28 5.7 27.5 5.7C27 5.7 26.5 6.1 26.3 6.6L25.6 9.2H24.3L25 6.6C25.2 6 24.9 5.7 24.4 5.7C23.9 5.7 23.4 6.1 23.2 6.6L22.5 9.2L21.9 10.2H20.5Z" fill="white"/></svg>
+              </div>
             </div>
 
             {/* Benefits list */}
