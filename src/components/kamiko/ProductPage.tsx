@@ -20,8 +20,6 @@ export function ProductPage() {
   const [mainImg, setMainImg] = useState(0);
   const [color, setColor] = useState<"black" | "white">("black");
   const [qty, setQty] = useState(1);
-  const revealReviews = useReveal();
-  const revealBundle = useReveal();
 
   const currentGallery = color === "black" ?
   [{ src: blackImg, alt: "Matte Black Kamiko Cube" }, ...gallery.slice(1)] :
