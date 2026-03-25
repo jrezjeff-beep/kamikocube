@@ -130,43 +130,30 @@ export function ProductPage() {
             </button>
 
             {/* Payment badges */}
-            <div className="flex items-center justify-center gap-3 mb-8">
+            <div className="flex items-center justify-center gap-2 mb-8">
               {[
-              { name: "Visa", type: "visa" },
-              { name: "Mastercard", type: "mastercard" },
-              { name: "Amex", type: "amex" },
-              { name: "Shop Pay", type: "shop" },
-              { name: "PayPal", type: "text" },
-              { name: "Apple Pay", type: "text" }].
-              map((badge) =>
-              <div key={badge.name} className="w-10 h-7 rounded border border-border bg-background flex items-center justify-center" title={badge.name}>
-                  {badge.type === "mastercard" ?
-                <svg width="20" height="14" viewBox="0 0 20 14">
-                      <circle cx="7" cy="7" r="5" fill="#EB001B" opacity="0.8" />
-                      <circle cx="13" cy="7" r="5" fill="#F79E1B" opacity="0.8" />
-                    </svg> :
-                badge.type === "visa" ?
-                <svg width="30" height="14" viewBox="0 0 60 32">
-                      <rect width="60" height="32" rx="4" fill="#FFFFFF" />
-                      <rect width="60" height="5" rx="0" fill="#1A1F71" y="0" />
-                      <rect width="60" height="5" rx="0" fill="#F7B600" y="27" />
-                      <text x="30" y="21" textAnchor="middle" fill="#1A1F71" fontSize="16" fontWeight="bold" fontStyle="italic" fontFamily="sans-serif">VISA</text>
-                    </svg> :
-                badge.type === "amex" ?
-                <svg width="24" height="14" viewBox="0 0 48 32">
-                      <rect width="48" height="32" rx="4" fill="#2E77BC" />
-                      <text x="24" y="21" textAnchor="middle" fill="#FFFFFF" fontSize="10" fontWeight="bold" fontFamily="sans-serif">AMEX</text>
-                    </svg> :
-                badge.type === "shop" ?
-                <svg width="24" height="14" viewBox="0 0 48 32">
-                      <rect width="48" height="32" rx="4" fill="#5A31F4" />
-                      <text x="24" y="20" textAnchor="middle" fill="#FFFFFF" fontSize="9" fontWeight="bold" fontFamily="sans-serif">Shop</text>
-                    </svg> :
-
-                <span className="text-[7px] font-bold text-muted-foreground">{badge.name}</span>
-                }
+                { name: "Visa", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/0169695890db3db16bfe.svg" },
+                { name: "Mastercard", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/ae9ceec48b1dc489596c.svg" },
+                { name: "Amex", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/f11b90c2972f3811f2d5.svg" },
+                { name: "PayPal", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/5e3b05b68f3d1b4e3f49.svg" },
+                { name: "Apple Pay", src: "https://cdn.shopify.com/shopifycloud/checkout-web/assets/36f4f3031070e6b67c9b.svg" },
+              ].map((badge) => (
+                <div
+                  key={badge.name}
+                  className="h-[24px] w-[38px] rounded border border-border bg-background flex items-center justify-center p-1"
+                  title={badge.name}
+                >
+                  <img
+                    src={badge.src}
+                    alt={badge.name}
+                    className="max-h-full max-w-full object-contain"
+                    onError={(e) => {
+                      (e.target as HTMLImageElement).style.display = 'none';
+                      (e.target as HTMLImageElement).parentElement!.innerHTML = `<span class="text-[7px] font-bold text-muted-foreground">${badge.name}</span>`;
+                    }}
+                  />
                 </div>
-              )}
+              ))}
             </div>
 
             {/* Benefits list */}
