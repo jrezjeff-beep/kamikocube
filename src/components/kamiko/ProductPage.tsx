@@ -130,7 +130,7 @@ export function ProductPage() {
                             setMainImg(0);
                           }
                         }}
-                        className={`px-4 py-2 rounded-md border text-sm transition-all ${
+                        className={`px-5 py-2.5 rounded-md border text-sm md:text-base transition-all ${
                           isSelected
                             ? "border-foreground bg-foreground text-background"
                             : "border-border hover:border-foreground"
