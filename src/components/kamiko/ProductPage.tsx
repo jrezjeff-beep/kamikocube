@@ -14,17 +14,6 @@ const gallery = [
 { src: heroImg, alt: "Lifestyle shot" }];
 
 
-const productFAQ = [
-{ q: "What's in the box?", a: "Kamiko Cube, USB-C charging cable, quick-start card." },
-{ q: "How long does the battery last?", a: "Approximately 3 weeks with daily use." },
-{ q: "Does it work without Wi-Fi or Bluetooth?", a: "Yes. It requires no connection of any kind." },
-{ q: "What if I don't like it?", a: "30-day returns, no questions asked. Email hello@kamikocube.com." }];
-
-
-const reviews = [
-{ name: "Alex M.", text: "The physical act of flipping it over has become my strongest focus trigger. I don't even think about it anymore." },
-{ name: "Jordan T.", text: "Finally, a gadget that doesn't want my data or my attention. It just does one thing perfectly." },
-{ name: "Priya S.", text: "I bought it for the aesthetic, but I kept it for the productivity. It's built like a piece of high-end audio gear." }];
 
 
 export function ProductPage() {
