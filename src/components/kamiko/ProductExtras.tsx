@@ -52,11 +52,11 @@ export function ProductExtras() {
   return (
     <>
       {/* What's in the box */}
-      <section ref={revealBox} className="section-padding kamiko-container reveal">
-        <h2 className="font-serif text-[32px] mb-8">What's in the box.</h2>
-        <ul className="space-y-4">
+      <section ref={revealBox} className="py-14 md:py-24 kamiko-container reveal">
+        <h2 className="font-serif text-[32px] md:text-[40px] mb-8 md:mb-10">What's in the box.</h2>
+        <ul className="space-y-4 md:space-y-5">
           {boxItems.map((item) => (
-            <li key={item} className="flex items-center gap-3 text-[15px]">
+            <li key={item} className="flex items-center gap-3 text-[15px] md:text-[17px]">
               {checkIcon}
               <span>{item}</span>
             </li>
@@ -65,24 +65,24 @@ export function ProductExtras() {
       </section>
 
       {/* Specs */}
-      <section ref={revealSpecs} className="section-padding kamiko-container reveal">
+      <section ref={revealSpecs} className="py-14 md:py-24 kamiko-container reveal">
         <div className="grid md:grid-cols-2 gap-8 md:gap-0">
-          <div className="md:pr-10 md:border-r" style={{ borderColor: "#c9a96e" }}>
-            <h3 className="font-serif text-xl mb-5">Timer Modes</h3>
-            <ul className="space-y-3">
+          <div className="md:pr-14 md:border-r" style={{ borderColor: "#c9a96e" }}>
+            <h3 className="font-serif text-xl md:text-2xl mb-5 md:mb-7">Timer Modes</h3>
+            <ul className="space-y-3 md:space-y-4">
               {timerModes.map((m) => (
-                <li key={m} className="flex items-center gap-3 text-[15px]">
+                <li key={m} className="flex items-center gap-3 text-[15px] md:text-[17px]">
                   {checkIcon}
                   <span>{m}</span>
                 </li>
               ))}
             </ul>
           </div>
-          <div className="md:pl-10">
-            <h3 className="font-serif text-xl mb-5">Details</h3>
-            <ul className="space-y-3">
+          <div className="md:pl-14">
+            <h3 className="font-serif text-xl md:text-2xl mb-5 md:mb-7">Details</h3>
+            <ul className="space-y-3 md:space-y-4">
               {details.map((d) => (
-                <li key={d} className="flex items-center gap-3 text-[15px]">
+                <li key={d} className="flex items-center gap-3 text-[15px] md:text-[17px]">
                   {checkIcon}
                   <span>{d}</span>
                 </li>
@@ -93,17 +93,17 @@ export function ProductExtras() {
       </section>
 
       {/* Repeat buy CTA */}
-      <section ref={revealCta} className="section-padding reveal" style={{ backgroundColor: "#c9a96e" }}>
+      <section ref={revealCta} className="py-16 md:py-28 reveal" style={{ backgroundColor: "#c9a96e" }}>
         <div className="kamiko-container text-center">
-          <h2 className="font-serif italic text-[36px] md:text-[44px] mb-2" style={{ color: "#1a1a2e" }}>Ready to start?</h2>
-          <div className="font-serif text-[32px] mb-8" style={{ color: "#1a1a2e" }}>$35</div>
+          <h2 className="font-serif italic text-[36px] md:text-[52px] mb-3" style={{ color: "#1a1a2e" }}>Ready to start?</h2>
+          <div className="font-serif text-[32px] md:text-[38px] mb-8 md:mb-10" style={{ color: "#1a1a2e" }}>$35</div>
           <button
-            className="w-full max-w-md mx-auto block h-14 rounded-md font-medium text-[15px] transition-opacity hover:opacity-90"
+            className="w-full max-w-lg mx-auto block h-14 md:h-16 rounded-md font-medium text-[15px] md:text-base transition-opacity hover:opacity-90"
             style={{ backgroundColor: "#1a1a2e", color: "#c9a96e" }}
           >
             Add to Cart — $35
           </button>
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 text-xs" style={{ color: "rgba(26,26,46,0.5)" }}>
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 md:mt-8 text-xs md:text-sm" style={{ color: "rgba(26,26,46,0.5)" }}>
             <span>✓ Free Shipping</span>
             <span>·</span>
             <span>✓ 30-Day Returns</span>
@@ -114,14 +114,14 @@ export function ProductExtras() {
       </section>
 
       {/* Product FAQ */}
-      <section ref={revealFaq} className="section-padding kamiko-container reveal">
-        <h2 className="font-serif text-[32px] mb-10">Frequently asked questions.</h2>
-        <div>
+      <section ref={revealFaq} className="py-14 md:py-24 kamiko-container reveal">
+        <h2 className="font-serif text-[32px] md:text-[40px] mb-10 md:mb-14">Frequently asked questions.</h2>
+        <div className="max-w-3xl">
           {faqItems.map((item, i) => (
             <div key={i} className="border-b border-border">
               <button
                 onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                className="w-full py-6 flex justify-between items-center text-left text-lg font-medium bg-transparent"
+                className="w-full py-6 md:py-7 flex justify-between items-center text-left text-lg md:text-xl font-medium bg-transparent"
                 aria-expanded={openFaq === i}
               >
                 {item.q}
@@ -136,7 +136,7 @@ export function ProductExtras() {
                 className="overflow-hidden transition-all duration-300"
                 style={{ maxHeight: openFaq === i ? "200px" : "0" }}
               >
-                <p className="pb-6 text-[15px] text-muted-foreground">{item.a}</p>
+                <p className="pb-6 text-[15px] md:text-base text-muted-foreground leading-relaxed">{item.a}</p>
               </div>
             </div>
           ))}

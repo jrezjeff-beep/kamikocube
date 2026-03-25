@@ -73,8 +73,8 @@ export function ProductPage() {
 
   return (
     <div className="animate-fade-in">
-      <section className="section-padding kamiko-container">
-        <div className="grid md:grid-cols-[1.2fr_1fr] gap-10 md:gap-16">
+      <section className="py-14 md:py-24 kamiko-container">
+        <div className="grid md:grid-cols-[1.15fr_1fr] gap-10 md:gap-20">
           {/* Gallery */}
           <div>
             <div className="mb-4">
@@ -105,14 +105,14 @@ export function ProductPage() {
 
           {/* Info */}
           <div>
-            <h1 className="mb-2 text-3xl font-sans font-extrabold text-left">{productNode.title}</h1>
-            <div className="text-2xl mb-6 tabular-nums">{currency} {price}</div>
-            <p className="text-muted-foreground mb-6">{productNode.description}</p>
+            <h1 className="mb-3 text-3xl md:text-4xl lg:text-[42px] font-sans font-extrabold text-left leading-tight">{productNode.title}</h1>
+            <div className="text-2xl md:text-3xl mb-6 md:mb-8 tabular-nums">{currency} {price}</div>
+            <p className="text-muted-foreground mb-6 md:mb-8 text-base md:text-[17px] leading-relaxed">{productNode.description}</p>
 
             {/* Variant options */}
             {options.map((option, optIdx) => (
-              <div key={option.name} className="mb-6">
-                <div className="text-sm font-medium mb-3">{option.name}</div>
+              <div key={option.name} className="mb-6 md:mb-8">
+                <div className="text-sm md:text-base font-medium mb-3">{option.name}</div>
                 <div className="flex flex-wrap gap-2">
                   {option.values.map((value) => {
                     const matchingVariantIdx = variants.findIndex(v =>
@@ -130,7 +130,7 @@ export function ProductPage() {
                             setMainImg(0);
                           }
                         }}
-                        className={`px-4 py-2 rounded-md border text-sm transition-all ${
+                        className={`px-5 py-2.5 rounded-md border text-sm md:text-base transition-all ${
                           isSelected
                             ? "border-foreground bg-foreground text-background"
                             : "border-border hover:border-foreground"
@@ -145,18 +145,18 @@ export function ProductPage() {
             ))}
 
             {/* Quantity + In Stock */}
-            <div className="flex items-center justify-between mb-4">
+            <div className="flex items-center justify-between mb-5 md:mb-6">
               <div className="flex items-center border border-border rounded-md">
-                <button onClick={() => setQty(Math.max(1, qty - 1))} className="w-10 h-10 flex items-center justify-center hover:bg-secondary transition-colors">
-                  <Minus size={14} />
+                <button onClick={() => setQty(Math.max(1, qty - 1))} className="w-11 h-11 md:w-12 md:h-12 flex items-center justify-center hover:bg-secondary transition-colors">
+                  <Minus size={16} />
                 </button>
-                <span className="w-10 h-10 flex items-center justify-center text-sm font-medium tabular-nums">{qty}</span>
-                <button onClick={() => setQty(qty + 1)} className="w-10 h-10 flex items-center justify-center hover:bg-secondary transition-colors">
-                  <Plus size={14} />
+                <span className="w-11 h-11 md:w-12 md:h-12 flex items-center justify-center text-sm md:text-base font-medium tabular-nums">{qty}</span>
+                <button onClick={() => setQty(qty + 1)} className="w-11 h-11 md:w-12 md:h-12 flex items-center justify-center hover:bg-secondary transition-colors">
+                  <Plus size={16} />
                 </button>
               </div>
-              <div className="flex items-center gap-1.5 text-sm">
-                <span className={`w-2 h-2 rounded-full ${selectedVariant?.availableForSale ? "bg-green-500" : "bg-red-500"}`} />
+              <div className="flex items-center gap-1.5 text-sm md:text-base">
+                <span className={`w-2.5 h-2.5 rounded-full ${selectedVariant?.availableForSale ? "bg-green-500" : "bg-red-500"}`} />
                 <span className="text-muted-foreground">{selectedVariant?.availableForSale ? "In Stock" : "Out of Stock"}</span>
               </div>
             </div>
@@ -164,31 +164,31 @@ export function ProductPage() {
             <button
               onClick={handleAddToCart}
               disabled={cartIsLoading || !selectedVariant?.availableForSale}
-              className="w-full h-12 bg-primary text-primary-foreground rounded-md font-medium text-[15px] hover:opacity-90 transition-opacity mb-3 disabled:opacity-50 flex items-center justify-center"
+              className="w-full h-13 md:h-14 bg-primary text-primary-foreground rounded-md font-medium text-[15px] md:text-base hover:opacity-90 transition-opacity mb-3 disabled:opacity-50 flex items-center justify-center"
             >
               {cartIsLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Add to Cart"}
             </button>
             <button
               onClick={handleBuyNow}
               disabled={cartIsLoading || !selectedVariant?.availableForSale}
-              className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors mb-4 disabled:opacity-50 flex items-center justify-center"
+              className="w-full h-13 md:h-14 border border-border rounded-md font-medium text-[15px] md:text-base hover:bg-secondary transition-colors mb-5 disabled:opacity-50 flex items-center justify-center"
             >
               {cartIsLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Buy It Now"}
             </button>
 
             {/* Trust badges */}
-            <div className="grid grid-cols-3 gap-4 pt-8 border-t border-border">
+            <div className="grid grid-cols-3 gap-4 md:gap-6 pt-8 md:pt-10 border-t border-border">
               <div className="text-center flex flex-col items-center gap-2">
-                <ShieldCheck size={20} className="text-muted-foreground" />
-                <div className="text-[11px] text-muted-foreground">Safe Payment</div>
+                <ShieldCheck size={22} className="text-muted-foreground" />
+                <div className="text-[11px] md:text-xs text-muted-foreground">Safe Payment</div>
               </div>
               <div className="text-center flex flex-col items-center gap-2">
-                <Truck size={20} className="text-muted-foreground" />
-                <div className="text-[11px] text-muted-foreground">Free Shipping</div>
+                <Truck size={22} className="text-muted-foreground" />
+                <div className="text-[11px] md:text-xs text-muted-foreground">Free Shipping</div>
               </div>
               <div className="text-center flex flex-col items-center gap-2">
-                <Zap size={20} className="text-muted-foreground" />
-                <div className="text-[11px] text-muted-foreground">Fast Delivery</div>
+                <Zap size={22} className="text-muted-foreground" />
+                <div className="text-[11px] md:text-xs text-muted-foreground">Fast Delivery</div>
               </div>
             </div>
           </div>
