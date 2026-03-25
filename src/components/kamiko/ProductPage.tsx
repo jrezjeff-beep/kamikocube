@@ -73,8 +73,8 @@ export function ProductPage() {
 
   return (
     <div className="animate-fade-in">
-      <section className="section-padding kamiko-container">
-        <div className="grid md:grid-cols-[1.2fr_1fr] gap-10 md:gap-16">
+      <section className="py-14 md:py-24 kamiko-container">
+        <div className="grid md:grid-cols-[1.15fr_1fr] gap-10 md:gap-20">
           {/* Gallery */}
           <div>
             <div className="mb-4">
