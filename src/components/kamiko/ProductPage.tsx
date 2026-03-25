@@ -179,41 +179,6 @@ export function ProductPage() {
       {/* Product extras: box contents, specs, CTA, FAQ, mini footer */}
       <ProductExtras />
 
-      {/* Reviews */}
-      <section ref={revealReviews} className="section-padding kamiko-container reveal">
-        <h2 className="font-serif text-[32px] mb-8">What people are saying.</h2>
-        <div className="grid md:grid-cols-3 gap-6">
-          {reviews.map((r) =>
-          <div key={r.name} className="bg-surface p-8 rounded-lg shadow-kamiko">
-              <div className="mb-3" style={{ color: "hsl(45, 93%, 47%)" }}>★★★★★</div>
-              <p className="italic mb-3">"{r.text}"</p>
-              <div className="text-[13px] font-semibold">{r.name}</div>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* Bundle */}
-      <section ref={revealBundle} className="section-padding kamiko-container reveal">
-        
-        <div className="grid md:grid-cols-3 gap-6">
-          {[{ name: "Kamiko Notebook", price: "$24" }, { name: "Kamiko Desk Mat", price: "$39" }].map((p) =>
-          <div key={p.name} className="bg-surface p-8 rounded-lg shadow-kamiko text-center">
-              <div className="aspect-square bg-placeholder rounded-lg mb-4 flex items-center justify-center text-sm text-muted-foreground">
-                {p.name}
-              </div>
-              <h3 className="font-sans font-medium text-lg">{p.name}</h3>
-              <div className="mb-4">{p.price}</div>
-              <button className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors">
-                Add to Cart
-              </button>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* Product FAQ */}
-      <FAQSection items={productFAQ} title="Questions about the product." />
 
       {/* Mobile sticky CTA */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 bg-surface border-t border-border p-4 flex justify-between items-center z-[1000]">
