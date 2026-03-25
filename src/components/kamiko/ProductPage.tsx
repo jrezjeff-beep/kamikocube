@@ -177,18 +177,18 @@ export function ProductPage() {
             </button>
 
             {/* Trust badges */}
-            <div className="grid grid-cols-3 gap-4 pt-8 border-t border-border">
+            <div className="grid grid-cols-3 gap-4 md:gap-6 pt-8 md:pt-10 border-t border-border">
               <div className="text-center flex flex-col items-center gap-2">
-                <ShieldCheck size={20} className="text-muted-foreground" />
-                <div className="text-[11px] text-muted-foreground">Safe Payment</div>
+                <ShieldCheck size={22} className="text-muted-foreground" />
+                <div className="text-[11px] md:text-xs text-muted-foreground">Safe Payment</div>
               </div>
               <div className="text-center flex flex-col items-center gap-2">
-                <Truck size={20} className="text-muted-foreground" />
-                <div className="text-[11px] text-muted-foreground">Free Shipping</div>
+                <Truck size={22} className="text-muted-foreground" />
+                <div className="text-[11px] md:text-xs text-muted-foreground">Free Shipping</div>
               </div>
               <div className="text-center flex flex-col items-center gap-2">
-                <Zap size={20} className="text-muted-foreground" />
-                <div className="text-[11px] text-muted-foreground">Fast Delivery</div>
+                <Zap size={22} className="text-muted-foreground" />
+                <div className="text-[11px] md:text-xs text-muted-foreground">Fast Delivery</div>
               </div>
             </div>
           </div>

@@ -136,7 +136,7 @@ export function ProductExtras() {
                 className="overflow-hidden transition-all duration-300"
                 style={{ maxHeight: openFaq === i ? "200px" : "0" }}
               >
-                <p className="pb-6 text-[15px] text-muted-foreground">{item.a}</p>
+                <p className="pb-6 text-[15px] md:text-base text-muted-foreground leading-relaxed">{item.a}</p>
               </div>
             </div>
           ))}

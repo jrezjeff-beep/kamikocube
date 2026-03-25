@@ -72,7 +72,7 @@
     @apply py-14 md:py-20;
   }
   .kamiko-container {
-    @apply max-w-[1100px] mx-auto px-6;
+    @apply max-w-[1200px] mx-auto px-6 lg:px-10;
   }
 }
 
