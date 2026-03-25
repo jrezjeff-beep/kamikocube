@@ -65,24 +65,24 @@ export function ProductExtras() {
       </section>
 
       {/* Specs */}
-      <section ref={revealSpecs} className="section-padding kamiko-container reveal">
+      <section ref={revealSpecs} className="py-14 md:py-24 kamiko-container reveal">
         <div className="grid md:grid-cols-2 gap-8 md:gap-0">
-          <div className="md:pr-10 md:border-r" style={{ borderColor: "#c9a96e" }}>
-            <h3 className="font-serif text-xl mb-5">Timer Modes</h3>
-            <ul className="space-y-3">
+          <div className="md:pr-14 md:border-r" style={{ borderColor: "#c9a96e" }}>
+            <h3 className="font-serif text-xl md:text-2xl mb-5 md:mb-7">Timer Modes</h3>
+            <ul className="space-y-3 md:space-y-4">
               {timerModes.map((m) => (
-                <li key={m} className="flex items-center gap-3 text-[15px]">
+                <li key={m} className="flex items-center gap-3 text-[15px] md:text-[17px]">
                   {checkIcon}
                   <span>{m}</span>
                 </li>
               ))}
             </ul>
           </div>
-          <div className="md:pl-10">
-            <h3 className="font-serif text-xl mb-5">Details</h3>
-            <ul className="space-y-3">
+          <div className="md:pl-14">
+            <h3 className="font-serif text-xl md:text-2xl mb-5 md:mb-7">Details</h3>
+            <ul className="space-y-3 md:space-y-4">
               {details.map((d) => (
-                <li key={d} className="flex items-center gap-3 text-[15px]">
+                <li key={d} className="flex items-center gap-3 text-[15px] md:text-[17px]">
                   {checkIcon}
                   <span>{d}</span>
                 </li>
