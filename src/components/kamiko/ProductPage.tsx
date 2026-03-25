@@ -1,7 +1,5 @@
 import { useState } from "react";
 import { Minus, Plus, ShieldCheck, Truck, Zap } from "lucide-react";
-import { useReveal } from "@/hooks/useReveal";
-import { FAQSection } from "./FAQSection";
 import { ProductExtras } from "./ProductExtras";
 import heroImg from "@/assets/kamiko-hero.jpg";
 import deskImg from "@/assets/kamiko-cube-desk.jpg";
@@ -16,25 +14,12 @@ const gallery = [
 { src: heroImg, alt: "Lifestyle shot" }];
 
 
-const productFAQ = [
-{ q: "What's in the box?", a: "Kamiko Cube, USB-C charging cable, quick-start card." },
-{ q: "How long does the battery last?", a: "Approximately 3 weeks with daily use." },
-{ q: "Does it work without Wi-Fi or Bluetooth?", a: "Yes. It requires no connection of any kind." },
-{ q: "What if I don't like it?", a: "30-day returns, no questions asked. Email hello@kamikocube.com." }];
-
-
-const reviews = [
-{ name: "Alex M.", text: "The physical act of flipping it over has become my strongest focus trigger. I don't even think about it anymore." },
-{ name: "Jordan T.", text: "Finally, a gadget that doesn't want my data or my attention. It just does one thing perfectly." },
-{ name: "Priya S.", text: "I bought it for the aesthetic, but I kept it for the productivity. It's built like a piece of high-end audio gear." }];
 
 
 export function ProductPage() {
   const [mainImg, setMainImg] = useState(0);
   const [color, setColor] = useState<"black" | "white">("black");
   const [qty, setQty] = useState(1);
-  const revealReviews = useReveal();
-  const revealBundle = useReveal();
 
   const currentGallery = color === "black" ?
   [{ src: blackImg, alt: "Matte Black Kamiko Cube" }, ...gallery.slice(1)] :
@@ -179,41 +164,6 @@ export function ProductPage() {
       {/* Product extras: box contents, specs, CTA, FAQ, mini footer */}
       <ProductExtras />
 
-      {/* Reviews */}
-      <section ref={revealReviews} className="section-padding kamiko-container reveal">
-        <h2 className="font-serif text-[32px] mb-8">What people are saying.</h2>
-        <div className="grid md:grid-cols-3 gap-6">
-          {reviews.map((r) =>
-          <div key={r.name} className="bg-surface p-8 rounded-lg shadow-kamiko">
-              <div className="mb-3" style={{ color: "hsl(45, 93%, 47%)" }}>★★★★★</div>
-              <p className="italic mb-3">"{r.text}"</p>
-              <div className="text-[13px] font-semibold">{r.name}</div>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* Bundle */}
-      <section ref={revealBundle} className="section-padding kamiko-container reveal">
-        
-        <div className="grid md:grid-cols-3 gap-6">
-          {[{ name: "Kamiko Notebook", price: "$24" }, { name: "Kamiko Desk Mat", price: "$39" }].map((p) =>
-          <div key={p.name} className="bg-surface p-8 rounded-lg shadow-kamiko text-center">
-              <div className="aspect-square bg-placeholder rounded-lg mb-4 flex items-center justify-center text-sm text-muted-foreground">
-                {p.name}
-              </div>
-              <h3 className="font-sans font-medium text-lg">{p.name}</h3>
-              <div className="mb-4">{p.price}</div>
-              <button className="w-full h-12 border border-border rounded-md font-medium text-[15px] hover:bg-secondary transition-colors">
-                Add to Cart
-              </button>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* Product FAQ */}
-      <FAQSection items={productFAQ} title="Questions about the product." />
 
       {/* Mobile sticky CTA */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 bg-surface border-t border-border p-4 flex justify-between items-center z-[1000]">
