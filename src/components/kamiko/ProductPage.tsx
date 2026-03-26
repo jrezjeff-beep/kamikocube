@@ -176,6 +176,20 @@ export function ProductPage() {
               {cartIsLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Buy It Now"}
             </button>
 
+            {/* Green checkmark features */}
+            <div className="grid grid-cols-2 gap-3 mb-6">
+              {["Instant Focus", "No Distractions", "Simply Flip", "Boost Productivity"].map((label) => (
+                <div key={label} className="flex items-center gap-2">
+                  <div className="w-5 h-5 rounded-full bg-green-500 flex items-center justify-center flex-shrink-0">
+                    <svg className="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="white" strokeWidth={3}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                  <span className="text-sm font-medium">{label}</span>
+                </div>
+              ))}
+            </div>
+
             {/* Trust badges */}
             <div className="grid grid-cols-3 gap-4 md:gap-6 pt-8 md:pt-10 border-t border-border">
               <div className="text-center flex flex-col items-center gap-2">
