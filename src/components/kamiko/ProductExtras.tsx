@@ -93,17 +93,17 @@ export function ProductExtras() {
       </section>
 
       {/* Repeat buy CTA */}
-      <section ref={revealCta} className="py-16 md:py-28 reveal" style={{ backgroundColor: "#c9a96e" }}>
+      <section ref={revealCta} className="py-16 md:py-28 reveal" style={{ backgroundColor: "#f5f0e8" }}>
         <div className="kamiko-container text-center">
           <h2 className="font-serif italic text-[36px] md:text-[52px] mb-3" style={{ color: "#1a1a2e" }}>Ready to start?</h2>
           <div className="font-serif text-[32px] md:text-[38px] mb-8 md:mb-10" style={{ color: "#1a1a2e" }}>$35</div>
           <button
             className="w-full max-w-lg mx-auto block h-14 md:h-16 rounded-md font-medium text-[15px] md:text-base transition-opacity hover:opacity-90"
-            style={{ backgroundColor: "#1a1a2e", color: "#c9a96e" }}
+            style={{ backgroundColor: "#1a1a2e", color: "#f5f0e8" }}
           >
             Add to Cart — $35
           </button>
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 md:mt-8 text-xs md:text-sm" style={{ color: "rgba(26,26,46,0.5)" }}>
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 md:mt-8 text-xs md:text-sm" style={{ color: "rgba(26,26,46,0.4)" }}>
             <span>✓ Free Shipping</span>
             <span>·</span>
             <span>✓ 30-Day Returns</span>
