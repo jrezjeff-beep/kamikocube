@@ -13,6 +13,17 @@ export function ProductPage() {
   const [selectedVariantIndex, setSelectedVariantIndex] = useState(0);
   const [mainImg, setMainImg] = useState(0);
   const [qty, setQty] = useState(1);
+  const [showStickyBar, setShowStickyBar] = useState(false);
+  const addToCartRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => setShowStickyBar(!entry.isIntersecting),
+      { threshold: 0 }
+    );
+    if (addToCartRef.current) observer.observe(addToCartRef.current);
+    return () => observer.disconnect();
+  }, [productNode]);
 
   // Use the first product from Shopify
   const product: ShopifyProduct | undefined = products?.[0];
