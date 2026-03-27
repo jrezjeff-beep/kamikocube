@@ -210,17 +210,27 @@ export function ProductPage() {
 
       <ProductExtras />
 
-      {/* Mobile sticky CTA */}
-      <div className="md:hidden fixed bottom-0 left-0 right-0 bg-surface border-t border-border p-4 flex justify-between items-center z-[1000]">
-        <div className="font-semibold">{currency} {price}</div>
+      {/* Sticky cart bar */}
+      <div className="fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur-md border-t border-border px-4 md:px-8 py-3 md:py-4 flex justify-between items-center z-[1000]">
+        <div className="flex items-center gap-3">
+          {images[0] && (
+            <img src={images[0].src} alt={productNode.title} className="hidden md:block w-10 h-10 rounded-md object-cover" />
+          )}
+          <div>
+            <div className="text-sm md:text-base font-semibold leading-tight">{productNode.title}</div>
+            <div className="text-sm md:text-base font-medium text-muted-foreground">{currency} {price}</div>
+          </div>
+        </div>
         <button
           onClick={handleAddToCart}
-          disabled={cartIsLoading}
-          className="bg-primary text-primary-foreground px-6 py-3 rounded-md font-medium text-sm disabled:opacity-50"
+          disabled={cartIsLoading || !selectedVariant?.availableForSale}
+          className="bg-primary text-primary-foreground px-5 md:px-8 py-2.5 md:py-3 rounded-md font-medium text-sm md:text-base disabled:opacity-50 hover:opacity-90 transition-opacity flex items-center justify-center"
         >
-          Add to Cart
+          {cartIsLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : "Add to Cart"}
         </button>
       </div>
+      {/* Bottom spacer for sticky bar */}
+      <div className="h-16 md:h-20" />
     </div>
   );
 }
