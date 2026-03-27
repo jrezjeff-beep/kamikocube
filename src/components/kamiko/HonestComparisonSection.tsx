@@ -12,7 +12,7 @@ const cubePoints = [
   "One physical motion to start — no unlock, no notifications, no decisions",
   "No app, no Bluetooth, no screen — your phone stays face down",
   "The physical ritual removes the temptation entirely — no willpower needed",
-  "$30 once — no subscription, no updates, no battery anxiety.",
+  "$35 once — no subscription, no updates, no battery anxiety.",
 ];
 
 export function HonestComparisonSection() {
