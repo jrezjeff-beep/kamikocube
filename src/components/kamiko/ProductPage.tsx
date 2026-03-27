@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Minus, Plus, ShieldCheck, Truck, Zap, Loader2 } from "lucide-react";
 import { ProductExtras } from "./ProductExtras";
 import { useShopifyProducts } from "@/hooks/useShopifyProducts";
