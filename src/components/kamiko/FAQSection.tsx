@@ -13,7 +13,7 @@ interface Props {
 
 const defaultFAQ: FAQItem[] = [
   { q: "How does the timer start?", a: "Lift the cube off the desk surface and place it back down. The motion sensor detects the placement and starts the countdown." },
-  { q: "Can I change the timer duration?", a: "The default interval is 25 minutes — the standard Pomodoro block. A 50-minute mode is available by double-tapping the top face." },
+  { q: "Can I change the timer duration?", a: "Kamiko Cube has four intervals — 5, 10, 30, 60 min — covering everything from a quick sprint to a deep work block. Flip to the side that matches your session and get started." },
   { q: "Does it need charging?", a: "Yes. USB-C. Battery lasts approximately 3 weeks on a single charge with normal daily use." },
   { q: "Is there an app?", a: "No. Deliberately. The entire point of Kamiko Cube is to keep your phone out of the equation." },
   { q: "What's your return policy?", a: "30-day returns. If it doesn't change how you work, send it back. No questions asked." },
