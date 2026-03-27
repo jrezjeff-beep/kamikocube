@@ -27,7 +27,7 @@ export function HowItWorks({ onBuy }: Props) {
                Ready to stop planning and start working.
             </h3>
             <p className="text-foreground/70 text-[15px]">
-              Kamiko Cube. $30. Free shipping. 30-day returns.
+              Kamiko Cube. $35. Free shipping. 30-day returns.
             </p>
           </div>
           <button
