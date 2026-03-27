@@ -223,7 +223,7 @@ export function ProductPage() {
       <ProductExtras />
 
       {/* Sticky cart bar */}
-      <div className="fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur-md border-t border-border px-4 md:px-8 py-3 md:py-4 flex justify-between items-center z-[1000]">
+      <div className={`fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur-md border-t border-border px-4 md:px-8 py-3 md:py-4 flex justify-between items-center z-[1000] transition-transform duration-300 ${showStickyBar ? 'translate-y-0' : 'translate-y-full'}`}>
         <div className="flex items-center gap-3">
           {images[0] && (
             <img src={images[0].src} alt={productNode.title} className="hidden md:block w-10 h-10 rounded-md object-cover" />

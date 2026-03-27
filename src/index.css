@@ -89,6 +89,11 @@
   .animate-ticker {
     animation: ticker 5s linear infinite;
   }
+  @media (min-width: 768px) {
+    .animate-ticker {
+      animation-duration: 12s;
+    }
+  }
 }
 
 @keyframes ticker {
