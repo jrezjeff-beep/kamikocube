@@ -105,9 +105,9 @@ export function ProductPage() {
 
           {/* Info */}
           <div>
-            <h1 className="mb-3 text-3xl md:text-4xl lg:text-[42px] font-sans font-extrabold text-left leading-tight">{productNode.title}</h1>
-            <div className="text-2xl md:text-3xl mb-6 md:mb-8 tabular-nums">{currency} {price}</div>
-            <p className="text-muted-foreground mb-6 md:mb-8 text-base md:text-[17px] leading-relaxed">{productNode.description}</p>
+            <h1 className="mb-3 md:text-4xl lg:text-[42px] font-sans font-extrabold text-left leading-tight text-2xl">{productNode.title}</h1>
+            <div className="md:text-3xl mb-6 md:mb-8 tabular-nums text-xl">{currency} {price}</div>
+            <p className="text-muted-foreground mb-6 md:mb-8 md:text-[17px] leading-relaxed text-sm">{productNode.description}</p>
 
             {/* Variant options */}
             {options.map((option, optIdx) => (

@@ -104,11 +104,11 @@ export function ProductExtras() {
             Add to Cart — $35
           </button>
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-6 md:mt-8 text-xs md:text-sm" style={{ color: "rgba(26,26,46,0.4)" }}>
-            <span>✓ Free Shipping</span>
+            <span className="text-muted-foreground">✓ Free Shipping</span>
             <span>·</span>
-            <span>✓ 30-Day Returns</span>
+            <span className="text-muted-foreground">✓ 30-Day Returns</span>
             <span>·</span>
-            <span>✓ 1-Year Warranty</span>
+            <span className="text-muted-foreground">✓ 1-Year Warranty</span>
           </div>
         </div>
       </section>
