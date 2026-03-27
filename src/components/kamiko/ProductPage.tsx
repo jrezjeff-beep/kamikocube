@@ -185,6 +185,7 @@ export function ProductPage() {
             </div>
 
             <button
+              ref={addToCartRef}
               onClick={handleAddToCart}
               disabled={cartIsLoading || !selectedVariant?.availableForSale}
               className="w-full h-13 md:h-14 bg-primary text-primary-foreground rounded-md font-medium text-[15px] md:text-base hover:opacity-90 transition-opacity mb-3 disabled:opacity-50 flex items-center justify-center"
