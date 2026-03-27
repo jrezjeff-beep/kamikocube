@@ -16,6 +16,10 @@ export function ProductPage() {
   const [showStickyBar, setShowStickyBar] = useState(false);
   const addToCartRef = useRef<HTMLButtonElement>(null);
 
+  // Use the first product from Shopify
+  const product: ShopifyProduct | undefined = products?.[0];
+  const productNode = product?.node;
+
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => setShowStickyBar(!entry.isIntersecting),
@@ -24,10 +28,6 @@ export function ProductPage() {
     if (addToCartRef.current) observer.observe(addToCartRef.current);
     return () => observer.disconnect();
   }, [productNode]);
-
-  // Use the first product from Shopify
-  const product: ShopifyProduct | undefined = products?.[0];
-  const productNode = product?.node;
 
   if (isLoading) {
     return (
