@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Minus, Plus, ShieldCheck, Truck, Zap, Loader2 } from "lucide-react";
 import { ProductExtras } from "./ProductExtras";
 import { useShopifyProducts } from "@/hooks/useShopifyProducts";
@@ -13,10 +13,21 @@ export function ProductPage() {
   const [selectedVariantIndex, setSelectedVariantIndex] = useState(0);
   const [mainImg, setMainImg] = useState(0);
   const [qty, setQty] = useState(1);
+  const [showStickyBar, setShowStickyBar] = useState(false);
+  const addToCartRef = useRef<HTMLButtonElement>(null);
 
   // Use the first product from Shopify
   const product: ShopifyProduct | undefined = products?.[0];
   const productNode = product?.node;
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => setShowStickyBar(!entry.isIntersecting),
+      { threshold: 0 }
+    );
+    if (addToCartRef.current) observer.observe(addToCartRef.current);
+    return () => observer.disconnect();
+  }, [productNode]);
 
   if (isLoading) {
     return (
@@ -174,6 +185,7 @@ export function ProductPage() {
             </div>
 
             <button
+              ref={addToCartRef}
               onClick={handleAddToCart}
               disabled={cartIsLoading || !selectedVariant?.availableForSale}
               className="w-full h-13 md:h-14 bg-primary text-primary-foreground rounded-md font-medium text-[15px] md:text-base hover:opacity-90 transition-opacity mb-3 disabled:opacity-50 flex items-center justify-center"
@@ -211,7 +223,7 @@ export function ProductPage() {
       <ProductExtras />
 
       {/* Sticky cart bar */}
-      <div className="fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur-md border-t border-border px-4 md:px-8 py-3 md:py-4 flex justify-between items-center z-[1000]">
+      <div className={`fixed bottom-0 left-0 right-0 bg-background/95 backdrop-blur-md border-t border-border px-4 md:px-8 py-3 md:py-4 flex justify-between items-center z-[1000] transition-transform duration-300 ${showStickyBar ? 'translate-y-0' : 'translate-y-full'}`}>
         <div className="flex items-center gap-3">
           {images[0] && (
             <img src={images[0].src} alt={productNode.title} className="hidden md:block w-10 h-10 rounded-md object-cover" />
