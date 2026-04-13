@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Menu } from "lucide-react";
-import { CartDrawer } from "./CartDrawer";
 
 interface HeaderProps {
   onNavigate: (page: "home" | "product") => void;
@@ -40,7 +39,6 @@ export function Header({ onNavigate }: HeaderProps) {
           <a href="#faq" className="text-[15px] font-medium hover:text-muted-foreground transition-colors">
             FAQ
           </a>
-          <CartDrawer />
           <button
             onClick={() => onNavigate("product")}
             className="bg-primary text-primary-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all">
@@ -50,7 +48,7 @@ export function Header({ onNavigate }: HeaderProps) {
 
         {/* Mobile menu button */}
         <div className="flex md:hidden items-center gap-3">
-          <CartDrawer />
+          
           <button
             onClick={() => onNavigate("product")}
             className="bg-primary text-primary-foreground px-4 py-2 rounded-md text-sm font-medium">
