@@ -48,7 +48,7 @@ export function Header({ onNavigate }: HeaderProps) {
 
         {/* Mobile menu button */}
         <div className="flex md:hidden items-center gap-3">
-          <CartDrawer />
+          
           <button
             onClick={() => onNavigate("product")}
             className="bg-primary text-primary-foreground px-4 py-2 rounded-md text-sm font-medium">
