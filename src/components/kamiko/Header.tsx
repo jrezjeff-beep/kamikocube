@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { Menu } from "lucide-react";
-import { CartDrawer } from "./CartDrawer";
 
 interface HeaderProps {
   onNavigate: (page: "home" | "product") => void;
