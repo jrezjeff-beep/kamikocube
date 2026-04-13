@@ -39,7 +39,6 @@ export function Header({ onNavigate }: HeaderProps) {
           <a href="#faq" className="text-[15px] font-medium hover:text-muted-foreground transition-colors">
             FAQ
           </a>
-          <CartDrawer />
           <button
             onClick={() => onNavigate("product")}
             className="bg-primary text-primary-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all">
