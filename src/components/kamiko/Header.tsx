@@ -40,7 +40,12 @@ export function Header({ onNavigate }: HeaderProps) {
             FAQ
           </a>
           <button
-            onClick={() => onNavigate("product")}
+            onClick={() => {
+              onNavigate("product");
+              setTimeout(() => {
+                document.getElementById("product-component-1776124431996")?.scrollIntoView({ behavior: "smooth", block: "center" });
+              }, 100);
+            }}
             className="bg-primary text-primary-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all">
             Buy Now
           </button>
