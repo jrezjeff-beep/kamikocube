@@ -46,7 +46,8 @@ export function ProductPage() {
               "contents": {
                 "img": false,
                 "title": false,
-                "price": false
+                "price": false,
+                "options": false
               },
               "text": {
                 "button": "Add to cart"
