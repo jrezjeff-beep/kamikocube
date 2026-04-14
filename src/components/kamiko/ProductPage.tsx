@@ -245,9 +245,6 @@ export function ProductPage() {
               ))}
             </div>
 
-            {/* Shopify Buy Button */}
-            <div id="product-component-1776124431996" className="mb-5 md:mb-6"></div>
-
             {/* Trust badges */}
             <div className="grid grid-cols-3 gap-4 md:gap-6 pt-8 md:pt-10 border-t border-border">
               <div className="text-center flex flex-col items-center gap-2">
