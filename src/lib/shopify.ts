@@ -314,4 +314,24 @@ export async function removeLineFromShopifyCart(cartId: string, lineId: string):
   return { success: true };
 }
 
+export async function buyNowDirectCheckout(variantId: string, quantity = 1): Promise<void> {
+  const data = await storefrontApiRequest(CART_CREATE_MUTATION, {
+    input: { lines: [{ quantity, merchandiseId: variantId }] },
+  });
+
+  if (data?.data?.cartCreate?.userErrors?.length > 0) {
+    console.error('Cart creation failed:', data.data.cartCreate.userErrors);
+    toast.error('Failed to start checkout');
+    return;
+  }
+
+  const cart = data?.data?.cartCreate?.cart;
+  if (!cart?.checkoutUrl) {
+    toast.error('Failed to create checkout');
+    return;
+  }
+
+  window.open(formatCheckoutUrl(cart.checkoutUrl), '_blank');
+}
+
 export { CART_QUERY };

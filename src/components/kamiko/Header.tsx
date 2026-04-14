@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
-import { Menu } from "lucide-react";
+import { Menu, Loader2 } from "lucide-react";
+import { useShopifyProducts } from "@/hooks/useShopifyProducts";
+import { buyNowDirectCheckout } from "@/lib/shopify";
 
 interface HeaderProps {
   onNavigate: (page: "home" | "product") => void;
@@ -8,12 +10,28 @@ interface HeaderProps {
 export function Header({ onNavigate }: HeaderProps) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [buying, setBuying] = useState(false);
+  const { data: products } = useShopifyProducts();
 
   useEffect(() => {
     const handler = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handler);
     return () => window.removeEventListener("scroll", handler);
   }, []);
+
+  const handleBuyNow = async () => {
+    const firstVariant = products?.[0]?.node?.variants?.edges?.[0]?.node;
+    if (!firstVariant) {
+      onNavigate("product");
+      return;
+    }
+    setBuying(true);
+    try {
+      await buyNowDirectCheckout(firstVariant.id);
+    } finally {
+      setBuying(false);
+    }
+  };
 
   return (
     <header
@@ -40,29 +58,20 @@ export function Header({ onNavigate }: HeaderProps) {
             FAQ
           </a>
           <button
-            onClick={() => {
-              onNavigate("product");
-              setTimeout(() => {
-                document.getElementById("product-component-1776124431996")?.scrollIntoView({ behavior: "smooth", block: "center" });
-              }, 100);
-            }}
-            className="bg-primary text-primary-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all">
-            Buy Now
+            onClick={handleBuyNow}
+            disabled={buying}
+            className="bg-primary text-primary-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all disabled:opacity-70">
+            {buying ? <Loader2 className="h-4 w-4 animate-spin" /> : "Buy Now"}
           </button>
         </nav>
 
         {/* Mobile menu button */}
         <div className="flex md:hidden items-center gap-3">
-          
           <button
-            onClick={() => {
-              onNavigate("product");
-              setTimeout(() => {
-                document.getElementById("product-component-1776124431996")?.scrollIntoView({ behavior: "smooth", block: "center" });
-              }, 100);
-            }}
-            className="bg-primary text-primary-foreground px-4 py-2 rounded-md text-sm font-medium">
-            Buy now    
+            onClick={handleBuyNow}
+            disabled={buying}
+            className="bg-primary text-primary-foreground px-4 py-2 rounded-md text-sm font-medium disabled:opacity-70">
+            {buying ? <Loader2 className="h-4 w-4 animate-spin" /> : "Buy now"}
           </button>
           <button onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">
             <Menu size={24} />

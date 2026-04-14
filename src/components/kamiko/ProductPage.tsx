@@ -233,6 +233,9 @@ export function ProductPage() {
               </div>
             ))}
 
+            {/* Shopify Buy Button */}
+            <div id="product-component-1776124431996" className="mb-5 md:mb-6"></div>
+
             {/* Green checkmark features */}
             <div className="grid grid-cols-2 gap-1.5 md:gap-3 mb-5 md:mb-6">
               {["Instant Focus", "No Distractions", "Simply Flip", "Boost Productivity"].map((label) => (
@@ -244,9 +247,6 @@ export function ProductPage() {
                 </div>
               ))}
             </div>
-
-            {/* Shopify Buy Button */}
-            <div id="product-component-1776124431996" className="mb-5 md:mb-6"></div>
 
             {/* Trust badges */}
             <div className="grid grid-cols-3 gap-4 md:gap-6 pt-8 md:pt-10 border-t border-border">
