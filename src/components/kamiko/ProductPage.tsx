@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ShieldCheck, Truck, Zap, Loader2 } from "lucide-react";
 import { ProductExtras } from "./ProductExtras";
+import { buyNowDirectCheckout } from "@/lib/shopify";
 import { useShopifyProducts } from "@/hooks/useShopifyProducts";
 import type { ShopifyProduct } from "@/lib/shopify";
 
@@ -8,6 +9,7 @@ export function ProductPage() {
   const { data: products, isLoading } = useShopifyProducts();
   const [selectedVariantIndex, setSelectedVariantIndex] = useState(0);
   const [mainImg, setMainImg] = useState(0);
+  const [addingToCart, setAddingToCart] = useState(false);
 
   const product: ShopifyProduct | undefined = products?.[0];
   const productNode = product?.node;
@@ -109,8 +111,22 @@ export function ProductPage() {
               </div>
             ))}
 
-            {/* Shopify Buy Button */}
-            <div id="product-component-1776124431996" className="mb-5 md:mb-6"></div>
+            {/* Add to Cart */}
+            <button
+              onClick={async () => {
+                if (!selectedVariant) return;
+                setAddingToCart(true);
+                try {
+                  await buyNowDirectCheckout(selectedVariant.id, 1);
+                } finally {
+                  setAddingToCart(false);
+                }
+              }}
+              disabled={addingToCart}
+              className="w-full h-12 bg-foreground text-background rounded-xl font-medium text-[15px] hover:opacity-90 transition-opacity mb-5 md:mb-6 disabled:opacity-50 flex items-center justify-center"
+            >
+              {addingToCart ? <Loader2 className="h-4 w-4 animate-spin" /> : "Add to Cart"}
+            </button>
 
             {/* Green checkmark features */}
             <div className="grid grid-cols-2 gap-1.5 md:gap-3 mb-5 md:mb-6">
