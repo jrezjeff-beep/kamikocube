@@ -1,15 +1,15 @@
 import { useState } from "react";
 import { ShieldCheck, Truck, Zap, Loader2 } from "lucide-react";
 import { ProductExtras } from "./ProductExtras";
-import { buyNowDirectCheckout } from "@/lib/shopify";
 import { useShopifyProducts } from "@/hooks/useShopifyProducts";
 import type { ShopifyProduct } from "@/lib/shopify";
+
+const SHOP_DOMAIN = "umzt3q-qa.myshopify.com";
 
 export function ProductPage() {
   const { data: products, isLoading } = useShopifyProducts();
   const [selectedVariantIndex, setSelectedVariantIndex] = useState(0);
   const [mainImg, setMainImg] = useState(0);
-  const [addingToCart, setAddingToCart] = useState(false);
 
   const product: ShopifyProduct | undefined = products?.[0];
   const productNode = product?.node;
@@ -113,19 +113,15 @@ export function ProductPage() {
 
             {/* Add to Cart */}
             <button
-              onClick={async () => {
-                if (!selectedVariant) return;
-                setAddingToCart(true);
-                try {
-                  await buyNowDirectCheckout(selectedVariant.id, 1);
-                } finally {
-                  setAddingToCart(false);
-                }
+              onClick={() => {
+                if (!selectedVariant || !productNode.handle) return;
+                const numericId = selectedVariant.id.split('/').pop();
+                const url = `https://${SHOP_DOMAIN}/products/${productNode.handle}?variant=${numericId}`;
+                window.open(url, '_blank');
               }}
-              disabled={addingToCart}
-              className="w-full h-12 bg-foreground text-background rounded-xl font-medium text-[15px] hover:opacity-90 transition-opacity mb-5 md:mb-6 disabled:opacity-50 flex items-center justify-center"
+              className="w-full h-12 bg-foreground text-background rounded-xl font-medium text-[15px] hover:opacity-90 transition-opacity mb-5 md:mb-6 flex items-center justify-center"
             >
-              {addingToCart ? <Loader2 className="h-4 w-4 animate-spin" /> : "Add to Cart"}
+              Add to Cart
             </button>
 
             {/* Green checkmark features */}

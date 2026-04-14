@@ -1,16 +1,16 @@
 import { useEffect, useState } from "react";
-import { Menu, Loader2 } from "lucide-react";
+import { Menu } from "lucide-react";
 import { useShopifyProducts } from "@/hooks/useShopifyProducts";
-import { buyNowDirectCheckout } from "@/lib/shopify";
 
 interface HeaderProps {
   onNavigate: (page: "home" | "product") => void;
 }
 
+const SHOP_DOMAIN = "umzt3q-qa.myshopify.com";
+
 export function Header({ onNavigate }: HeaderProps) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [buying, setBuying] = useState(false);
   const { data: products } = useShopifyProducts();
 
   useEffect(() => {
@@ -19,17 +19,12 @@ export function Header({ onNavigate }: HeaderProps) {
     return () => window.removeEventListener("scroll", handler);
   }, []);
 
-  const handleBuyNow = async () => {
-    const firstVariant = products?.[0]?.node?.variants?.edges?.[0]?.node;
-    if (!firstVariant) {
+  const handleBuyNow = () => {
+    const handle = products?.[0]?.node?.handle;
+    if (handle) {
+      window.open(`https://${SHOP_DOMAIN}/products/${handle}`, '_blank');
+    } else {
       onNavigate("product");
-      return;
-    }
-    setBuying(true);
-    try {
-      await buyNowDirectCheckout(firstVariant.id);
-    } finally {
-      setBuying(false);
     }
   };
 
@@ -59,9 +54,8 @@ export function Header({ onNavigate }: HeaderProps) {
           </a>
           <button
             onClick={handleBuyNow}
-            disabled={buying}
-            className="bg-primary text-primary-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all disabled:opacity-70">
-            {buying ? <Loader2 className="h-4 w-4 animate-spin" /> : "Buy Now"}
+            className="bg-primary text-primary-foreground px-6 py-3 rounded-md text-[15px] font-medium hover:opacity-90 hover:-translate-y-px transition-all">
+            Buy Now
           </button>
         </nav>
 
@@ -69,9 +63,8 @@ export function Header({ onNavigate }: HeaderProps) {
         <div className="flex md:hidden items-center gap-3">
           <button
             onClick={handleBuyNow}
-            disabled={buying}
-            className="bg-primary text-primary-foreground px-4 py-2 rounded-md text-sm font-medium disabled:opacity-70">
-            {buying ? <Loader2 className="h-4 w-4 animate-spin" /> : "Buy now"}
+            className="bg-primary text-primary-foreground px-4 py-2 rounded-md text-sm font-medium">
+            Buy now
           </button>
           <button onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">
             <Menu size={24} />
