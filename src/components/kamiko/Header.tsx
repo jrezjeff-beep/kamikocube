@@ -55,7 +55,12 @@ export function Header({ onNavigate }: HeaderProps) {
         <div className="flex md:hidden items-center gap-3">
           
           <button
-            onClick={() => onNavigate("product")}
+            onClick={() => {
+              onNavigate("product");
+              setTimeout(() => {
+                document.getElementById("product-component-1776124431996")?.scrollIntoView({ behavior: "smooth", block: "center" });
+              }, 100);
+            }}
             className="bg-primary text-primary-foreground px-4 py-2 rounded-md text-sm font-medium">
             Buy now    
           </button>
