@@ -1,23 +1,20 @@
 
 
-## Plan: Replace Cart/Checkout with Shopify Buy Button
+## Plan: Link Buttons Directly to Shopify Store
 
 ### What changes
 
-1. **ProductPage.tsx** — Remove the quantity selector, "Add to Cart" button, "Buy It Now" button, and sticky cart bar. Replace with a `<div id="product-component-1776124431996">` container and a `useEffect` that injects the Shopify Buy Button script exactly as provided. Also remove unused imports (`Minus`, `Plus`, `useCartStore`, `toast`, `Loader2`) and related state (`qty`, `showStickyBar`, `addToCartRef`, `handleAddToCart`, `handleBuyNow`).
+Both the header "Buy Now" button and the product page "Add to Cart" button will open the product page on the Shopify store in a new tab instead of using the Storefront API cart/checkout flow.
 
-2. **Header.tsx** — Remove `<CartDrawer />` from both desktop and mobile nav since cart is now handled by the Shopify Buy Button's built-in toggle/cart.
+### Files to modify
 
-3. **CartDrawer.tsx** — Can be left in place (unused) or removed entirely. I'll remove the imports from Header but won't delete the file.
+1. **`src/components/kamiko/Header.tsx`** — Replace `buyNowDirectCheckout` call with `window.open` to the Shopify product page URL. Remove the `buying`/loading state since it's now instant. The URL will use the product handle from the fetched products: `https://umzt3q-qa.myshopify.com/products/{handle}`.
 
-### Specifically in ProductPage.tsx
-
-- **Remove** lines 170-201 (quantity selector + Add to Cart + Buy It Now buttons)
-- **Remove** lines 225-245 (sticky cart bar + spacer)
-- **Insert** the `<div id="product-component-1776124431996">` where the buttons were
-- **Add** a `useEffect` that loads the Shopify Buy Button SDK script and initializes it with the exact configuration provided — no modifications to the embed code
+2. **`src/components/kamiko/ProductPage.tsx`** — Replace `buyNowDirectCheckout` call in the "Add to Cart" button with `window.open` to the Shopify product page, appending the selected variant ID as a query parameter so the correct variant is pre-selected: `https://umzt3q-qa.myshopify.com/products/{handle}?variant={numericVariantId}`. Remove `addingToCart` loading state.
 
 ### Technical detail
 
-The Buy Button script will be injected via `useEffect` on mount. The script element will be appended to `document.head`. The `ShopifyBuyInit` function will run on script load, creating the product component in the designated div. This preserves the embed code exactly as-is while making it work within React's lifecycle.
+- The Shopify product URL format is: `https://umzt3q-qa.myshopify.com/products/{handle}`
+- To pre-select a variant, append `?variant={numeric_id}` where the numeric ID is extracted from the GraphQL ID (`gid://shopify/ProductVariant/12345` → `12345`)
+- Both buttons will use `window.open(url, '_blank')` to open in a new tab
 
