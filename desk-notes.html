@@ -23,8 +23,8 @@
       color: #1A1A1A;
       font-family: 'Inter', sans-serif;
       font-weight: 400;
-      font-size: 16px;
-      line-height: 1.8;
+      font-size: 17px;
+      line-height: 1.85;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -64,6 +64,18 @@
       margin: 0 auto;
     }
 
+    /* PATCH 5 — read time meta */
+    .hero-read-time {
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(245, 240, 232, 0.3);
+      display: block;
+      margin-bottom: 16px;
+    }
+
     .hero-blog-name {
       font-family: 'Inter', sans-serif;
       font-weight: 500;
@@ -75,13 +87,32 @@
       margin-bottom: 32px;
     }
 
+    /* PATCH 1 — headline: plain color, no background */
     .hero-headline {
       font-family: 'Playfair Display', serif;
       font-weight: 700;
       font-size: clamp(32px, 5vw, 48px);
       line-height: 1.2;
       color: #F5F0E8;
+      background: none;
+      -webkit-text-fill-color: #F5F0E8;
       margin-bottom: 24px;
+    }
+
+    /* PATCH 1 — underline span wrapper */
+    .hero-underline-span {
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-underline-svg {
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+      width: 100%;
+      height: 14px;
+      overflow: visible;
+      pointer-events: none;
     }
 
     .hero-sub {
@@ -109,8 +140,8 @@
     }
 
     .intro p {
-      font-size: 16px;
-      line-height: 1.8;
+      font-size: 17px;
+      line-height: 1.85;
       color: #1A1A1A;
       margin-bottom: 24px;
     }
@@ -119,12 +150,22 @@
       margin-bottom: 0;
     }
 
+    /* PATCH 3 — drop cap on first intro paragraph */
+    .intro-lead::first-letter {
+      font-family: 'Playfair Display', serif;
+      font-size: 4.2em;
+      line-height: 0.85;
+      float: left;
+      margin-right: 8px;
+      margin-top: 6px;
+      color: #1A1A1A;
+    }
+
     /* ─── Section label ─── */
     .section-label-wrap {
       max-width: 680px;
-      margin: 0 auto;
+      margin: 48px auto 0;
       padding: 0 24px;
-      margin-top: 48px;
     }
 
     .section-divider {
@@ -158,30 +199,32 @@
       border-bottom: none;
     }
 
+    /* PATCH 4 — number/name label */
     .tool-number-name {
       font-family: 'Inter', sans-serif;
       font-weight: 500;
-      font-size: 11px;
-      letter-spacing: 0.1em;
+      font-size: 10px;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: #888880;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
       display: block;
     }
 
+    /* PATCH 4 — italic subhead */
     .tool-subhead {
       font-family: 'Playfair Display', serif;
       font-style: italic;
       font-weight: 400;
-      font-size: 22px;
-      line-height: 1.35;
+      font-size: 23px;
+      line-height: 1.3;
       color: #1A1A1A;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
     .tool-body p {
-      font-size: 16px;
-      line-height: 1.8;
+      font-size: 17px;
+      line-height: 1.85;
       color: #1A1A1A;
       margin-bottom: 20px;
     }
@@ -190,17 +233,19 @@
       margin-bottom: 0;
     }
 
+    /* PATCH 4 — verdict */
     .verdict {
-      display: inline-block;
+      display: block;
       font-family: 'Inter', sans-serif;
       font-weight: 500;
-      font-size: 12px;
-      letter-spacing: 0.08em;
+      font-size: 11px;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: #888880;
       border-left: 2px solid #D9D4CA;
       padding-left: 12px;
-      margin-top: 16px;
+      margin-top: 24px;
+      margin-bottom: 0;
     }
 
     /* ─── Bridge paragraph ─── */
@@ -212,8 +257,8 @@
 
     .bridge {
       font-family: 'Inter', sans-serif;
-      font-size: 16px;
-      line-height: 1.8;
+      font-size: 17px;
+      line-height: 1.85;
       color: #1A1A1A;
       font-style: italic;
       text-align: center;
@@ -222,16 +267,18 @@
     }
 
     /* ─── Product section ─── */
+    /* PATCH 7 — 96px gap before product section */
     .product-section-label-wrap {
       max-width: 680px;
-      margin: 0 auto;
+      margin: 96px auto 0;
       padding: 0 24px;
-      margin-top: 48px;
     }
 
+    /* PATCH 6 — top accent border on inset block */
     .product-inset {
       background-color: #EDE8DE;
       border-radius: 4px;
+      border-top: 3px solid #1A1A1A;
       padding: 48px;
       margin-top: 32px;
     }
@@ -280,8 +327,8 @@
     }
 
     .product-body p {
-      font-size: 16px;
-      line-height: 1.8;
+      font-size: 17px;
+      line-height: 1.85;
       color: #1A1A1A;
       margin-bottom: 20px;
     }
@@ -314,8 +361,10 @@
     }
 
     /* ─── CTA Block ─── */
+    /* PATCH 8 — top border separating from cream above */
     .cta-block {
       background-color: #111111;
+      border-top: 1px solid #2A2A2A;
       width: 100%;
       padding: 80px 24px;
       text-align: center;
@@ -393,8 +442,11 @@
   <!-- ─── 1. HERO ─── -->
   <section class="hero">
     <div class="hero-inner">
+      <!-- PATCH 5: 5 min read above blog name -->
+      <span class="hero-read-time">5 min read</span>
       <span class="hero-blog-name">Desk Notes</span>
-      <h1 class="hero-headline">I Tried 5 Tools to Fix My Procrastination. Only One Made Me Actually Start.</h1>
+      <!-- PATCH 1: plain headline, last line wrapped with SVG underline -->
+      <h1 class="hero-headline">I Tried 5 Tools to Fix My Procrastination.<br><span class="hero-underline-span">Only One Made Me Actually Start.<svg class="hero-underline-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2,9 C25,4 55,13 90,8 C120,3 148,13 178,8 C205,3 232,12 260,8 C275,5 288,10 298,8" stroke="rgba(245,240,232,0.5)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></h1>
       <p class="hero-sub">An honest account of everything that claimed it would close the gap between 'I should work' and actually working.</p>
       <p class="hero-author">By Lena Park · Desk Notes</p>
     </div>
@@ -403,9 +455,10 @@
   <!-- ─── 2. INTRO ─── -->
   <section class="intro">
     <div class="content-wrap">
-      <p class="fade-in">"There's a specific kind of pain no productivity writer talks about directly. Not burnout. Not distraction once you're in the work. It's the ten, fifteen, twenty minutes that disappear every time you sit down — when you know exactly what you need to do, and you still can't make yourself begin."</p>
-      <p class="fade-in delay-1">"I call it the starting gap. And I spent a long time looking for something that would close it."</p>
-      <p class="fade-in delay-2">"What follows is an honest account of everything I tried. Not curated success stories — real use, over time, in the order each tool lasted before I went back to stalling."</p>
+      <!-- PATCH 2: no quotation marks. PATCH 3: drop cap on first paragraph -->
+      <p class="fade-in intro-lead">There's a specific kind of pain no productivity writer talks about directly. Not burnout. Not distraction once you're in the work. It's the ten, fifteen, twenty minutes that disappear every time you sit down — when you know exactly what you need to do, and you still can't make yourself begin.</p>
+      <p class="fade-in delay-1">I call it the starting gap. And I spent a long time looking for something that would close it.</p>
+      <p class="fade-in delay-2">What follows is an honest account of everything I tried. Not curated success stories — real use, over time, in the order each tool lasted before I went back to stalling.</p>
     </div>
   </section>
 
@@ -423,8 +476,8 @@
       <span class="tool-number-name">01 — Phone Timer</span>
       <h2 class="tool-subhead">The most obvious tool is also the most obvious trap.</h2>
       <div class="tool-body">
-        <p>"The logic makes sense: set a 25-minute timer, put the phone face-down, work. The problem is that setting the timer requires picking up the phone. And the phone is the problem. You unlock it to start the timer and you're already inside the thing that was stopping you from starting. Three minutes later you're reading something you didn't mean to read."</p>
-        <p>"It's not that phone timers don't work in theory. It's that the tool lives inside the enemy."</p>
+        <p>The logic makes sense: set a 25-minute timer, put the phone face-down, work. The problem is that setting the timer requires picking up the phone. And the phone is the problem. You unlock it to start the timer and you're already inside the thing that was stopping you from starting. Three minutes later you're reading something you didn't mean to read.</p>
+        <p>It's not that phone timers don't work in theory. It's that the tool lives inside the enemy.</p>
       </div>
       <span class="verdict">Verdict: lasted 2 weeks</span>
     </article>
@@ -434,8 +487,8 @@
       <span class="tool-number-name">02 — Forest App</span>
       <h2 class="tool-subhead">Gamified guilt is still guilt.</h2>
       <div class="tool-body">
-        <p>"Forest is well-designed. You plant a virtual tree that dies if you leave the app. The novelty works — for a while. The tree creates a small emotional stake. After a few weeks, the stakes flatten. You kill the tree without much feeling. And the app still lives on your phone, surrounded by everything competing for your attention."</p>
-        <p>"Eventually you're opening the app, staring at it, then opening something else anyway."</p>
+        <p>Forest is well-designed. You plant a virtual tree that dies if you leave the app. The novelty works — for a while. The tree creates a small emotional stake. After a few weeks, the stakes flatten. You kill the tree without much feeling. And the app still lives on your phone, surrounded by everything competing for your attention.</p>
+        <p>Eventually you're opening the app, staring at it, then opening something else anyway.</p>
       </div>
       <span class="verdict">Verdict: lasted 3 weeks</span>
     </article>
@@ -445,7 +498,7 @@
       <span class="tool-number-name">03 — Pomodoro Apps</span>
       <h2 class="tool-subhead">25 minutes of structure you still have to negotiate your way into.</h2>
       <div class="tool-body">
-        <p>"The Pomodoro technique is legitimate. The problem is everything that happens before a session starts. You open the app. You fiddle with the duration. You decide which task to log. You restart because you picked the wrong one. By the time the first session begins, you've spent the transition window negotiating with yourself. The tool has a starting problem of its own."</p>
+        <p>The Pomodoro technique is legitimate. The problem is everything that happens before a session starts. You open the app. You fiddle with the duration. You decide which task to log. You restart because you picked the wrong one. By the time the first session begins, you've spent the transition window negotiating with yourself. The tool has a starting problem of its own.</p>
       </div>
       <span class="verdict">Verdict: lasted 1 month, intermittently</span>
     </article>
@@ -455,8 +508,8 @@
       <span class="tool-number-name">04 — Website Blockers</span>
       <h2 class="tool-subhead">Removing the symptom doesn't treat the cause.</h2>
       <div class="tool-body">
-        <p>"Cold Turkey, Freedom, BlockSite — all make distraction harder to access. And harder is not the same as impossible. The first week is clean. Then workarounds appear, or you stare at a blank screen instead, which somehow feels worse."</p>
-        <p>"The real issue isn't that you have access to distraction. It's that starting the work feels harder than not starting it. Block everything, and that calculus doesn't change."</p>
+        <p>Cold Turkey, Freedom, BlockSite — all make distraction harder to access. And harder is not the same as impossible. The first week is clean. Then workarounds appear, or you stare at a blank screen instead, which somehow feels worse.</p>
+        <p>The real issue isn't that you have access to distraction. It's that starting the work feels harder than not starting it. Block everything, and that calculus doesn't change.</p>
       </div>
       <span class="verdict">Verdict: lasted 2 months, then abandoned</span>
     </article>
@@ -466,7 +519,7 @@
       <span class="tool-number-name">05 — Environment Design</span>
       <h2 class="tool-subhead">A better desk does not make you a different person.</h2>
       <div class="tool-body">
-        <p>"Standing desk. Phone in another room. Clean workspace, natural light. Environment genuinely matters — a calm, uncluttered space does reduce the friction of starting. But environment is context, not trigger. You can build the perfect workspace and still sit in it for twenty minutes doing nothing. The gap between the prepared environment and the actual work still needs something to close it. A signal. A ritual. A start."</p>
+        <p>Standing desk. Phone in another room. Clean workspace, natural light. Environment genuinely matters — a calm, uncluttered space does reduce the friction of starting. But environment is context, not trigger. You can build the perfect workspace and still sit in it for twenty minutes doing nothing. The gap between the prepared environment and the actual work still needs something to close it. A signal. A ritual. A start.</p>
       </div>
       <span class="verdict">Verdict: necessary, not sufficient</span>
     </article>
@@ -475,16 +528,18 @@
 
   <!-- ─── BRIDGE PARAGRAPH ─── -->
   <div class="bridge-wrap">
-    <p class="bridge fade-in">"Every tool I'd tried either lived on my phone, required setup I had to negotiate through, or couldn't make me begin. The starting gap was exactly the same size it had always been."</p>
+    <p class="bridge fade-in">Every tool I'd tried either lived on my phone, required setup I had to negotiate through, or couldn't make me begin. The starting gap was exactly the same size it had always been.</p>
   </div>
 
   <!-- ─── 5. PRODUCT SECTION ─── -->
+  <!-- PATCH 7: 96px margin-top applied via .product-section-label-wrap -->
   <div class="product-section-label-wrap fade-in">
     <hr class="section-divider" />
     <span class="section-label">the one that worked</span>
   </div>
 
   <div class="product-section-outer">
+    <!-- PATCH 6: border-top: 3px solid #1A1A1A on inset block -->
     <div class="product-inset fade-in">
 
       <span class="tool-number-name">06 — Kamiko Cube</span>
@@ -496,9 +551,9 @@
       </div>
 
       <div class="product-body">
-        <p>"Kamiko Cube is a physical timer. Matte black. Solid in the hand. A single LED display on the front face. Four preset times etched into the sides: 5, 10, 30, and 60 minutes. No app. No Bluetooth. No setup screen."</p>
-        <p>"You flip it. It starts counting."</p>
-        <p>"That's the whole interface."</p>
+        <p>Kamiko Cube is a physical timer. Matte black. Solid in the hand. A single LED display on the front face. Four preset times etched into the sides: 5, 10, 30, and 60 minutes. No app. No Bluetooth. No setup screen.</p>
+        <p>You flip it. It starts counting.</p>
+        <p>That's the whole interface.</p>
       </div>
 
       <!-- Image slot 2 -->
@@ -507,18 +562,18 @@
       </div>
 
       <div class="product-body fade-in">
-        <p>"The first time I used it, I expected to feel underwhelmed. It's a cube. You flip it. But something happened in that physical act that no app had ever managed — my hands had made a decision before my brain had finished negotiating. The flip is not a notification, not a prompt, not a reminder. It's a physical commitment. A line drawn between not-working and working."</p>
-        <p>"This is what apps can't replicate structurally. An app is always one layer removed from action. You tap it. It asks you something. You configure. You close it by accident. The negotiation continues. Kamiko removes the layer entirely. The action is the ritual. The flip is the start."</p>
+        <p>The first time I used it, I expected to feel underwhelmed. It's a cube. You flip it. But something happened in that physical act that no app had ever managed — my hands had made a decision before my brain had finished negotiating. The flip is not a notification, not a prompt, not a reminder. It's a physical commitment. A line drawn between not-working and working.</p>
+        <p>This is what apps can't replicate structurally. An app is always one layer removed from action. You tap it. It asks you something. You configure. You close it by accident. The negotiation continues. Kamiko removes the layer entirely. The action is the ritual. The flip is the start.</p>
       </div>
 
       <!-- Pull quote -->
       <blockquote class="pull-quote fade-in">
-        "Starting is not the same as focusing. It's a separate act. And it needs its own mechanism."
+        Starting is not the same as focusing. It's a separate act. And it needs its own mechanism.
       </blockquote>
 
       <div class="product-body fade-in">
-        <p>"After two weeks with it on my desk, my starting gap went from 15–20 minutes to under two. Not because I became more disciplined. Because the tool was designed specifically for the gap — the space every other tool had ignored."</p>
-        <p>"It sits on the desk. It costs $45. It doesn't need charging, syncing, or updating. When I'm ready to start, I flip it. That's the entire ritual. And it works every single time."</p>
+        <p>After two weeks with it on my desk, my starting gap went from 15–20 minutes to under two. Not because I became more disciplined. Because the tool was designed specifically for the gap — the space every other tool had ignored.</p>
+        <p>It sits on the desk. It costs $45. It doesn't need charging, syncing, or updating. When I'm ready to start, I flip it. That's the entire ritual. And it works every single time.</p>
       </div>
 
       <!-- Image slot 3 -->
@@ -530,6 +585,7 @@
   </div>
 
   <!-- ─── 6. CTA BLOCK ─── -->
+  <!-- PATCH 8: border-top: 1px solid #2A2A2A on .cta-block -->
   <section class="cta-block">
     <div class="cta-inner fade-in">
       <span class="cta-label">Kamiko Cube</span>
